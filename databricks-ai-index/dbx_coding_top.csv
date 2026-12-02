@@ -29,3 +29,33 @@ as_of,panel,rank,label,harness,vendor,value,unit
 2026-11-10,time,8,GPT 6 Luna,Claude Code,OpenAI,11.0,minutes
 2026-11-10,time,9,Claude Opus 5.5,Claude Code,Anthropic,18.0,minutes
 2026-11-10,time,10,Grok 4.7,Codex,SpaceXSI,19.5,minutes
+2026-11-28,cost,1,Muse Ember 1.0,Claude Code,Meta,0.038,usd
+2026-11-28,cost,2,GPT 6 Luna,Claude Code,OpenAI,0.053,usd
+2026-11-28,cost,3,GPT 6.1 Terra,Claude Code,OpenAI,0.12,usd
+2026-11-28,cost,4,GPT 6.2 Sol,Claude Code,OpenAI,0.132,usd
+2026-11-28,cost,5,Claude Haiku 5.5,Claude Code,Anthropic,0.158,usd
+2026-11-28,cost,6,GLM 5.3 Flash,Claude Code,Zhipu,0.178,usd
+2026-11-28,cost,7,GPT 6.2 Astra,Claude Code,OpenAI,0.417,usd
+2026-11-28,cost,8,Beam-501B-A23B,Claude Code,Reflection AI,0.419,usd
+2026-11-28,cost,9,Muse Spark Open,Claude Code,Meta,0.424,usd
+2026-11-28,cost,10,Claude Sonnet 5.5,Codex,Anthropic,0.45,usd
+2026-11-28,quality,1,Claude Fable 5.1,Claude Code,Anthropic,96.0,percent
+2026-11-28,quality,2,Muse Wonder,Codex,Meta,94.9,percent
+2026-11-28,quality,3,Gemini 4 Hydrogen,Antigravity,Google,94.3,percent
+2026-11-28,quality,4,DeepSeek V4.1 Flash 1017,Codex,DeepSeek,93.1,percent
+2026-11-28,quality,5,GLM 5.3,Claude Code,Zhipu,93.1,percent
+2026-11-28,quality,6,Claude Fable 5.2,Claude Code,Anthropic,92.6,percent
+2026-11-28,quality,7,Claude Sonnet 5.5,Codex,Anthropic,92.6,percent
+2026-11-28,quality,8,Gemini 4 Neon,Antigravity,Google,92.0,percent
+2026-11-28,quality,9,Kimi K3.1 Pro,Claude Code,Moonshot,91.4,percent
+2026-11-28,quality,10,Muse Ember 1.0,Claude Code,Meta,91.4,percent
+2026-11-28,time,1,Claude Sonnet 5.5,Codex,Anthropic,3.7,minutes
+2026-11-28,time,2,GPT 6.2 Astra,Claude Code,OpenAI,4.3,minutes
+2026-11-28,time,3,GPT 6.2 Sol,Claude Code,OpenAI,4.3,minutes
+2026-11-28,time,4,Claude Opus 5.5,Codex,Anthropic,4.8,minutes
+2026-11-28,time,5,Muse Wonder,Codex,Meta,5.2,minutes
+2026-11-28,time,6,GPT 6.1 Terra,Claude Code,OpenAI,5.3,minutes
+2026-11-28,time,7,Claude Haiku 5.5,Claude Code,Anthropic,10.8,minutes
+2026-11-28,time,8,GPT 6 Luna,Claude Code,OpenAI,11.0,minutes
+2026-11-28,time,9,Beam-501B-A23B,Claude Code,Reflection AI,13.5,minutes
+2026-11-28,time,10,Grok 4.7,Codex,SpaceXSI,19.5,minutes

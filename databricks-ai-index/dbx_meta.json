@@ -4,48 +4,48 @@
   "token_share_prop": {
    "title": "Unity Gateway Token Share - Proprietary Models",
    "slug": "token-share",
-   "updated": "2026-11-02",
+   "updated": "2026-11-23",
    "y_axis": "% of token volume",
    "colors": {
     "Gemini, Grok": "#6366f1",
     "Older OpenAI Models": "#6ac5af",
-    "GPT 5 Nano": "#4fbba1",
-    "GPT 5.6 Sol": "#34b192",
-    "GPT 6 Luna": "#19a684",
-    "GPT 6 Sol": "#0f9775",
-    "GPT 6 Astra": "#0d8467",
-    "GPT 6.1 Sol": "#0b7259",
+    "GPT 6 Astra": "#4fbba1",
+    "GPT 6 Luna": "#34b192",
+    "GPT 6.1 Sol": "#19a684",
+    "GPT 6.1 Terra": "#0f9775",
+    "GPT 6.2 Astra": "#0d8467",
+    "GPT 6.2 Sol": "#0b7259",
     "Older Anthropic Models": "#e6a692",
-    "Opus 4.8": "#e2987f",
-    "Sonnet 5": "#de896d",
-    "Opus 5": "#da7a5b",
+    "Opus 5": "#e2987f",
+    "Fable 5.1": "#de896d",
+    "Opus 5.5": "#da7a5b",
     "Sonnet 5.5": "#c76d50",
-    "Opus 5.5": "#af6046",
-    "Fable 5.1": "#98533d"
+    "Haiku 5.5": "#af6046",
+    "Fable 5.2": "#98533d"
    },
    "note": "Input plus output tokens routed through Unity Gateway, including traffic routed to external model providers.",
    "order": [
     {
      "group": "Anthropic",
      "labels": [
-      "Fable 5.1",
-      "Opus 5.5",
+      "Fable 5.2",
+      "Haiku 5.5",
       "Sonnet 5.5",
+      "Opus 5.5",
+      "Fable 5.1",
       "Opus 5",
-      "Sonnet 5",
-      "Opus 4.8",
       "Older Anthropic Models"
      ]
     },
     {
      "group": "OpenAI",
      "labels": [
+      "GPT 6.2 Sol",
+      "GPT 6.2 Astra",
+      "GPT 6.1 Terra",
       "GPT 6.1 Sol",
-      "GPT 6 Astra",
-      "GPT 6 Sol",
       "GPT 6 Luna",
-      "GPT 5.6 Sol",
-      "GPT 5 Nano",
+      "GPT 6 Astra",
       "Older OpenAI Models"
      ]
     },
@@ -60,48 +60,48 @@
   "wallet_share_prop": {
    "title": "Unity Gateway Wallet Share - Proprietary Models",
    "slug": "wallet-share",
-   "updated": "2026-11-02",
+   "updated": "2026-11-23",
    "y_axis": "% of spend",
    "colors": {
     "Gemini, Grok": "#6366f1",
     "Older OpenAI Models": "#6ac5af",
-    "GPT 5 Nano": "#4fbba1",
-    "GPT 5.6 Sol": "#34b192",
-    "GPT 6 Luna": "#19a684",
-    "GPT 6 Sol": "#0f9775",
-    "GPT 6 Astra": "#0d8467",
-    "GPT 6.1 Sol": "#0b7259",
+    "GPT 6 Astra": "#4fbba1",
+    "GPT 6 Luna": "#34b192",
+    "GPT 6.1 Sol": "#19a684",
+    "GPT 6.1 Terra": "#0f9775",
+    "GPT 6.2 Astra": "#0d8467",
+    "GPT 6.2 Sol": "#0b7259",
     "Older Anthropic Models": "#e6a692",
-    "Opus 4.8": "#e2987f",
-    "Sonnet 5": "#de896d",
-    "Opus 5": "#da7a5b",
+    "Opus 5": "#e2987f",
+    "Fable 5.1": "#de896d",
+    "Opus 5.5": "#da7a5b",
     "Sonnet 5.5": "#c76d50",
-    "Opus 5.5": "#af6046",
-    "Fable 5.1": "#98533d"
+    "Haiku 5.5": "#af6046",
+    "Fable 5.2": "#98533d"
    },
    "note": "Tokens priced at each provider's published list price, with cache reads at the cache-read rate. Includes traffic routed to external model providers; not what Databricks bills.",
    "order": [
     {
      "group": "Anthropic",
      "labels": [
-      "Fable 5.1",
-      "Opus 5.5",
+      "Fable 5.2",
+      "Haiku 5.5",
       "Sonnet 5.5",
+      "Opus 5.5",
+      "Fable 5.1",
       "Opus 5",
-      "Sonnet 5",
-      "Opus 4.8",
       "Older Anthropic Models"
      ]
     },
     {
      "group": "OpenAI",
      "labels": [
+      "GPT 6.2 Sol",
+      "GPT 6.2 Astra",
+      "GPT 6.1 Terra",
       "GPT 6.1 Sol",
-      "GPT 6 Astra",
-      "GPT 6 Sol",
       "GPT 6 Luna",
-      "GPT 5.6 Sol",
-      "GPT 5 Nano",
+      "GPT 6 Astra",
       "Older OpenAI Models"
      ]
     },
@@ -116,27 +116,27 @@
   "token_share_open": {
    "title": "Unity Gateway Token Share - Open-Weight Models",
    "slug": "open-source-token-share",
-   "updated": "2026-11-02",
+   "updated": "2026-11-23",
    "y_axis": "% of token volume",
    "colors": {
     "Other": "#f59e0b",
     "Older Moonshot Models": "#999999",
-    "Kimi K3": "#141414",
+    "Kimi K3": "#5a5a5a",
+    "Kimi K3.1 Pro": "#1c1c1c",
     "Older DeepSeek Models": "#b7abfb",
-    "DS V4 Flash": "#7d67f8",
     "DS V4.1 Flash": "#4d3cad",
     "Older Zhipu Models": "#ee9dbc",
     "GLM 5.2": "#ea85ab",
-    "GLM 5.3": "#ce6d91",
-    "GLM 5.3 Flash": "#a25673"
+    "GLM 5.3 Flash": "#ce6d91",
+    "GLM 5.3": "#a25673"
    },
    "note": "Input plus output tokens routed through Unity Gateway, including traffic routed to external model providers.",
    "order": [
     {
      "group": "Zhipu",
      "labels": [
-      "GLM 5.3 Flash",
       "GLM 5.3",
+      "GLM 5.3 Flash",
       "GLM 5.2",
       "Older Zhipu Models"
      ]
@@ -145,13 +145,13 @@
      "group": "DeepSeek",
      "labels": [
       "DS V4.1 Flash",
-      "DS V4 Flash",
       "Older DeepSeek Models"
      ]
     },
     {
      "group": "Moonshot",
      "labels": [
+      "Kimi K3.1 Pro",
       "Kimi K3",
       "Older Moonshot Models"
      ]
@@ -167,7 +167,7 @@
   "providers_used": {
    "title": "Companies Using Multiple Model Providers with Unity Gateway",
    "slug": "providers-used",
-   "updated": "2026-11-02",
+   "updated": "2026-11-23",
    "y_axis": "% of active companies",
    "colors": {
     "4+ providers": "#173f73",
@@ -186,10 +186,72 @@
     }
    ]
   },
+  "spend": {
+   "title": "Unity Gateway User Spend Percentiles (Weekly)",
+   "slug": "spend",
+   "updated": "2026-11-23",
+   "labels": {
+    "p50": "Median",
+    "p90": "P90",
+    "p99": "P99"
+   },
+   "note": "Each user's input, cached and output tokens priced at each provider's published list price; human users only."
+  },
+  "wallet_share_open": {
+   "title": "Unity Gateway Wallet Share - Open-Weight Models",
+   "slug": "open-source-wallet-share",
+   "updated": "2026-11-23",
+   "y_axis": "% of spend",
+   "colors": {
+    "Other": "#f59e0b",
+    "Older Moonshot Models": "#999999",
+    "Kimi K3": "#5a5a5a",
+    "Kimi K3.1 Pro": "#1c1c1c",
+    "Older DeepSeek Models": "#b7abfb",
+    "DS V4.1 Flash": "#4d3cad",
+    "Older Zhipu Models": "#ee9dbc",
+    "GLM 5.2": "#ea85ab",
+    "GLM 5.3 Flash": "#ce6d91",
+    "GLM 5.3": "#a25673"
+   },
+   "note": "Tokens priced at each provider's published list price, with cache reads at the cache-read rate. Includes traffic routed to external model providers; not what Databricks bills.",
+   "order": [
+    {
+     "group": "Zhipu",
+     "labels": [
+      "GLM 5.3",
+      "GLM 5.3 Flash",
+      "GLM 5.2",
+      "Older Zhipu Models"
+     ]
+    },
+    {
+     "group": "DeepSeek",
+     "labels": [
+      "DS V4.1 Flash",
+      "Older DeepSeek Models"
+     ]
+    },
+    {
+     "group": "Moonshot",
+     "labels": [
+      "Kimi K3.1 Pro",
+      "Kimi K3",
+      "Older Moonshot Models"
+     ]
+    },
+    {
+     "group": "Other open-weight",
+     "labels": [
+      "Other"
+     ]
+    }
+   ]
+  },
   "open_weight_share": {
-   "title": "Unity Gateway Token Share - Proprietary vs Open-Weight",
-   "slug": "open-weight-share",
-   "updated": "2026-11-02",
+   "title": "Unity Gateway Wallet Share - Open-Weight Models",
+   "slug": "open-source-wallet-share",
+   "updated": "2026-11-23",
    "y_axis": "% of token volume",
    "colors": {
     "Open-weight": "#2a78d6",
@@ -205,74 +267,17 @@
      ]
     }
    ]
-  },
-  "spend": {
-   "title": "Unity Gateway User Spend Percentiles (Weekly)",
-   "slug": "spend",
-   "updated": "2026-11-02",
-   "labels": {
-    "p50": "Median",
-    "p90": "P90",
-    "p99": "P99"
-   },
-   "note": "Each user's input, cached and output tokens priced at each provider's published list price; human users only."
-  },
-  "wallet_share_open": {
-   "title": "Unity Gateway Wallet Share - Open-Weight Models",
-   "slug": "open-source-wallet-share",
-   "updated": "2026-11-02",
-   "y_axis": "% of spend",
-   "colors": {
-    "Other": "#f59e0b",
-    "Older Moonshot Models": "#999999",
-    "Kimi K3": "#141414",
-    "Older DeepSeek Models": "#b7abfb",
-    "DS V4 Flash": "#7d67f8",
-    "DS V4.1 Flash": "#4d3cad",
-    "Older Zhipu Models": "#ee9dbc",
-    "GLM 5.2": "#ea85ab",
-    "GLM 5.3": "#ce6d91",
-    "GLM 5.3 Flash": "#a25673"
-   },
-   "note": "Tokens priced at each provider's published list price, with cache reads at the cache-read rate. Includes traffic routed to external model providers; not what Databricks bills.",
-   "order": [
-    {
-     "group": "Zhipu",
-     "labels": [
-      "GLM 5.3 Flash",
-      "GLM 5.3",
-      "GLM 5.2",
-      "Older Zhipu Models"
-     ]
-    },
-    {
-     "group": "DeepSeek",
-     "labels": [
-      "DS V4.1 Flash",
-      "DS V4 Flash",
-      "Older DeepSeek Models"
-     ]
-    },
-    {
-     "group": "Moonshot",
-     "labels": [
-      "Kimi K3",
-      "Older Moonshot Models"
-     ]
-    },
-    {
-     "group": "Other open-weight",
-     "labels": [
-      "Other"
-     ]
-    }
-   ]
   }
  },
  "coding": {
   "title": "Cost per Task vs Quality",
-  "updated": "2026-11-10",
-  "note": "Built from internal benchmarks on the Databricks codebase. Each model is shown in the harness, Claude Code or Codex, that sits closest to the frontier.",
+  "updated": "2026-11-28",
+  "note": "Built from internal benchmarks on the Databricks codebase. Each model is shown in the harness that sits closest to the frontier: Claude Code, Codex, or Antigravity for Gemini models run in it. Labeled points are on the frontier: no other model is both cheaper and better. Hover or tap any point to see its model and harness.",
+  "new_models": [
+   "Gemini 4 Hydrogen (antigravity)",
+   "Gemini 4 Neon (antigravity)",
+   "Gemini 4 carbon (antigravity)"
+  ],
   "families": {
    "Anthropic": "#d97757",
    "DeepSeek": "#6e56f7",
@@ -287,23 +292,23 @@
   "panels": {
    "quality": {
     "title": "Highest Quality",
-    "caption": "Top 10 models, ranked by highest pass rate on the coding benchmark.",
+    "caption": "Top 10 models by highest pass rate on the coding benchmark, each in the harness shown on the chart above. Ties for 10th place are all shown.",
     "axis": "Pass rate (%)",
     "unit": "percent"
    },
    "time": {
     "title": "Shortest Time per Task",
-    "caption": "Top 10 models, ranked by shortest average time to finish a task (minutes).",
+    "caption": "Top 10 models by shortest average time to finish a task (minutes), each in the harness shown on the chart above. Ties for 10th place are all shown.",
     "axis": "Average time per task (minutes)",
     "unit": "minutes"
    },
    "cost": {
     "title": "Lowest Cost per Task",
-    "caption": "Top 10 models, ranked by lowest average cost per task (USD).",
+    "caption": "Top 10 models by lowest average cost per task (USD), each in the harness shown on the chart above. Ties for 10th place are all shown.",
     "axis": "Average cost per task (USD)",
     "unit": "usd"
    }
   }
  },
- "last_run": "2026-11-23T15:20:41"
+ "last_run": "2026-12-03T03:02:07"
 }

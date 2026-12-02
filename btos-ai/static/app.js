@@ -1353,7 +1353,7 @@ function drawDbx() {
   const pool = $("#dbx-pool").value, meas = $("#dbx-meas").value, byMaker = $("#dbx-detail").value === "maker";
   const key = `${meas}_share_${pool}`, ch = C[key];
   $("#dbx-mix-title").textContent = `${meas === "token" ? "Token" : "Wallet"} share by ${byMaker ? "maker" : "model"}, ${pool === "prop" ? "proprietary" : "open-weight"} models`;
-  $("#dbx-mix-sub").textContent = `${ch.note} Each week sums to 100%. Updated ${fmtDate(T(ch.updated))}.`;
+  $("#dbx-mix-sub").textContent = `${ch.note} Each week (Monday–Sunday) sums to 100%. Data through ${wkEnd(T(ch.updated))}.`;
   // bottom-up: legend order reversed so the first maker sits at the bottom
   let layers = byMaker ? ch.groups.map(g => ({name: g.group, color: DBX_MAKER[g.group] || "var(--s5)", values: W.map((_, i) => sum(g.labels.map(l => l.values[i] || 0)))}))
     : ch.groups.flatMap(g => g.labels.map(l => ({name: l.label + (g.group.startsWith("Other") ? "" : ` (${g.group})`), short: l.label, color: l.color || DBX_MAKER[g.group], values: l.values})));
