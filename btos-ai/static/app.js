@@ -2048,8 +2048,10 @@ async function loadRampAdopt() {
 }
 
 /* ================================================================ BofA Exhibit 2: capex cycles */
-const CX_COL = {rail: "#1f3a7a", og70s: "#c41230", telecom: "#e66100", shale: "#269e00", hyperLA: "#33b5f0", hyper: "#00808f"};
-const CX_SHORT = {rail: "Railroads", og70s: "O&G 70s-80s", telecom: "Telecoms", shale: "Shale", hyperLA: "Hyperscalers (LA)", hyper: "Hyperscalers"};
+const CX_COL = {rail: "#1f3a7a", og70s: "#c41230", telecom: "#e66100", shale: "#269e00", hyperLA: "#33b5f0", hyper: "#00808f", dotcom: "#b5179e", housing: "#9a7b2f"};
+const CX_SHORT = {rail: "Railroads", og70s: "O&G 70s-80s", telecom: "Telecoms", shale: "Shale", hyperLA: "Hyperscalers (LA)", hyper: "Hyperscalers", dotcom: "Dot-com IT", housing: "Housing"};
+/* cycles BofA leaves out (BEA, annual, true calendar dates in every view) */
+const CX_EXTRA = new Set(["dotcom", "housing"]);
 /* railroads are drawn left of the axis break at 1/4 scale: 1919 sits 10 years before 1970 */
 const cxPos = (k, p) => k === "rail" ? 1960 - (1919 - p) / 4 : p;
 /* BofA: every post-1970 point is drawn three quarters before the end of its four-quarter window (half a year before the start of its final quarter): position P = the four quarters ending P+0.75 */
@@ -2253,6 +2255,10 @@ async function loadCapex() {
      Annual series = calendar-year steps (Y..Y+1); hyperscalers = TTM at the real quarter end, from the TTM to 2022Q1
      (BofA's first point) to the latest filing; the expanded line adds CoreWeave, Nebius and SpaceX AI. */
   const qEnd = q => +q.slice(0, 4) + +q.slice(-1) / 4;
+  const XC = d.extra_cycles || [], dotNow = XC.find(r => r.series === "dotcom_now");
+  const EXTRA = [...CX_EXTRA].map(k => XC.filter(r => r.series === k)).filter(g => g.length).map(g => ({key: g[0].series, label: g[0].label,
+    points: g.flatMap(r => [[r.year, r.pct_gdp, String(r.year)], [r.year + 1, r.pct_gdp, String(r.year)]])}));
+  S.push(...EXTRA);
   const FHS = [];
   ["rail", "og70s", "telecom", "shale"].forEach(k => {
     const rowsK = (d.detail || []).filter(r => r.series === k).map(r => [+r.period, r.firsthand_pct]).sort((a, b) => a[0] - b[0]);
@@ -2261,6 +2267,7 @@ async function loadCapex() {
     FHS.push({key: k, label: by[k] ? by[k].label : k, points: pts});
   });
   FHS.push({key: "hyper", label: "Five hyperscalers (first-hand)", points: (d.extended || []).filter(r => r.ttm_ending >= "2022Q1").map(r => [qEnd(r.ttm_ending), r.pct, `TTM to ${r.ttm_ending}`])});
+  FHS.push(...EXTRA);
   if ((d.expanded7 || []).length) FHS.push({key: "exp", label: "Five + CoreWeave + Nebius + SpaceX AI (first-hand)", points: d.expanded7.map(r => [qEnd(r.ttm_ending), r.total_pct, `TTM to ${r.ttm_ending}`])});
   /* BofA view: continue the hyperscaler line past BofA's last point with the first-hand TTM (same definition; fits
      BofA within ~0.02pp). Kept in PDF placement (TTM end - 0.75) so the Dating switch moves it with BofA's points;
@@ -2276,14 +2283,14 @@ async function loadCapex() {
     const shift = !fhMode && $("#cx-date").value === "end" ? 0.75 : 0, trueDates = fhMode || shift > 0;
     $("#cx-date").disabled = fhMode;
     const series = SS.map(s => ({name: s.label, short: shortOf(s.key, fhMode), color: colOf(s.key), markers: s.key === "exp", dash: s.key === "exp",
-      points: s.points.map(p => ({x: s.key === "rail" ? cxPos("rail", p[0]) : p[0] + shift, y: p[1],
-        note: fhMode ? p[2] : s.key === "rail" ? null : p[2] != null ? `${p[2]} annual value` : cxQ(p[0])}))}));
+      points: s.points.map(p => ({x: s.key === "rail" ? cxPos("rail", p[0]) : CX_EXTRA.has(s.key) ? p[0] : p[0] + shift, y: p[1],
+        note: fhMode || CX_EXTRA.has(s.key) ? `${p[2]} (annual)` : s.key === "rail" ? null : p[2] != null ? `${p[2]} annual value` : cxQ(p[0])}))}));
     if (!fhMode && EXT.length) series.push({name: "Hyperscalers, first-hand after BofA's last point", short: "First-hand", color: colOf("hyperExt"),
       markers: true, dash: true, points: EXT.map(p => ({x: p[0] + shift, y: p[1], note: p[2]}))});
     legend("lg-cx", series.map(s => ({name: s.name, color: s.color, dash: s.dash})));
     const ticks = [{x: 1955, label: "1899"}, {x: 1960, label: "1919"}, {x: 1965, label: "//"}].concat([1970, 1975, 1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025].map(y => ({x: y, label: String(y)})));
     const title = x => x < 1965 ? String(Math.round((x - 1960) * 4 + 1919)) : trueDates ? (x > 2020 ? `Four quarters to Q${Math.round((x % 1) * 4) || 4} ${Math.round((x % 1) * 4) ? Math.floor(x) : Math.floor(x) - 1}` : String(Math.floor(x))) : x > 2020 ? cxQ(x) : "Drawn at " + x.toFixed(2);
-    view("c-cx", hst => lineChart(hst, series, {height: 380, xType: "num", xTicks: ticks, x0: 1954.5, x1: trueDates ? 2027 : 2026, yMin: 0, yMax: 3, yFmt: (v, t) => t ? v.toFixed(1) + "%" : fx(v), mode: "near", xFmt: title}),
+    view("c-cx", hst => lineChart(hst, series, {height: 380, xType: "num", xTicks: ticks, x0: 1954.5, x1: trueDates ? 2027 : 2026, yMin: 0, yMax: 7, yFmt: (v, t) => t ? v.toFixed(1) + "%" : fx(v), mode: "near", xFmt: title}),
       hst => table(hst, [{label: "Series", key: "label"}, {label: fhMode ? "Year / four quarters to" : "Year / chart point", get: r => r.year ?? cxQ(r.pos)}, {label: "% of US GDP", n: 1, get: r => fx(r.v)}],
         fhMode ? SS.flatMap(s => s.points.filter((p, i, a) => i === a.findIndex(q => q[2] === p[2])).map(p => ({label: s.label, year: p[2], v: p[1]})))
         : SS.flatMap(s => s.key === "rail" ? s.points.map(p => ({label: s.label, year: p[0], v: p[1]}))
@@ -2297,7 +2304,7 @@ async function loadCapex() {
       al.push({name: "Hyperscalers, first-hand after BofA's last point", short: "First-hand", color: colOf("hyperExt"), markers: true, dash: true,
         points: EXT.map(p => ({x: p[0] - hs, y: p[1], note: p[2]}))}); }
     legend("lg-cx-al", al.map(s => ({name: s.name, color: s.color, dash: s.dash})));
-    view("c-cx-al", hst => lineChart(hst, al, {height: 340, xType: "num", x0: 0, x1: 22, yMin: 0, yMax: 3, yFmt: (v, t) => t ? v.toFixed(1) + "%" : fx(v), mode: "near", xFmt: v => `Year ${(+v).toFixed(v % 1 ? 2 : 0)} of the cycle`}),
+    view("c-cx-al", hst => lineChart(hst, al, {height: 340, xType: "num", x0: 0, x1: 22, yMin: 0, yMax: 7, yFmt: (v, t) => t ? v.toFixed(1) + "%" : fx(v), mode: "near", xFmt: v => `Year ${(+v).toFixed(v % 1 ? 2 : 0)} of the cycle`}),
       hst => table(hst, [{label: "Series", key: "s"}, {label: "Years since start", n: 1, get: r => r.x.toFixed(2)}, {label: "% of US GDP", n: 1, get: r => fx(r.y)}],
         al.flatMap(s => s.points.map(p => ({s: s.name, x: p.x, y: p.y})))));
 
@@ -2330,17 +2337,17 @@ async function loadCapex() {
 
   const host = $("#cx-tiles"); host.replaceChildren();
   const hy = rows.find(r => r.key === "hyper"), hla = rows.find(r => r.key === "hyperLA");
-  const prior = rows.filter(r => !r.key.startsWith("hyper")).sort((a, b) => b.peak - a.peak);
+  const prior = rows.filter(r => !r.key.startsWith("hyper")).sort((a, b) => b.peak - a.peak), og = rows.find(r => r.key === "og70s");
   const tile = (t, v, d, s) => { const a = h("div", {class: "tile"}, host); h("div", {class: "t"}, a, t); h("div", {class: "v"}, a, v); if (d) h("div", {class: "d"}, a, d); h("div", {class: "s"}, a, s); };
   const xl = (d.extended || []).slice(-1)[0];
   tile("Hyperscaler capex, % of US GDP", fx(hy.last), `${(hy.last / hy.v0).toFixed(1)}× in four years`, `${hy.end} (BofA) · lease-adjusted ${fx(hla.last)}`);
-  if (xl) tile(`First-hand, TTM to ${xl.ttm_ending}`, fx(xl.pct), `$${Math.round(xl.capex_bn)}bn of capex · ${(xl.pct >= prior[1].peak ? "above" : "below")} the O&G 1981 peak`, `SEC filings of the five ÷ BEA GDP, ${EXT.length - 1} quarter${EXT.length === 2 ? "" : "s"} past BofA`);
+  if (xl) tile(`First-hand, TTM to ${xl.ttm_ending}`, fx(xl.pct), `$${Math.round(xl.capex_bn)}bn of capex · ${(xl.pct >= og.peak ? "above" : "below")} the O&G 1981 peak`, `SEC filings of the five ÷ BEA GDP, ${EXT.length - 1} quarter${EXT.length === 2 ? "" : "s"} past BofA`);
   const x7 = (d.expanded7 || []).slice(-1)[0];
-  if (x7) tile(`+ CoreWeave + Nebius + SpaceX AI, TTM to ${x7.ttm_ending}`, fx(x7.total_pct), `$${Math.round(x7.total_bn)}bn · ${Math.abs(Math.round((x7.total_pct - prior[1].peak) * 100)) === 0 ? "level with" : x7.total_pct > prior[1].peak ? "above" : "below"} the O&G 1981 peak (${fx(prior[1].peak)})`, "eight names, SEC filings + SpaceX prospectus ÷ BEA GDP");
+  if (x7) tile(`+ CoreWeave + Nebius + SpaceX AI, TTM to ${x7.ttm_ending}`, fx(x7.total_pct), `$${Math.round(x7.total_bn)}bn · ${Math.abs(Math.round((x7.total_pct - og.peak) * 100)) === 0 ? "level with" : x7.total_pct > og.peak ? "above" : "below"} the O&G 1981 peak (${fx(og.peak)})`, "eight names, SEC filings + SpaceX prospectus ÷ BEA GDP");
   /* compare each past peak with the latest reading: first-hand TTM when it runs past BofA (no lease adjustment, so
      conservative), else BofA's lease-adjusted last point */
   const cur = xl && EXT.length > 1 ? {v: xl.pct, who: "hyperscalers", at: ` (TTM to ${xl.ttm_ending})`} : {v: hla.last, who: "hyperscalers (LA)", at: ""};
-  prior.forEach(r => tile(`${CX_SHORT[r.key]} peak`, fx(r.peak), (cur.v >= r.peak ? `▲ ${cur.who} already above` : `▼ ${cur.who} still below`) + ` by ${Math.abs(Math.round((cur.v - r.peak) * 100))}bp${cur.at}`, `${r.pkAt} · ${r.yrs} years after ${r.start}`));
+  prior.forEach(r => tile(`${CX_SHORT[r.key]} peak`, fx(r.peak), (cur.v >= r.peak ? `▲ ${cur.who} already above` : `▼ ${cur.who} still below`) + ` by ${Math.abs(Math.round((cur.v - r.peak) * 100))}bp${cur.at}`, `${r.pkAt} · ${r.yrs} years after ${r.start}` + (r.key === "dotcom" && dotNow ? ` · ${fx(dotNow.pct_gdp)} in ${dotNow.year}` : CX_EXTRA.has(r.key) ? " · BEA, not in BofA's exhibit" : "")));
   // first-hand check: table per panel + hyperscaler line, BofA vs first-hand extended
   const VERD = {rail: "Exact", og70s: "Exact", shale: "Exact", telecom: "Exact", hyper: "Matches"};
   const chk = (d.check || []).map(c => ({...c, label: by[c.key] ? by[c.key].label : c.key, verdict: VERD[c.key] || ""}));
