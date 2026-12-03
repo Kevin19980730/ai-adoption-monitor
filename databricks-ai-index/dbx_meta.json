@@ -8,13 +8,13 @@
    "y_axis": "% of token volume",
    "colors": {
     "Gemini, Grok": "#6366f1",
-    "Older OpenAI Models": "#6ac5af",
-    "GPT 6 Astra": "#4fbba1",
-    "GPT 6 Luna": "#34b192",
-    "GPT 6.1 Sol": "#19a684",
-    "GPT 6.1 Terra": "#0f9775",
-    "GPT 6.2 Astra": "#0d8467",
-    "GPT 6.2 Sol": "#0b7259",
+    "Older OpenAI Models": "#87bfbf",
+    "GPT 6 Astra": "#66adad",
+    "GPT 6 Luna": "#459c9c",
+    "GPT 6.1 Sol": "#248a8a",
+    "GPT 6.1 Terra": "#0a7878",
+    "GPT 6.2 Astra": "#086868",
+    "GPT 6.2 Sol": "#075757",
     "Older Anthropic Models": "#e6a692",
     "Opus 5": "#e2987f",
     "Fable 5.1": "#de896d",
@@ -64,13 +64,13 @@
    "y_axis": "% of spend",
    "colors": {
     "Gemini, Grok": "#6366f1",
-    "Older OpenAI Models": "#6ac5af",
-    "GPT 6 Astra": "#4fbba1",
-    "GPT 6 Luna": "#34b192",
-    "GPT 6.1 Sol": "#19a684",
-    "GPT 6.1 Terra": "#0f9775",
-    "GPT 6.2 Astra": "#0d8467",
-    "GPT 6.2 Sol": "#0b7259",
+    "Older OpenAI Models": "#87bfbf",
+    "GPT 6 Astra": "#66adad",
+    "GPT 6 Luna": "#459c9c",
+    "GPT 6.1 Sol": "#248a8a",
+    "GPT 6.1 Terra": "#0a7878",
+    "GPT 6.2 Astra": "#086868",
+    "GPT 6.2 Sol": "#075757",
     "Older Anthropic Models": "#e6a692",
     "Opus 5": "#e2987f",
     "Fable 5.1": "#de896d",
@@ -120,15 +120,15 @@
    "y_axis": "% of token volume",
    "colors": {
     "Other": "#f59e0b",
-    "Older Moonshot Models": "#999999",
+    "Older Moonshot Models": "#3c3c3c",
     "Kimi K3": "#5a5a5a",
     "Kimi K3.1 Pro": "#1c1c1c",
     "Older DeepSeek Models": "#b7abfb",
     "DS V4.1 Flash": "#4d3cad",
-    "Older Zhipu Models": "#ee9dbc",
-    "GLM 5.2": "#ea85ab",
-    "GLM 5.3 Flash": "#ce6d91",
-    "GLM 5.3": "#a25673"
+    "Older Zhipu Models": "#dfa6c1",
+    "GLM 5.2": "#c995ae",
+    "GLM 5.3 Flash": "#b2859a",
+    "GLM 5.3": "#9c7487"
    },
    "note": "Input plus output tokens routed through Unity Gateway, including traffic routed to external model providers.",
    "order": [
@@ -204,15 +204,15 @@
    "y_axis": "% of spend",
    "colors": {
     "Other": "#f59e0b",
-    "Older Moonshot Models": "#999999",
+    "Older Moonshot Models": "#3c3c3c",
     "Kimi K3": "#5a5a5a",
     "Kimi K3.1 Pro": "#1c1c1c",
     "Older DeepSeek Models": "#b7abfb",
     "DS V4.1 Flash": "#4d3cad",
-    "Older Zhipu Models": "#ee9dbc",
-    "GLM 5.2": "#ea85ab",
-    "GLM 5.3 Flash": "#ce6d91",
-    "GLM 5.3": "#a25673"
+    "Older Zhipu Models": "#dfa6c1",
+    "GLM 5.2": "#c995ae",
+    "GLM 5.3 Flash": "#b2859a",
+    "GLM 5.3": "#9c7487"
    },
    "note": "Tokens priced at each provider's published list price, with cache reads at the cache-read rate. Includes traffic routed to external model providers; not what Databricks bills.",
    "order": [
@@ -282,12 +282,12 @@
    "Anthropic": "#d97757",
    "DeepSeek": "#6e56f7",
    "Google": "#4285f4",
-   "Meta": "#0866ff",
+   "Meta": "#1a47b8",
    "Moonshot": "#1c1c1c",
-   "OpenAI": "#10a37f",
+   "OpenAI": "#0a7c7c",
    "Reflection AI": "#1e3207",
    "SpaceXSI": "#000000",
-   "Zhipu": "#e87ba4"
+   "Zhipu": "#dfa6c1"
   },
   "panels": {
    "quality": {
@@ -310,5 +310,5 @@
    }
   }
  },
- "last_run": "2026-12-03T03:02:07"
+ "last_run": "2026-12-04T07:05:26"
 }

@@ -1,4 +1,5 @@
 date,title,url,description
+2026-11-16,Introducing the Databricks AI Index: The state of enterprise AI tokenomics,https://www.databricks.com/blog/introducing-databricks-ai-index-state-enterprise-ai-tokenomics,"Introduces the AI Index: which models enterprises adopt, how they spend on them, and how coding agents compare on cost and quality."
 2026-11-04,The Enterprise Case for Open-Weight Models on Databricks,https://www.databricks.com/blog/enterprise-case-open-weight-models-databricks,"Why enterprises run a mix of open-weight and frontier models, weighing cost, data control and governance."
 2026-11-01,The new economics of AI cost management,https://www.databricks.com/blog/ai-cost-management,"An interview on measuring AI by the value it returns per dollar, moving from tokenmaxxing to valuemaxxing."
 2026-10-22,The AI Bill is coming,https://www.databricks.com/blog/ai-bill-coming,"Why AI coding costs rise with usage, and how engineering leaders control them with gateways, routing and visibility."
