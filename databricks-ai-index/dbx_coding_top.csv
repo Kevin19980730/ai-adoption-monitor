@@ -59,3 +59,33 @@ as_of,panel,rank,label,harness,vendor,value,unit
 2026-11-28,time,8,GPT 6 Luna,Claude Code,OpenAI,11.0,minutes
 2026-11-28,time,9,Beam-501B-A23B,Claude Code,Reflection AI,13.5,minutes
 2026-11-28,time,10,Grok 4.7,Codex,SpaceXSI,19.5,minutes
+2026-12-03,cost,1,Muse Ember 1.0,Claude Code,Meta,0.038,usd
+2026-12-03,cost,2,GPT 6 Luna,Claude Code,OpenAI,0.053,usd
+2026-12-03,cost,3,GPT 6.1 Terra,Claude Code,OpenAI,0.12,usd
+2026-12-03,cost,4,GPT 6.2 Sol,Claude Code,OpenAI,0.132,usd
+2026-12-03,cost,5,Claude Haiku 5.5,Claude Code,Anthropic,0.158,usd
+2026-12-03,cost,6,GLM 5.3 Flash,Claude Code,Zhipu,0.178,usd
+2026-12-03,cost,7,Beam-501B-A23B,Claude Code,Reflection AI,0.419,usd
+2026-12-03,cost,8,Muse Spark Open,Claude Code,Meta,0.424,usd
+2026-12-03,cost,9,Claude Sonnet 5.5,Codex,Anthropic,0.45,usd
+2026-12-03,cost,10,GPT 6.2 Astra,Codex,OpenAI,0.725,usd
+2026-12-03,quality,1,Claude Fable 5.1,Claude Code,Anthropic,96.0,percent
+2026-12-03,quality,2,Gemini 4 Hydrogen,Antigravity,Google,94.3,percent
+2026-12-03,quality,3,Muse Wonder,Codex,Meta,94.3,percent
+2026-12-03,quality,4,DeepSeek V4.1 Flash 1017,Codex,DeepSeek,93.1,percent
+2026-12-03,quality,5,Ergo,Claude Code,Amazon,93.1,percent
+2026-12-03,quality,6,Claude Sonnet 5.5,Codex,Anthropic,92.6,percent
+2026-12-03,quality,7,GLM 5.4,Claude Code,Zhipu,92.6,percent
+2026-12-03,quality,8,Claude Fable 5.2,Claude Code,Anthropic,92.0,percent
+2026-12-03,quality,9,Kimi K3.1 Pro,Claude Code,Moonshot,92.0,percent
+2026-12-03,quality,10,Muse Ember 1.0,Claude Code,Meta,92.0,percent
+2026-12-03,time,1,GPT 6.2 Astra,Codex,OpenAI,2.9,minutes
+2026-12-03,time,2,Claude Sonnet 5.5,Codex,Anthropic,3.7,minutes
+2026-12-03,time,3,GPT 6.2 Sol,Claude Code,OpenAI,4.3,minutes
+2026-12-03,time,4,Claude Opus 5.5,Codex,Anthropic,4.8,minutes
+2026-12-03,time,5,Muse Wonder,Codex,Meta,5.2,minutes
+2026-12-03,time,6,GPT 6.1 Terra,Claude Code,OpenAI,5.3,minutes
+2026-12-03,time,7,Claude Haiku 5.5,Claude Code,Anthropic,10.8,minutes
+2026-12-03,time,8,GPT 6 Luna,Claude Code,OpenAI,11.0,minutes
+2026-12-03,time,9,Beam-501B-A23B,Claude Code,Reflection AI,13.5,minutes
+2026-12-03,time,10,GLM 5.4,Claude Code,Zhipu,17.9,minutes
