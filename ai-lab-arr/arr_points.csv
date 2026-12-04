@@ -97,5 +97,6 @@ OpenAI,2026-09-30,50000000000.0,run_rate,OpenAI September 50B,Full company,Annua
 
 
 previously, OpenAI run rate was reported to be ""nearing"" 70B (Axios) or ""about"" 70B (FT) as of September 29.",,,,workbook: 20261105_Anthropic & OpenAI ARR trend (SharePoint copy).xlsx,
+OpenAI,2026-11-30,50000000000.0,run_rate,Nov 2026 50B (WSJ),Full company,Annualized run rate,,Confident,Media report,2026-12-03,The Wall Street Journal,,"OpenAI ended November with an annualized revenue run rate of approximately $50 billion, roughly unchanged from two months earlier and nearly 20% below its internal Q4 outlook (WSJ)",,,,WSJ report; user approved 2026-12-04,flat vs Sep 2026 $50B; ~20% below internal Q4 outlook (muted GPT-6.2 reception)
 OpenAI,2026-12-31,66553684586.2125,extrapolation,,,,,,,,,,,,,,workbook: 20261105_Anthropic & OpenAI ARR trend (SharePoint copy).xlsx,"workbook CAGR extrapolation, not a reported figure"
 OpenAI,2026-12-31,70000000000.0,run_rate,Dec 2026 70B (guide),Full company,Annualized run rate,,Confident,Company guidance,2026-11-20,,,,,,,user-supplied 2026-11-20,"company guidance, not reported: year-end 2026 ARR guide $70B"
