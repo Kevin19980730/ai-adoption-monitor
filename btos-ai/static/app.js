@@ -933,13 +933,14 @@ let AR = null;
 const bn = v => v == null || v === "" ? "–" : v >= 1e12 ? "$" + (v / 1e12).toFixed(2) + "T" : v >= 1e9 ? "$" + (v / 1e9).toFixed(v >= 1e11 ? 0 : 1).replace(/\.0$/, "") + "B" : "$" + Math.round(v / 1e6) + "M";
 const LAB_COLOR = {OpenAI: ENTITY_COLOR.OpenAI, Anthropic: ENTITY_COLOR.Anthropic};
 function drawArr() {
+  const isGuide = p => p.kind === "guidance" || (p.kind === "run_rate" && /guidance/i.test(p.source_type || ""));
   const st = AR.stats, host = $("#arr-tiles"); host.replaceChildren();
   ["Anthropic", "OpenAI"].forEach(co => { const s = st[co]; if (!s) return;
     const a = h("div", {class: "tile"}, host); h("div", {class: "t"}, a, `${co} run-rate ARR`); h("div", {class: "v"}, a, bn(s.value));
     const dd = h("div", {class: "d"}, a);
     if (s.yago) { h("span", {class: "up"}, dd, `▲ ${(s.value / s.yago).toFixed(1)}×`); dd.appendChild(document.createTextNode(" vs a year earlier")); }
     h("div", {class: "s"}, a, `${fmtDate(T(s.date))} · ${s.dec25 ? (s.value / s.dec25).toFixed(1) + "× since end-2025 · " : ""}doubling every ~${s.doubling_months ? s.doubling_months.toFixed(1) : "–"} months (last 6 months)`);
-    const sp = spark(AR.points.filter(p => p.company === co && p.kind === "run_rate").map(p => p.value_usd), LAB_COLOR[co]); if (sp) a.appendChild(sp); });
+    const sp = spark(AR.points.filter(p => p.company === co && p.kind === "run_rate" && !isGuide(p)).map(p => p.value_usd), LAB_COLOR[co]); if (sp) a.appendChild(sp); });
   if (st.ratio) { const a = h("div", {class: "tile"}, host); h("div", {class: "t"}, a, "Anthropic ÷ OpenAI"); h("div", {class: "v"}, a, st.ratio.value.toFixed(2) + "×");
     h("div", {class: "s"}, a, `On ${fmtDate(T(st.ratio.date))} (last date both have data; log-interpolated)` + (AR.crossover ? ` · Anthropic passed OpenAI around ${fmtMonth(T(AR.crossover))}` : "")); }
   if (st.Anthropic && st.OpenAI) { const a = h("div", {class: "tile"}, host); h("div", {class: "t"}, a, "Combined, latest each"); h("div", {class: "v"}, a, bn(st.Anthropic.value + st.OpenAI.value)); h("div", {class: "s"}, a, "Sum of each lab's latest reported run-rate (dates differ)"); }
@@ -947,7 +948,7 @@ function drawArr() {
   const log = $("#arr-scale").value === "log", showX = $("#arr-extrap").checked, showG = $("#arr-guide").checked;
   const S = [];
   ["OpenAI", "Anthropic"].forEach(co => {
-    const pts = AR.points.filter(p => p.company === co && p.kind === "run_rate").sort((a, b) => a.date.localeCompare(b.date));
+    const pts = AR.points.filter(p => p.company === co && p.kind === "run_rate" && !isGuide(p)).sort((a, b) => a.date.localeCompare(b.date));
     const solid = r => !/guidance/i.test(r.source_type) && (/Confident/i.test(r.confidence) || /Company disclosure/i.test(r.source_type));
     S.push({name: co, color: LAB_COLOR[co], points: pts.map(r => ({x: T(r.date), y: r.value_usd, hollow: !solid(r),
       note: [r.label, r.confidence || "no rating", r.source_type, r.report_date ? "reported " + r.report_date : "", r.note].filter(Boolean).join(" · ")}))});
@@ -955,14 +956,14 @@ function drawArr() {
     if (showX && ex && pts.length && pts[pts.length - 1].date < ex.date) S.push({name: co + " year-end extrapolation", short: co + " 2026E", color: LAB_COLOR[co], dash: true, endLabel: false,
       points: [{x: T(pts[pts.length - 1].date), y: pts[pts.length - 1].value_usd}, {x: T(ex.date), y: ex.value_usd, hollow: true, note: ex.note}]});
     // company guidance: a quarter's revenue is shown annualised (× 4) at mid-quarter, i.e. the quarter's average run-rate
-    const gd = AR.points.filter(p => p.company === co && p.kind === "guidance").sort((a, b) => a.date.localeCompare(b.date));
+    const gd = AR.points.filter(p => p.company === co && isGuide(p)).sort((a, b) => a.date.localeCompare(b.date));
     if (showG && gd.length && pts.length) S.push({name: co + " company guidance", short: co + " guide", color: LAB_COLOR[co], dash: "1 4", endLabel: false,
       points: [{x: T(pts[pts.length - 1].date), y: pts[pts.length - 1].value_usd}].concat(gd.map(g => { const q = /quarter/i.test(g.period_type);
         return {x: q ? T(g.date) - 46 * 864e5 : T(g.date), y: g.value_usd * (q ? 4 : 1), hollow: true,
           note: [g.label, q ? `${bn(g.value_usd)} quarterly revenue × 4 = ${bn(g.value_usd * 4)} average run-rate over the quarter` : "", g.note].filter(Boolean).join(" · ")}; }))});
   });
   legend("lg-arr", [{name: "OpenAI", color: LAB_COLOR.OpenAI}, {name: "Anthropic", color: LAB_COLOR.Anthropic}].concat(showX && S.some(s => /extrapolation/.test(s.name)) ? [{name: "Workbook year-end extrapolation", color: "var(--ink-2)", dash: true}] : [])
-    .concat(showG && AR.points.some(p => p.kind === "guidance") ? [{name: "Company guidance", color: "var(--ink-2)", dash: true}] : []));
+    .concat(showG && AR.points.some(isGuide) ? [{name: "Company guidance", color: "var(--ink-2)", dash: true}] : []));
   view("c-arr", hst => lineChart(hst, S, {height: 360, yFmt: bn, log, yMin: log ? 2e7 : 0, mode: "near"}),
     hst => table(hst, [{label: "Date", key: "date"}, {label: "Company", key: "company"}, {label: "Run-rate", key: "value_usd", n: 1, fmt: bn}, {label: "Type", key: "rev_type"}, {label: "Confidence", key: "confidence"}, {label: "Source type", key: "source_type"}, {label: "Reported", key: "report_date"},
       {label: "Source", get: r => r.source1 ? h("a", {href: r.source1, target: "_blank", rel: "noopener noreferrer"}, null, (r.source1.match(/\/\/(?:www\.)?([^/]+)/) || [, "link"])[1]) : (r.note || "–")}, {label: "Quote", get: r => (r.quote || "").slice(0, 220)}],
