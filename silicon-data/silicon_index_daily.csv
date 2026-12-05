@@ -153,6 +153,7 @@ date,index,value,source
 2026-12-01,B300,8.56,silicondata.com public index page
 2026-12-02,B300,8.71,silicondata.com public index page
 2026-12-03,B300,8.71,silicondata.com public index page
+2026-12-04,B300,8.61,silicondata.com public index page
 2026-09-23,GDDR6,19.09,silicondata.com index hub
 2026-09-24,GDDR6,19.09,silicondata.com index hub
 2026-09-25,GDDR6,19.09,silicondata.com index hub
@@ -381,6 +382,7 @@ date,index,value,source
 2026-12-01,H200,3.7,silicondata.com public index page
 2026-12-02,H200,3.72,silicondata.com public index page
 2026-12-03,H200,3.71,silicondata.com public index page
+2026-12-04,H200,3.76,silicondata.com public index page
 2026-09-22,LLM-OPEN,0.4672,silicondata.com index hub
 2026-09-23,LLM-OPEN,0.4663,silicondata.com index hub
 2026-09-24,LLM-OPEN,0.4693,silicondata.com index hub
@@ -595,6 +597,7 @@ date,index,value,source
 2026-12-01,MI300X,2.79,silicondata.com public index page
 2026-12-02,MI300X,2.79,silicondata.com public index page
 2026-12-03,MI300X,3.13,silicondata.com public index page
+2026-12-04,MI300X,3.13,silicondata.com public index page
 2024-09-01,SDA100RT,1.66,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
 2024-09-02,SDA100RT,1.65,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
 2024-09-03,SDA100RT,1.65,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
@@ -1412,6 +1415,7 @@ date,index,value,source
 2026-12-01,SDA100RT,1.74,silicondata.com public index page
 2026-12-02,SDA100RT,1.75,silicondata.com public index page
 2026-12-03,SDA100RT,1.75,silicondata.com public index page
+2026-12-04,SDA100RT,1.75,silicondata.com public index page
 2025-07-31,SDB200RT,5.3,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
 2025-08-01,SDB200RT,5.31,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
 2025-08-02,SDB200RT,5.31,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
@@ -1896,6 +1900,7 @@ date,index,value,source
 2026-12-01,SDB200RT,7.48,silicondata.com public index page
 2026-12-02,SDB200RT,7.49,silicondata.com public index page
 2026-12-03,SDB200RT,7.68,silicondata.com public index page
+2026-12-04,SDB200RT,7.64,silicondata.com public index page
 2024-09-01,SDH100RT,3.4,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
 2024-09-02,SDH100RT,3.33,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
 2024-09-03,SDH100RT,3.32,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
@@ -2712,6 +2717,7 @@ date,index,value,source
 2026-12-01,SDH100RT,3.1,silicondata.com public index page
 2026-12-02,SDH100RT,3.12,silicondata.com public index page
 2026-12-03,SDH100RT,3.21,silicondata.com public index page
+2026-12-04,SDH100RT,3.19,silicondata.com public index page
 2025-12-01,SDLLMTK,1.0867,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
 2025-12-02,SDLLMTK,1.0795,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
 2025-12-03,SDLLMTK,1.0153,workbook: 20261009_GPU rental price (SharePoint copy).xlsx
@@ -3068,3 +3074,4 @@ date,index,value,source
 2026-11-30,SDLLMTK,0.58,silicondata.com public index page
 2026-12-01,SDLLMTK,0.6,silicondata.com public index page
 2026-12-02,SDLLMTK,0.61,silicondata.com public index page
+2026-12-03,SDLLMTK,0.64,silicondata.com public index page

@@ -1,5 +1,5 @@
 {
-"built": "2026-12-04T08:12:09",
+"built": "2026-12-05T08:12:34",
 "quarters": [
 "2023Q1",
 "2023Q2",
@@ -5240,41 +5240,41 @@
 "2024Q2": null,
 "2024Q3": null,
 "2024Q4": null,
-"2025Q1": 16.6,
-"2025Q2": 25.36,
-"2025Q3": 34.61,
-"2025Q4": 73.83,
-"2026Q1": 139.87,
-"2026Q2": 210.95,
-"2026Q3": 317.82
+"2025Q1": 16.1,
+"2025Q2": 24.74,
+"2025Q3": 33.45,
+"2025Q4": 71.61,
+"2026Q1": 135.14,
+"2026Q2": 204.81,
+"2026Q3": 307.72
 },
 "sources": {
 "2025Q1": {
-"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 12 weeks, 2025-03-30, link)",
+"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 12 weeks, 2025-03-28, link)",
 "url": "https://ramp.com/data/ai-index"
 },
 "2025Q2": {
-"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2025-06-29, link)",
+"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2025-06-27, link)",
 "url": "https://ramp.com/data/ai-index"
 },
 "2025Q3": {
-"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2025-09-28, link)",
+"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2025-09-26, link)",
 "url": "https://ramp.com/data/ai-index"
 },
 "2025Q4": {
-"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2025-12-28, link)",
+"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2025-12-26, link)",
 "url": "https://ramp.com/data/ai-index"
 },
 "2026Q1": {
-"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2026-03-29, link)",
+"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2026-03-27, link)",
 "url": "https://ramp.com/data/ai-index"
 },
 "2026Q2": {
-"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2026-06-28, link)",
+"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2026-06-26, link)",
 "url": "https://ramp.com/data/ai-index"
 },
 "2026Q3": {
-"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2026-09-27, link)",
+"text": "(source: Ramp AI Index chart data (tokenVolumes, token_spend), 13 weeks, 2026-09-25, link)",
 "url": "https://ramp.com/data/ai-index"
 }
 }
@@ -5639,5 +5639,5 @@
 "sources": {}
 }
 ],
-"workbook": "20261204_AI capex coverage tracker.xlsx"
+"workbook": "20261205_AI capex coverage tracker.xlsx"
 }
