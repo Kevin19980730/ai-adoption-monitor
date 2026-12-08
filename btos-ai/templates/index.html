@@ -870,6 +870,21 @@
       <div id="arr-gw" class="tblwrap"></div>
     </div>
   </div>
+  <div class="card">
+    <div class="card-head"><div><h2>Application-layer ARR over time</h2><p class="muted">Run-rate milestones for the AI products in the landscape other than the labs, by group. <b>Official sources only</b>: company press releases, blogs, filings and earnings materials, and on-record CEO or founder statements. Press-only or leaked figures are excluded. Dotted lines run to official forward guidance (company or CEO stated). Hollow markers are derived or guided, not reported (Copilot = paid seats × $30/mo; Tesla FSD = paid subscribers × $99/mo). Each point links to its source in the table. Cognition is Devin only until the July 2025 Windsurf merger. Cursor has no official figure after $1B (Nov 2025), and OpenRouter discloses only customer spend, so it is left out.</p></div>
+      <button class="btn small tbl-toggle" data-for="c-arr-apps">Table</button></div>
+    <div class="filters inner"><label>Group <select id="arr-app-grp"></select></label> <label>Scale <select id="arr-app-scale"><option value="log" selected>Log</option><option value="lin">Linear</option></select></label> <label><input type="checkbox" id="arr-app-guide" checked> Official 2026–27 guidance</label></div>
+    <div class="legend" id="lg-arr-apps"></div>
+    <div class="chart" id="c-arr-apps"></div>
+    <h3>Latest and growth</h3>
+    <div id="arr-apps-sum" class="tblwrap"></div>
+  </div>
+  <div class="card">
+    <div class="card-head"><div><h2>Tracked application-layer ARR, quarter-end total</h2><p class="muted">Sum of the companies above at each quarter end. Between milestones each company is interpolated geometrically. After its latest milestone it is held flat (the hatched share, so it reads low), and before its first milestone it counts as zero. The total grows partly because more companies start reporting, so treat it as a floor, not a market size.</p></div>
+      <button class="btn small tbl-toggle" data-for="c-arr-apps-q">Table</button></div>
+    <div class="legend" id="lg-arr-apps-q"></div>
+    <div class="chart" id="c-arr-apps-q"></div>
+  </div>
 </section>
 
 <!-- ===================================================== GPU PRICES -->

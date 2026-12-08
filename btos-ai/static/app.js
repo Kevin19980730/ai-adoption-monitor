@@ -1055,13 +1055,71 @@ function drawArrGrowth() {
   legend("lg-arr-mm", SM.map(s => ({name: s.name, color: s.color, dash: s.dash})));
   view("c-arr-mm", hst => lineChart(hst, SM, {height: 280, yFmt: v => pct(v, 0), mode: "cross", title: x => fmtMonth(x)}), tbl(M, mlab, "Month"));
 }
+/* application-layer ARR milestones (ai-lab-arr/arr_app_points.csv, hand-curated with a source per row) */
+const APP_GROUPS = ["Coding & app builders", "Enterprise agents & search", "Vertical (legal, medical, property)", "Consumer, voice & media", "Public-company AI products"];
+const APP_COL = ["var(--s1)", "var(--s2)", "var(--s3)", "var(--s4)", "var(--s5)", "var(--s6)"];
+function appSeries() {
+  const by = {};
+  (AR.apps || []).forEach(r => { const c = by[r.company] = by[r.company] || {name: r.company, group: r.group, pts: [], guide: []}; (r.basis === "guidance" ? c.guide : c.pts).push(r); });
+  Object.values(by).forEach(c => { c.pts.sort((a, b) => a.date.localeCompare(b.date)); c.guide.sort((a, b) => a.date.localeCompare(b.date)); c.last = c.pts[c.pts.length - 1]; });
+  Object.keys(by).forEach(k => { if (!by[k].pts.length) delete by[k]; });
+  return Object.values(by).sort((a, b) => b.last.arr_musd - a.last.arr_musd);
+}
+/* geometric interpolation between milestones; null before the first; after the last: held flat (flag) */
+function appAt(c, ms) {
+  const P = c.pts.map(p => [T(p.date), p.arr_musd * 1e6]);
+  if (ms < P[0][0]) return null;
+  if (ms >= P[P.length - 1][0]) return {v: P[P.length - 1][1], flat: ms > P[P.length - 1][0]};
+  for (let i = 1; i < P.length; i++) if (ms <= P[i][0]) { const [x0, y0] = P[i - 1], [x1, y1] = P[i]; return {v: y0 * (y1 / y0) ** ((ms - x0) / (x1 - x0)), flat: false}; }
+}
+function drawArrApps() {
+  const all = appSeries(); if (!all.length) return;
+  const sel = $("#arr-app-grp");
+  if (!sel.options.length) { h("option", {value: "top"}, sel, "Top 6 by latest ARR"); APP_GROUPS.filter(g => all.some(c => c.group === g)).forEach(g => h("option", {value: g}, sel, g)); h("option", {value: "all"}, sel, "All (no colours)"); }
+  const g = sel.value, cos = g === "top" ? all.slice(0, 6) : g === "all" ? all : all.filter(c => c.group === g);
+  const log = $("#arr-app-scale").value === "log";
+  const showG = $("#arr-app-guide").checked;
+  const S = cos.map((c, i) => ({name: c.name, color: g === "all" ? "var(--ink-2)" : APP_COL[i % APP_COL.length], endLabel: g !== "all",
+    points: c.pts.map(p => ({x: T(p.date), y: p.arr_musd * 1e6, hollow: p.basis === "derived",
+      note: [p.qualifier, p.basis === "derived" ? p.note : "", p.source_name].filter(Boolean).join(" · ")}))}));
+  if (showG) cos.forEach((c, i) => { if (!c.guide.length) return; const col = S[i].color;
+    S.push({name: c.name + " guidance", short: c.name + " guide", color: col, dash: "1 4", endLabel: g !== "all",
+      points: [{x: T(c.last.date), y: c.last.arr_musd * 1e6}].concat(c.guide.map(p => ({x: T(p.date), y: p.arr_musd * 1e6, hollow: true,
+        note: [p.qualifier, p.source_name, p.publish_date ? "stated " + p.publish_date : ""].filter(Boolean).join(" · ")})))}); });
+  legend("lg-arr-apps", g === "all" ? [] : S.filter(s => !s.dash).map(s => ({name: s.name, color: s.color})).concat(S.some(s => s.dash) ? [{name: "Official guidance", color: "var(--ink-2)", dash: true}] : []));
+  const src = r => r.url ? h("a", {href: r.url, target: "_blank", rel: "noopener noreferrer"}, null, r.source_name || (r.url.match(/\/\/(?:www\.)?([^/]+)/) || [, "link"])[1]) : (r.source_name || "–");
+  view("c-arr-apps", hst => lineChart(hst, S, {height: 380, yFmt: bn, log, yMin: log ? undefined : 0, mode: "near", xFmt: x => fmtMonth(x)}),
+    hst => table(hst, [{label: "Date", key: "date"}, {label: "Company", key: "company"}, {label: "Group", key: "group"}, {label: "ARR", key: "arr_musd", n: 1, fmt: v => bn(v * 1e6)},
+      {label: "Basis", get: r => r.basis === "derived" ? "Derived: " + r.note : r.basis === "guidance" ? r.qualifier || "Guidance" : r.qualifier || "Reported"}, {label: "Source", get: src}, {label: "Published", key: "publish_date"}, {label: "Quote", get: r => r.quote || "–"}],
+      cos.flatMap(c => c.pts.concat(showG ? c.guide : [])).sort((a, b) => a.company.localeCompare(b.company) || b.date.localeCompare(a.date))));
+  // latest + growth (y/y from interpolation, when the series reaches back a year)
+  table($("#arr-apps-sum"), [{label: "Company", key: "name"}, {label: "Group", key: "group"}, {label: "Latest", get: c => bn(c.last.arr_musd * 1e6), n: 1}, {label: "As of", get: c => c.last.date},
+    {label: "First milestone", get: c => `${bn(c.pts[0].arr_musd * 1e6)} (${fmtMonth(T(c.pts[0].date))})`}, {label: "Milestones", get: c => c.pts.length, n: 1},
+    {label: "×  vs a year earlier", n: 1, get: c => { const a = appAt(c, T(c.last.date) - 365 * 864e5); return a ? (c.last.arr_musd * 1e6 / a.v).toFixed(1) + "×" : "–"; }},
+    {label: "Official guidance", get: c => c.guide.length ? c.guide.map(p => `${bn(p.arr_musd * 1e6)} by ${fmtMonth(T(p.date))}`).join("; ") : "–"},
+    {label: "Doubling (months, last 12m)", n: 1, get: c => { const a = appAt(c, T(c.last.date) - 365 * 864e5); const r = a ? c.last.arr_musd * 1e6 / a.v : null; return r && r > 1 ? (12 * Math.log(2) / Math.log(r)).toFixed(1) : "–"; }}],
+    cos);
+  // quarter-end total, stacked by group, with the held-flat part split out
+  const first = Math.min(...all.map(c => T(c.pts[0].date))), lastD = new Date(Math.max(...all.map(c => T(c.last.date))));
+  /* completed quarters only, up to the latest milestone */
+  const qs = []; for (let y = new Date(first).getUTCFullYear(); y <= lastD.getUTCFullYear(); y++) for (const m of [3, 6, 9, 12]) { const ms = Date.UTC(y, m, 0); if (ms >= first && ms <= +lastD && ms <= Date.now()) qs.push(ms); }
+  const groups = APP_GROUPS.filter(gg => all.some(c => c.group === gg));
+  const layers = groups.map((gg, i) => ({name: gg, color: APP_COL[i], values: qs.map(q => all.filter(c => c.group === gg).reduce((a, c) => { const r = appAt(c, q); return a + (r && !r.flat ? r.v : 0); }, 0))}));
+  layers.push({name: "Held flat since latest milestone", color: "var(--neutral-bar)", values: qs.map(q => all.reduce((a, c) => { const r = appAt(c, q); return a + (r && r.flat ? r.v : 0); }, 0))});
+  const ql = ms => { const d = new Date(ms); return "Q" + (d.getUTCMonth() / 3 + 1 | 0) + " '" + String(d.getUTCFullYear()).slice(2); };
+  legend("lg-arr-apps-q", layers.map(L => ({name: L.name, color: L.color, kind: "dot"})));
+  view("c-arr-apps-q", hst => stackCols(hst, qs, layers, {height: 320, yFmt: bn, xLab: ql, tip: ms => ql(ms) + " · total " + bn(layers.reduce((a, L) => a + L.values[qs.indexOf(ms)], 0)), aria: "application-layer ARR by quarter"}),
+    hst => table(hst, [{label: "Quarter end", get: r => ql(r.q)}].concat(layers.map((L, i) => ({label: L.name, n: 1, get: r => bn(L.values[r.i]) }))).concat([{label: "Total", n: 1, get: r => bn(layers.reduce((a, L) => a + L.values[r.i], 0))}, {label: "Companies with data", n: 1, get: r => all.filter(c => appAt(c, r.q)).length}]),
+      qs.map((q, i) => ({q, i})).reverse()));
+}
 async function loadArr() {
   AR = await api("/api/arr");
   if (!AR.points.length) { $("#arr-tiles").textContent = "No ARR data yet - run ai-lab-arr/arr_update.py."; return; }
   ["#arr-scale", "#arr-extrap", "#arr-guide"].forEach(s => $(s).addEventListener("change", drawArr));
   ["#arr-tr-freq", "#arr-tr-meas", "#arr-scale"].forEach(s => $(s).addEventListener("change", drawArrTrend));
   $("#arr-mm-smooth").addEventListener("change", drawArrGrowth);
-  renderArrReview(); drawArr(); drawArrTrend(); drawArrGrowth();
+  ["#arr-app-grp", "#arr-app-scale", "#arr-app-guide"].forEach(s => $(s).addEventListener("change", drawArrApps));
+  renderArrReview(); drawArr(); drawArrTrend(); drawArrGrowth(); drawArrApps();
 }
 
 /* ================================================================ GPU prices (Silicon Data) */
