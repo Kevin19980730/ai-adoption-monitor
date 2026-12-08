@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-07T00:18:42.000Z",
+ "updatedAt": "2026-12-07T23:07:23.000Z",
  "first_day": "2026-09-26",
  "last_full_day": "2026-12-06",
  "partial_day": "2026-12-07",
- "last_run": "2026-12-07 08:22",
+ "last_run": "2026-12-08 08:21",
  "source": "https://opencode.ai/data/",
  "lab_paths": {
   "DeepSeek": "/data/deepseek",
@@ -12,7 +12,7 @@
   "MiniMax": "/data/minimax",
   "Zhipu": "/data/zhipuai",
   "Xiaomi": "/data/xiaomi",
-  "NVIDIA": "/data/nvidia",
-  "Reflection": "/data/reflection"
+  "Reflection": "/data/reflection",
+  "NVIDIA": "/data/nvidia"
  }
 }
