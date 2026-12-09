@@ -2006,7 +2006,6 @@ function drawTeTiles() {
     tile("Input tokens per output token", (+o.prompt_per_completion).toFixed(0) + " : 1", `OpenRouter, all models, 7 days to ${fmtDate(T(o.as_of))}`, d);
   }
 }
-const EL_CAP = 5;  /* a tiny price fall makes the ratio explode; draw at most 5x, tooltip/table keep the real value */
 function drawTeElastic() {
   const src = $("#te-src").value, win = +$("#te-win").value, P = teSrc(src), R = teRoll(P, win);
   if (!P.length) { $("#c-te-idx").textContent = "No data yet."; return; }
@@ -2019,10 +2018,10 @@ function drawTeElastic() {
       ? [{label: "Week of", key: "d"}, {label: "Paid tokens (Jan 5 = 1×)", n: 1, get: r => r.vol.toFixed(2) + "×"}, {label: "Paid spend (Jan 5 = 1×)", n: 1, get: r => r.spend.toFixed(2) + "×"}, {label: "Price per token (Jan 5 = 1×)", n: 1, get: r => (r.spend / r.vol).toFixed(3) + "×"}]
       : [{label: src === "ramp" ? "Week ending" : "7 days to", get: r => src === "ramp" ? wkEndIso(r.d) : r.d}, {label: "Tokens", n: 1, get: r => tokN(r.vol)}, {label: "Spend", n: 1, get: r => usdN(r.spend)}, {label: "$ / M tokens", n: 1, get: r => perM(r.spend / r.vol * 1e6)}], [...P].reverse()));
   const E = R.filter(r => r.dv != null), ys = E.map(r => r.el).filter(v => v != null);
-  const S2 = [{name: "Elasticity", color: "var(--s1)", points: E.map(r => ({x: T(r.d), y: r.el == null ? null : Math.min(r.el, EL_CAP), note: (r.el > EL_CAP ? `elasticity ${r.el.toFixed(1)}×, drawn at the ${EL_CAP}× cap · ` : "") + `tokens ${signPct(Math.expm1(r.dv))}, price ${signPct(Math.expm1(r.dp))}, spend ${signPct(Math.expm1(r.ds))} since ${r.base}`}))},
+  const S2 = [{name: "Elasticity", color: "var(--s1)", points: E.map(r => ({x: T(r.d), y: r.el, note: `tokens ${signPct(Math.expm1(r.dv))}, price ${signPct(Math.expm1(r.dp))}, spend ${signPct(Math.expm1(r.ds))} since ${r.base}`}))},
     {name: "1 = spend flat", color: "var(--axis)", dash: true, markers: false, points: E.map(r => ({x: T(r.d), y: 1}))}];
   legend("lg-te-el", S2.map(s => ({name: s.name, color: s.color, dash: s.dash})));
-  view("c-te-el", hst => lineChart(hst, S2, {height: 300, yFmt: v => v.toFixed(1) + "×", yMin: Math.min(0, ...ys), yMax: ys.some(v => v > EL_CAP) ? EL_CAP : undefined, mode: "cross", endLabels: false, title: x => `${win} weeks to ${fmtDate(x)}`}),
+  view("c-te-el", hst => lineChart(hst, S2, {height: 300, yFmt: v => v.toFixed(1) + "×", yMin: Math.min(0, ...ys), mode: "cross", endLabels: false, title: x => `${win} weeks to ${fmtDate(x)}`}),
     hst => table(hst, [{label: "To", key: "d"}, {label: "From", key: "base"}, {label: "Tokens", n: 1, get: r => signPct(Math.expm1(r.dv), 1)}, {label: "Price", n: 1, get: r => signPct(Math.expm1(r.dp), 1)},
       {label: "Spend", n: 1, get: r => signPct(Math.expm1(r.ds), 1)}, {label: "Elasticity", n: 1, get: r => r.el == null ? "–" : r.el.toFixed(2)}], [...E].reverse()));
   $("#te-el-note").textContent = src === "orb"
