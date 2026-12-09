@@ -20,6 +20,7 @@ const SEC_FILINGS = [["EDGAR filings MSFT", "https://www.sec.gov/cgi-bin/browse-
                      ["META", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801&type=10-&dateb=&owner=include&count=40"],
                      ["ORCL", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=10-&dateb=&owner=include&count=40"]];
 const OR_CHART = ["OpenRouter weekly tokens (model-rankings-chart)", ORR + "model-rankings-chart"];
+const SOA_V11 = ["OpenRouter State of AI 2026, Fig. V.11 (chart data)", "https://openrouter.ai/state-of-ai-2026.json"];
 const OR_REQ = ["OpenRouter weekly requests", ORR + "model-rankings-chart?metric=requests"];
 const OR_APPS = ["OpenRouter top apps", ORR + "apps"];
 const OR_MODELS = ["OpenRouter model list & prices", "https://openrouter.ai/api/v1/models"];
@@ -70,8 +71,8 @@ const SOURCES = {
   "c-mv-api": [...MENLO, ["2025 Mid-Year LLM Market Update", "https://menlovc.com/perspective/2025-mid-year-llm-market-update/"]],
   "c-mv-spend": MENLO, "c-mv-cat": MENLO, "c-mv-tier": MENLO, "c-mv-app": MENLO,
   "c-aei-auto": AEI, "c-aei-use": AEI, "c-aei-occ": AEI, "c-aei-collab": AEI, "c-aei-time": AEI, "c-aei-task": AEI, "c-aei-req": AEI,
-  "c-te-idx": [RP_VOL, RP_PX, OR_CHART],
-  "c-te-el": [RP_VOL, RP_PX, OR_CHART],
+  "c-te-idx": [SOA_V11, RP_VOL, RP_PX, OR_CHART],
+  "c-te-el": [SOA_V11, RP_VOL, RP_PX, OR_CHART],
   "c-te-open": [OR_CHART, OR_MODELS],
   "c-te-m": [["SemiAnalysis InferenceX API", "https://inferencex.semianalysis.com/api/v1/availability"], OR_MODELS],
   "c-te-tpr": [OR_CHART, OR_REQ],

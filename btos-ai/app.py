@@ -1010,6 +1010,13 @@ def tokenecon():
     osh = or_csv("openrouter_open_share.csv")
     if not osh.empty:
         out["openrouter"] = records(osh.fillna(""))
+    # OpenRouter's own billed figures (State of AI 2026, Fig. V.11): weekly paid tokens and paid spend, indexed to Jan 5
+    sp = SOAD / "soa_figures.json"
+    soa = cached("soa:figs", [sp], lambda: json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else {})
+    if soa.get("charts", {}).get("III.11"):
+        S = {s["name"]: dict(map(tuple, s["pts"])) for s in soa["charts"]["III.11"]["views"][0]["series"]}
+        out["or_billed"] = [[w, S["Tokens"][w], S["Spend"][w]] for w in sorted(S["Tokens"]) if w in S["Spend"]]
+        out["or_billed_meta"] = {"fig": soa["figs"].get("III.11", {}), "data_through": soa.get("data_through")}
     # 3. inference margin per GPU
     im = im_csv("inference_margin_monthly.csv")
     if not im.empty:

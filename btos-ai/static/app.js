@@ -1970,6 +1970,7 @@ function teRoll(pts, weeks) {
   });
 }
 function teSrc(src) {
+  if (src === "orb") return (TE.or_billed || []).map(r => ({d: r[0], vol: r[1], spend: r[2]}));
   if (src === "ramp") return (TE.ramp || []).map(r => ({d: r[0], vol: r[1], spend: r[2]}));
   return (TE.openrouter || []).filter(r => r.spend_cached_usd && r.priced_token_share).map(r => ({d: r.as_of, vol: r.total_tokens * r.priced_token_share, spend: r.spend_cached_usd}));
 }
@@ -1981,6 +1982,12 @@ function drawTeTiles() {
     const d = h("div", {class: "d"}); h("span", {class: r.ds >= 0 ? "up" : "down"}, d, "spend " + signPct(Math.expm1(r.ds)));
     d.appendChild(document.createTextNode(` · tokens ${signPct(Math.expm1(r.dv))} · price ${signPct(Math.expm1(r.dp))}`));
     tile("Usage vs price, 13 weeks (Ramp)", r.el == null ? "–" : r.el.toFixed(2) + "×", `Elasticity, weeks of ${dShort(r.base)} → ${dShort(r.d)}. Above 1 = spend grows as prices fall.`, d);
+  }
+  const ob = teRoll(teSrc("orb"), 13).filter(r => r.dv != null), q = ob[ob.length - 1];
+  if (q) {
+    const d = h("div", {class: "d"}); h("span", {class: q.ds >= 0 ? "up" : "down"}, d, "spend " + signPct(Math.expm1(q.ds)));
+    d.appendChild(document.createTextNode(` · paid tokens ${signPct(Math.expm1(q.dv))} · price ${signPct(Math.expm1(q.dp))}`));
+    tile("Usage vs price, 13 weeks (OpenRouter billed)", q.el == null ? "–" : q.el.toFixed(2) + "×", `Weeks of ${dShort(q.base)} → ${dShort(q.d)}, State of AI 2026 Fig. V.11.`, d);
   }
   const o = (TE.openrouter || []).slice(-1)[0];
   if (o) {
@@ -1999,6 +2006,7 @@ function drawTeTiles() {
     tile("Input tokens per output token", (+o.prompt_per_completion).toFixed(0) + " : 1", `OpenRouter, all models, 7 days to ${fmtDate(T(o.as_of))}`, d);
   }
 }
+const EL_CAP = 5;  /* a tiny price fall makes the ratio explode; draw at most 5x, tooltip/table keep the real value */
 function drawTeElastic() {
   const src = $("#te-src").value, win = +$("#te-win").value, P = teSrc(src), R = teRoll(P, win);
   if (!P.length) { $("#c-te-idx").textContent = "No data yet."; return; }
@@ -2006,16 +2014,20 @@ function drawTeElastic() {
   const S1 = [["Tokens", "v", "var(--s1)"], ["Spend", "s", "var(--s4)"], ["Price per token", "p", "var(--s2)"]].map(([nm, k, c]) => ({name: nm, color: c, markers: false, points: idx.map(r => ({x: T(r.d), y: r[k]}))}));
   legend("lg-te-idx", S1.map(s => ({name: s.name, color: s.color})));
   const t0 = fmtDate(T(b.d));
-  view("c-te-idx", hst => lineChart(hst, S1, {height: 300, log: true, yFmt: v => v >= 100 ? Math.round(v) : v.toFixed(v < 10 ? 1 : 0), mode: "cross", endLabels: false, title: x => (src === "ramp" ? "Week ending " + wkEnd(x) : "7 days to " + fmtDate(x)) + ` (index, ${t0} = 100)`}),
-    hst => table(hst, [{label: src === "ramp" ? "Week ending" : "7 days to", get: r => src === "ramp" ? wkEndIso(r.d) : r.d}, {label: "Tokens", n: 1, get: r => tokN(r.vol)}, {label: "Spend", n: 1, get: r => usdN(r.spend)}, {label: "$ / M tokens", n: 1, get: r => perM(r.spend / r.vol * 1e6)}], [...P].reverse()));
+  view("c-te-idx", hst => lineChart(hst, S1, {height: 300, log: true, yFmt: v => v >= 100 ? Math.round(v) : v.toFixed(v < 10 ? 1 : 0), mode: "cross", endLabels: false, title: x => (src === "ramp" ? "Week ending " + wkEnd(x) : src === "orb" ? "Week of " + fmtDate(x) : "7 days to " + fmtDate(x)) + ` (index, ${t0} = 100)`}),
+    hst => table(hst, src === "orb"
+      ? [{label: "Week of", key: "d"}, {label: "Paid tokens (Jan 5 = 1×)", n: 1, get: r => r.vol.toFixed(2) + "×"}, {label: "Paid spend (Jan 5 = 1×)", n: 1, get: r => r.spend.toFixed(2) + "×"}, {label: "Price per token (Jan 5 = 1×)", n: 1, get: r => (r.spend / r.vol).toFixed(3) + "×"}]
+      : [{label: src === "ramp" ? "Week ending" : "7 days to", get: r => src === "ramp" ? wkEndIso(r.d) : r.d}, {label: "Tokens", n: 1, get: r => tokN(r.vol)}, {label: "Spend", n: 1, get: r => usdN(r.spend)}, {label: "$ / M tokens", n: 1, get: r => perM(r.spend / r.vol * 1e6)}], [...P].reverse()));
   const E = R.filter(r => r.dv != null), ys = E.map(r => r.el).filter(v => v != null);
-  const S2 = [{name: "Elasticity", color: "var(--s1)", points: E.map(r => ({x: T(r.d), y: r.el, note: `tokens ${signPct(Math.expm1(r.dv))}, price ${signPct(Math.expm1(r.dp))}, spend ${signPct(Math.expm1(r.ds))} since ${r.base}`}))},
+  const S2 = [{name: "Elasticity", color: "var(--s1)", points: E.map(r => ({x: T(r.d), y: r.el == null ? null : Math.min(r.el, EL_CAP), note: (r.el > EL_CAP ? `elasticity ${r.el.toFixed(1)}×, drawn at the ${EL_CAP}× cap · ` : "") + `tokens ${signPct(Math.expm1(r.dv))}, price ${signPct(Math.expm1(r.dp))}, spend ${signPct(Math.expm1(r.ds))} since ${r.base}`}))},
     {name: "1 = spend flat", color: "var(--axis)", dash: true, markers: false, points: E.map(r => ({x: T(r.d), y: 1}))}];
   legend("lg-te-el", S2.map(s => ({name: s.name, color: s.color, dash: s.dash})));
-  view("c-te-el", hst => lineChart(hst, S2, {height: 300, yFmt: v => v.toFixed(1) + "×", yMin: Math.min(0, ...ys), mode: "cross", endLabels: false, title: x => `${win} weeks to ${fmtDate(x)}`}),
+  view("c-te-el", hst => lineChart(hst, S2, {height: 300, yFmt: v => v.toFixed(1) + "×", yMin: Math.min(0, ...ys), yMax: ys.some(v => v > EL_CAP) ? EL_CAP : undefined, mode: "cross", endLabels: false, title: x => `${win} weeks to ${fmtDate(x)}`}),
     hst => table(hst, [{label: "To", key: "d"}, {label: "From", key: "base"}, {label: "Tokens", n: 1, get: r => signPct(Math.expm1(r.dv), 1)}, {label: "Price", n: 1, get: r => signPct(Math.expm1(r.dp), 1)},
       {label: "Spend", n: 1, get: r => signPct(Math.expm1(r.ds), 1)}, {label: "Elasticity", n: 1, get: r => r.el == null ? "–" : r.el.toFixed(2)}], [...E].reverse()));
-  $("#te-el-note").textContent = src === "ramp"
+  $("#te-el-note").textContent = src === "orb"
+    ? "OpenRouter billed (State of AI 2026, Fig. V.11): what users were actually billed on paid traffic, so caching discounts, provider discounts and fees are in the price. Excludes free models, BYOK, resellers and internal accounts. OpenRouter publishes only the index (week of 5 Jan 2026 = 1×), not levels, and the series stops at the week of 23 Nov 2026; it updates only when OpenRouter revises the report."
+    : src === "ramp"
     ? "Ramp: only models with both billed spend and tokens in a week, so tokens and spend cover the same sample. Ramp's customer base grows every month, which inflates tokens and spend alike. The price change and elasticity are cleaner reads than the levels."
     : "OpenRouter: priced tokens only (free variants excluded), list prices with 80% of input billed at the cached rate. Weekly snapshots start in June 2026 (Wayback captures), so the 13-week window has few points yet.";
 }
