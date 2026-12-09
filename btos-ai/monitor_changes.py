@@ -35,6 +35,7 @@ SOURCES = {
     "Vercel AI Gateway": ("vercel", 4, 1, "daily"),
     "OpenCode Data": ("opencode", 4, 1, "daily"),
     "Menlo enterprise survey": ("menlo", 400, 60, "annual report"),
+    "OpenRouter State of AI": ("soa", 400, 10, "annual report"),
     "Anthropic Economic Index": ("aei", 150, 30, "irregular releases (about quarterly)"),
     "Silicon Data GPU prices": ("gpu", 5, 1, "daily"),
     "FRED credit & rates": ("credit", 6, 1, "daily"),
@@ -157,6 +158,13 @@ def _build_series():
         dsp = mv[mv.metric == "deployment_spend"]
         add("menlo_spend", "Enterprise AI deployment spend (Menlo)", "Menlo enterprise survey",
             _pts(dsp.period.astype(str) + "-09-30", dsp.value * 1e9), "usd", "rel")
+    soa = WS / "openrouter-state-of-ai" / "soa_figures.json"
+    _READ.add(soa)
+    if soa.exists():
+        sd = json.loads(soa.read_text(encoding="utf-8"))
+        ag = next(x for x in sd["charts"]["I.2"]["series"] if x["name"] == "Tokens")["pts"]
+        me = (pd.to_datetime([m + "-01" for m, _ in ag]) + pd.offsets.MonthEnd(0)).strftime("%Y-%m-%d")
+        add("soa_agentic", "Agentic keys' share of OpenRouter tokens (State of AI)", "OpenRouter State of AI", _pts(me, [v for _, v in ag]), "share", "pp")
     ae = _csv("anthropic-economic-index/aei_api_overall.csv")
     if not ae.empty:
         for m, nm in (("use_case_work_pct", "Work share of Claude API use (Anthropic EI)"), ("automation_pct", "Automation share of Claude API use (Anthropic EI)")):

@@ -904,6 +904,34 @@ def vercel_labs():
                     "observed": str(h.observed_at.dropna().astype(str).max())})
 
 
+# ---------------------------------------------------------------- OpenRouter State of AI (annual report, chart data JSON)
+SOAD = HERE.parent / "openrouter-state-of-ai"
+
+
+@app.route("/api/state-of-ai")
+def state_of_ai():
+    """OpenRouter 'State of AI 2026' figures (soa_update.py slims the report's chart-data JSON), plus an implied
+    weekly spend: report tokens x blended $/1M paid tokens (an upper bound: total tokens include free/BYOK), next to
+    this monitor's own OpenRouter revenue estimate (openrouter_revenue.py) by Monday-start week."""
+    p = SOAD / "soa_figures.json"
+    d = cached("soa:figs", [p], lambda: json.loads(p.read_text(encoding="utf-8")) if p.exists() else {})
+    if not d:
+        return jsonify({"charts": {}})
+    tokw = {w: v for w, v in d["yoy"]["tiles"][0]["pts"]}
+    price = {w: v for w, v in next(s for s in d["charts"]["III.1"]["views"][0]["series"])["pts"]}
+    implied = [{"week": w, "tokens": tokw[w], "price": price[w], "spend": tokw[w] * price[w] / 1e6}
+               for w in sorted(price) if w in tokw]
+    own = []
+    co = or_csv("openrouter_company_revenue_daily.csv")
+    if not co.empty:
+        g = co[co.partial == 0].groupby("date")[["tokens", "revenue_usd"]].sum()
+        g.index = pd.to_datetime(g.index)
+        wk = g.groupby(g.index - pd.to_timedelta(g.index.weekday, unit="D")).agg(["sum", "count"])
+        own = [{"week": i.strftime("%Y-%m-%d"), "tokens": float(r[("tokens", "sum")]), "spend": float(r[("revenue_usd", "sum")])}
+               for i, r in wk.iterrows() if r[("revenue_usd", "count")] == 7]
+    return jsonify({**d, "implied_spend": implied, "own_spend": own})
+
+
 # ---------------------------------------------------------------- Menlo Ventures: enterprise AI spend survey (curated, annual)
 MVD = HERE.parent / "menlo-enterprise-ai"
 

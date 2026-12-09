@@ -36,6 +36,7 @@
       <div class="tab-group" role="group" aria-label="Model layer"><span class="tg-label">Model</span>
         <a href="#arr" role="tab" data-tab="arr">Lab ARR (OpenAI &amp; Anthropic)</a>
         <a href="#tokens" role="tab" data-tab="tokens">Tokens (OpenRouter)</a>
+        <a href="#soa" role="tab" data-tab="soa">State of AI 2026 (OpenRouter)</a>
         <a href="#ramp" role="tab" data-tab="ramp">Business tokens (Ramp)</a>
         <a href="#databricks" role="tab" data-tab="databricks">Enterprise tokens (Databricks)</a>
         <a href="#vercel" role="tab" data-tab="vercel">Gateway share by lab (Vercel)</a>
@@ -504,6 +505,162 @@
     </div>
   </div>
   <p class="muted small">Source: <a href="https://vercel.com/ai-gateway/leaderboards/labs" target="_blank" rel="noopener">vercel.com/ai-gateway/leaderboards/labs</a>, open-data export (CC BY 4.0), archived daily at 07:45 by vercel_ai_gateway_leaderboard/update.py · <span id="vg-run"></span></p>
+</section>
+
+<!-- ===================================================== OPENROUTER STATE OF AI 2026 (annual report) -->
+<section id="tab-soa" class="tab" hidden>
+  <div class="tiles" id="soa-tiles"></div>
+  <div class="note warn"><h3><span class="ico" aria-hidden="true">!</span> One router&rsquo;s view, published once a year</h3>
+    <p>OpenRouter&rsquo;s annual report covers every request routed through its API (Dec 2025&ndash;Nov 2026, against Dec 2024&ndash;Nov 2025). It is a broad cross-model sample but not the market: Anthropic, OpenAI and Google sell mostly direct. Every chart here is drawn from the chart data OpenRouter publishes with the report. <b>No dollar amounts are disclosed.</b> Spend appears only as shares, growth multiples and blended $ per 1M tokens; the implied-spend card multiplies the last of those by tokens. &ldquo;Agentic&rdquo; is OpenRouter&rsquo;s classifier: a key scoring &ge;0.5 on 7 behaviour signals (tool-call rate, gaps between requests, turns per conversation), not a statement about who is behind it. <span id="soa-status"></span></p></div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-head"><div><h2>Tokens per week through OpenRouter</h2><p class="muted">All tokens (input + output), Nov 2024&ndash;Nov 2026, log scale. <a class="soa-fig" data-fig="0.1"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-tok">Table</button></div>
+      <div class="chart" id="c-soa-tok"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>Implied spend per week</h2><p class="muted">Report tokens &times; report blended $/1M paid tokens. An <b>upper bound</b>: the token total includes free and BYOK traffic that the price excludes. Dashed: this monitor&rsquo;s own estimate (model activity &times; effective prices, Tokens tab). <a class="soa-fig" data-fig="III.1"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-spend">Table</button></div>
+      <div class="legend" id="lg-soa-spend"></div>
+      <div class="chart" id="c-soa-spend"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-head"><div><h2>Weekly tokens by key type</h2><p class="muted">Agentic tokens passed human tokens in the week of 2 Feb 2026. <a class="soa-fig" data-fig="I.1"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-agw">Table</button></div>
+      <div class="legend" id="lg-soa-agw"></div>
+      <div class="chart" id="c-soa-agw"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>Agentic keys&rsquo; share of traffic</h2><p class="muted">Monthly share sent by agentic keys, by measure. <a class="soa-fig" data-fig="I.2"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-ags">Table</button></div>
+      <div class="legend" id="lg-soa-ags"></div>
+      <div class="chart" id="c-soa-ags"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-head"><div><h2>Cached share of input tokens</h2><p class="muted">Weekly, by key type. <a class="soa-fig" data-fig="I.5"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-cache">Table</button></div>
+      <div class="legend" id="lg-soa-cache"></div>
+      <div class="chart" id="c-soa-cache"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>Input tokens per output token</h2><p class="muted">Paid traffic, weekly, log scale. <a class="soa-fig" data-fig="III.6"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-io">Table</button></div>
+      <div class="legend" id="lg-soa-io"></div>
+      <div class="chart" id="c-soa-io"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div><h2>Per-request profile, agentic vs human keys</h2><p class="muted">Monthly averages per request. <a class="soa-fig" data-fig="I.4"></a></p></div>
+      <button class="btn small tbl-toggle" data-for="c-soa-req">Table</button></div>
+    <div class="filters inner"><label>Measure <select id="soa-req-m"></select></label></div>
+    <div class="legend" id="lg-soa-req"></div>
+    <div class="chart" id="c-soa-req"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-head"><div><h2>Open-weight share of tokens and spend</h2><p class="muted">Weekly, stealth models excluded. <a class="soa-fig" data-fig="II.1"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-open">Table</button></div>
+      <div class="legend" id="lg-soa-open"></div>
+      <div class="chart" id="c-soa-open"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>Open-weight labs: spend vs tokens</h2><p class="muted">Share of open-weight totals (bar = spend, tick = tokens). <a class="soa-fig" data-fig="II.2"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-olab">Table</button></div>
+      <div class="filters inner"><label>Period <select id="soa-olab-p"></select></label></div>
+      <div class="chart" id="c-soa-olab"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div><h2>Closed frontier race: share of spend across Anthropic, OpenAI, Google and xAI</h2><p class="muted" id="soa-fr-sub"></p><p class="muted"><a class="soa-fig" data-fig="II.4"></a></p></div>
+      <button class="btn small tbl-toggle" data-for="c-soa-fr">Table</button></div>
+    <div class="filters inner"><label>View <select id="soa-fr-v"></select></label></div>
+    <div class="legend" id="lg-soa-fr"></div>
+    <div class="chart" id="c-soa-fr"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><div><h2>Coding: share by lab</h2><p class="muted">Requests classified as programming, 4-week rolling average, ten largest labs. <a class="soa-fig" data-fig="II.5b"></a></p></div>
+      <button class="btn small tbl-toggle" data-for="c-soa-code">Table</button></div>
+    <div class="filters inner"><label>Measure <select id="soa-code-m"><option value="0">Tokens</option><option value="1">Spend</option></select></label></div>
+    <div class="legend" id="lg-soa-code"></div>
+    <div class="chart" id="c-soa-code"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-head"><div><h2>Blended price per 1M paid tokens</h2><p class="muted">Weekly spend &divide; paid tokens, log scale. <a class="soa-fig" data-fig="III.1"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-price">Table</button></div>
+      <div class="legend" id="lg-soa-price"></div>
+      <div class="chart" id="c-soa-price"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>Paid tokens, spend and price, indexed</h2><p class="muted">Week of 5 Jan 2026 = 1&times;, log scale. <a class="soa-fig" data-fig="III.11"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-idx">Table</button></div>
+      <div class="legend" id="lg-soa-idx"></div>
+      <div class="chart" id="c-soa-idx"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-head"><div><h2>Why price per token fell</h2><p class="muted" id="soa-wf-sub"></p><p class="muted"><a class="soa-fig" data-fig="III.2"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-wf">Table</button></div>
+      <div class="chart" id="c-soa-wf"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>Price decline by lab and by key type</h2><p class="muted">$ per 1M paid tokens, Jan 5 &rarr; Nov 9, and each driver&rsquo;s contribution. <a class="soa-fig" data-fig="III.7"></a> · <a class="soa-fig" data-fig="III.8"></a></p></div></div>
+      <div id="soa-labwf"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-head"><div><h2>Tokens by model age</h2><p class="muted">Monthly share of tokens by how long the model had been live. <a class="soa-fig" data-fig="II.8"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-age">Table</button></div>
+      <div class="legend" id="lg-soa-age"></div>
+      <div class="chart" id="c-soa-age"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>Price per 1M tokens by task</h2><p class="muted">Average effective price; hover for share of classified tokens. <a class="soa-fig" data-fig="III.9"></a></p></div>
+        <button class="btn small tbl-toggle" data-for="c-soa-task">Table</button></div>
+      <div class="chart" id="c-soa-task"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-head"><div><h2>Agentic share of each lab&rsquo;s tokens</h2><p class="muted">Monthly. <a class="soa-fig" data-fig="I.3b"></a></p></div></div>
+      <div id="soa-labag"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>What each lab&rsquo;s tokens are used for</h2><p class="muted">Share of each lab&rsquo;s classified tokens by task group. <a class="soa-fig" data-fig="I.7"></a></p></div></div>
+      <div id="soa-labtask"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div class="card-head"><div><h2>Benchmarks vs usage, November</h2><p class="muted">Artificial Analysis Intelligence Index vs share of OpenRouter tokens and spend. <a class="soa-fig" data-fig="II.6"></a></p></div></div>
+      <div id="soa-iq"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>Successor list prices</h2><p class="muted">$ per 1M tokens at January&rsquo;s platform token mix. <a class="soa-fig" data-fig="III.5"></a></p></div></div>
+      <div id="soa-succ"></div>
+      <div class="card-head" style="margin-top:14px"><div><h2>The year in numbers</h2><p class="muted"><a class="soa-fig" data-fig="M.1"></a></p></div></div>
+      <div id="soa-yoy"></div>
+    </div>
+  </div>
+  <p class="muted small">Source: <a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener">OpenRouter, State of AI 2026</a>, chart data from <a href="https://openrouter.ai/state-of-ai-2026.json" target="_blank" rel="noopener">state-of-ai-2026.json</a>, extracted by openrouter-state-of-ai/soa_update.py · <span id="soa-run"></span></p>
 </section>
 
 <!-- ===================================================== OPENCODE DATA: CODING-AGENT TOKENS -->

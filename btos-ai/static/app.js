@@ -1575,6 +1575,158 @@ function drawVercel() {
       {label: "Spend ÷ tokens", n: 1, get: r => r.tok ? (r.sp / r.tok).toFixed(2) + "×" : "–"}], rows));
 }
 
+/* ================================================================ OpenRouter State of AI 2026 (annual report) */
+let SOA = null;
+const soaMon = m => MON[+m.slice(5, 7) - 1] + " " + m.slice(2, 4);
+const soaSer = (name, pts, color, dash) => ({name, color, dash, points: pts.filter(p => p[1] != null).map(p => ({x: T(p[0]), y: p[1]}))});
+const usdM = v => v == null ? "–" : "$" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + "M";
+const usd2 = v => v == null ? "–" : "$" + (v >= 1 ? v.toFixed(2) : v >= 0.1 ? v.toFixed(3) : v.toFixed(4));
+const ppt = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v * 100).toFixed(0) + " pt";
+function soaHeat(host, cols, rows, fmt) {
+  const cell = v => { const s = h("span", {class: "heat"}, null, v == null ? "–" : fmt(v)); if (v != null) s.style.cssText = `display:block;padding:1px 4px;border-radius:3px;background:color-mix(in srgb, var(--s1) ${Math.round(Math.min(1, v) * 70)}%, transparent)`; return s; };
+  table(host, [{label: "", get: r => r[0]}, ...cols.map((c, j) => ({label: c, n: 1, get: r => cell(r[1][j])}))], rows);
+}
+async function loadSoa() {
+  SOA = await api("/api/state-of-ai");
+  const C = SOA.charts || {};
+  if (!C["I.1"]) { $("#soa-tiles").textContent = "No report data - run openrouter-state-of-ai/soa_update.py."; return; }
+  document.querySelectorAll("#tab-soa .soa-fig").forEach(a => { const f = SOA.figs[a.dataset.fig]; if (f) { a.textContent = f.label; a.href = f.url; a.target = "_blank"; a.rel = "noopener"; } });
+  $("#soa-status").textContent = SOA.status + " Data through " + fmtDate(T(SOA.data_through)) + ".";
+  $("#soa-run").textContent = "extracted " + SOA.fetched;
+  // ---- tiles
+  const host = $("#soa-tiles"); host.replaceChildren();
+  const tile = (t, v, sub) => { const a = h("div", {class: "tile"}, host); h("div", {class: "t"}, a, t); h("div", {class: "v"}, a, v); h("div", {class: "s"}, a, sub); };
+  const tk = SOA.yoy.tiles[0], wk = tk.pts, lastW = wk[wk.length - 1], yAgo = wk[wk.length - 53];
+  const yoyRow = (C["M.1"].rows || []).find(r => r[0] === "Tokens");
+  tile("Tokens, Dec 2025–Nov 2026", tok(tk.y2), (yoyRow ? yoyRow[3] : "") + " vs prior year (" + tok(tk.y1) + ")");
+  tile("Tokens, week of " + dShort(lastW[0]), tok(lastW[1]), yAgo ? (lastW[1] / yAgo[1]).toFixed(0) + "× the same week a year earlier" : "");
+  const ag = Object.fromEntries(C["I.2"].series.map(s => [s.name, s.pts[s.pts.length - 1]]));
+  tile("Agentic keys' share, " + soaMon(ag.Tokens[0]), pct(ag.Tokens[1], 0) + " of tokens", pct(ag.Spend[1], 0) + " of spend · " + pct(ag.Generations[1], 0) + " of generations");
+  const ow = C["II.1"].views.map(v => v.series.find(s => s.name === "Open-weight").pts);
+  const owT = ow[0][ow[0].length - 1], owS = ow[1][ow[1].length - 1];
+  tile("Open-weight share, week of " + dShort(owT[0]), pct(owT[1], 0) + " of tokens", pct(owS[1], 0) + " of spend");
+  const bp = C["III.1"].views[0].series[0].pts, bl = bp[bp.length - 1];
+  tile("Blended price per 1M paid tokens", usd2(bl[1]), signPct(bl[1] / bp[0][1] - 1) + " since week of " + dShort(bp[0][0]));
+  const imp = SOA.implied_spend, il = imp[imp.length - 1], own = Object.fromEntries((SOA.own_spend || []).map(r => [r.week, r]));
+  tile("Implied spend, week of " + dShort(il.week), "≤ " + usdM(il.spend / 1e6), "≈ $" + (il.spend * 52 / 1e9).toFixed(1) + "B/yr run-rate" + (own[il.week] ? " · our estimate " + usdM(own[il.week].spend / 1e6) : ""));
+  // ---- weekly tokens
+  view("c-soa-tok", hs => lineChart(hs, [soaSer("Tokens per week", wk, "var(--s1)")], {height: 280, log: true, yFmt: tok, mode: "cross", title: x => "Week of " + fmtDate(x), endLabels: false}),
+    hs => table(hs, [{label: "Week of", get: r => r[0]}, {label: "Tokens", n: 1, get: r => tok(r[1])}], [...wk].reverse()));
+  // ---- implied spend
+  const SP = [soaSer("Report: tokens × blended price (upper bound)", imp.map(r => [r.week, r.spend / 1e6]), "var(--s1)"),
+    soaSer("This monitor's estimate", (SOA.own_spend || []).map(r => [r.week, r.spend / 1e6]), "var(--s2)", true)];
+  legend("lg-soa-spend", SP.map(s => ({name: s.name, color: s.color, dash: s.dash})));
+  view("c-soa-spend", hs => lineChart(hs, SP, {height: 280, yFmt: usdM, mode: "cross", title: x => "Week of " + fmtDate(x), endLabels: false}),
+    hs => table(hs, [{label: "Week of", key: "week"}, {label: "Report tokens", n: 1, get: r => tok(r.tokens)}, {label: "Blended $/1M", n: 1, get: r => usd2(r.price)},
+      {label: "Implied spend (≤)", n: 1, get: r => usdM(r.spend / 1e6)}, {label: "Our estimate", n: 1, get: r => own[r.week] ? usdM(own[r.week].spend / 1e6) : "–"}], [...imp].reverse()));
+  // ---- agentic vs human weekly tokens (stacked)
+  const I1 = C["I.1"], agc = {Agentic: "var(--s1)", Mixed: "var(--s4)", Human: "var(--s2)"};
+  const agL = I1.series.map(s => ({name: s.name, color: agc[s.name], values: s.vals}));
+  legend("lg-soa-agw", agL.map(L => ({name: L.name, color: L.color, kind: "dot"})));
+  view("c-soa-agw", hs => stackCols(hs, I1.x, [...agL].reverse(), {height: 300, yFmt: tok, xLab: dShort}),
+    hs => table(hs, [{label: "Week of", get: r => r.d}, ...agL.map(L => ({label: L.name, n: 1, get: r => tok(L.values[r.i])})), {label: "Agentic ÷ human", n: 1, get: r => (agL[0].values[r.i] / agL[2].values[r.i]).toFixed(1) + "×"}], I1.x.map((d, i) => ({d, i})).reverse()));
+  // ---- agentic share by measure
+  const AS = C["I.2"].series.map((s, i) => soaSer(s.name, s.pts, SLOT[i]));
+  legend("lg-soa-ags", AS.map(s => ({name: s.name, color: s.color})));
+  view("c-soa-ags", hs => lineChart(hs, AS, {height: 300, yMax: 1, yFmt: v => pct(v, 0), mode: "cross", title: x => fmtMonth(x), endLabels: false}),
+    hs => table(hs, [{label: "Month", get: r => r[0]}, ...C["I.2"].series.map(s => ({label: s.name, n: 1, get: r => pct((s.pts.find(p => p[0] === r[0]) || [])[1], 0)}))], [...C["I.2"].series[0].pts].reverse()));
+  // ---- cache + io ratio
+  const lines = (id, ch, opt, fmt) => {
+    const S = ch.series.map((s, i) => soaSer(s.name, s.pts, agc[s.name] || "var(--ink-2)", s.name === "Mixed"));
+    legend("lg-" + id, S.map(s => ({name: s.name, color: s.color, dash: s.dash})));
+    view(id, hs => lineChart(hs, S, {height: 280, mode: "cross", title: x => "Week of " + fmtDate(x), endLabels: false, yFmt: fmt, ...opt}),
+      hs => table(hs, [{label: "Week of", get: r => r[0]}, ...ch.series.map(s => ({label: s.name, n: 1, get: r => fmt((s.pts.find(p => p[0] === r[0]) || [])[1])}))], [...ch.series[0].pts].reverse()));
+  };
+  lines("c-soa-cache", C["I.5"], {yMax: 1}, v => pct(v, 0));
+  lines("c-soa-io", C["III.6"], {log: true}, v => v == null ? "–" : v.toFixed(v < 10 ? 1 : 0));
+  // ---- per-request profile
+  const I4 = C["I.4"], sel = $("#soa-req-m");
+  sel.replaceChildren(...I4.panels.map((p, i) => { const o = document.createElement("option"); o.value = i; o.textContent = p.title; return o; }));
+  const drawReq = () => {
+    const P = I4.panels[+sel.value], f = P.unit === "pct" ? (v => pct(v, 0)) : (v => v == null ? "–" : v >= 1e3 ? (v / 1e3).toFixed(1) + "k" : v.toFixed(0));
+    const S = P.series.map(s => soaSer(s.name, s.pts, agc[s.name] || "var(--ink-2)"));
+    legend("lg-soa-req", S.map(s => ({name: s.name, color: s.color})));
+    view("c-soa-req", hs => lineChart(hs, S, {height: 280, log: P.unit !== "pct", yFmt: f, mode: "cross", title: x => fmtMonth(x), endLabels: false}),
+      hs => table(hs, [{label: "Month", get: r => r[0]}, ...P.series.map(s => ({label: s.name, n: 1, get: r => f((s.pts.find(p => p[0] === r[0]) || [])[1])}))], [...P.series[0].pts].reverse()));
+  };
+  sel.onchange = drawReq; drawReq();
+  // ---- open-weight share
+  const OS = [soaSer("Share of tokens", ow[0], "var(--s1)"), soaSer("Share of spend", ow[1], "var(--s2)")];
+  legend("lg-soa-open", OS.map(s => ({name: s.name, color: s.color})));
+  view("c-soa-open", hs => lineChart(hs, OS, {height: 300, yMax: 1, yFmt: v => pct(v, 0), mode: "cross", title: x => "Week of " + fmtDate(x), endLabels: false}),
+    hs => table(hs, [{label: "Week of", get: r => r[0]}, {label: "Tokens", n: 1, get: r => pct(r[1], 1)}, {label: "Spend", n: 1, get: r => pct((ow[1].find(p => p[0] === r[0]) || [])[1], 1)}], [...ow[0]].reverse()));
+  // ---- open-weight labs
+  const V2 = C["II.2"].views, ps = $("#soa-olab-p");
+  ps.replaceChildren(...V2.map((v, i) => { const o = document.createElement("option"); o.value = i; o.textContent = v.label + (v.caption ? " (" + v.caption.toLowerCase() + ")" : ""); return o; }));
+  const drawOlab = () => {
+    const rows = V2[+ps.value].rows.slice(0, 14), col = mixColours(rows.map(r => r[0]));
+    view("c-soa-olab", hs => hbar(hs, rows.map(r => ({label: r[0], value: r[2], tick: r[1], color: col[r[0]], note: "Requests " + r[3].toFixed(1) + "%"})), {fmt: v => p100(v), valueLabel: "share of open-weight spend", tickLabel: "Share of open-weight tokens"}),
+      hs => table(hs, [{label: "Lab", get: r => r[0]}, {label: "Tokens", n: 1, get: r => p100(r[1])}, {label: "Spend", n: 1, get: r => p100(r[2])}, {label: "Requests", n: 1, get: r => p100(r[3])}, {label: "Spend ÷ tokens", n: 1, get: r => r[1] ? (r[2] / r[1]).toFixed(2) + "×" : "–"}], V2[+ps.value].rows));
+  };
+  ps.onchange = drawOlab; drawOlab();
+  // ---- frontier race
+  const FR = SOA.frontier.views, fv = $("#soa-fr-v");
+  fv.replaceChildren(...Object.keys(FR).map(k => { const o = document.createElement("option"); o.value = k; o.textContent = k; return o; }));
+  const drawFr = () => {
+    const V = FR[fv.value], col = mixColours(V.labs.map(L => L.name)), mo = /^\d{4}-\d{2}$/.test(V.x[0]);
+    const Ls = V.labs.map(L => ({name: L.name, color: col[L.name], values: L.vals.map(v => v * 100)}));
+    $("#soa-fr-sub").textContent = (mo ? "Monthly" : "Weekly") + " share of the four labs' combined spend. Hover a column for each lab's share; the table lists each lab's top models.";
+    legend("lg-soa-fr", Ls.map(L => ({name: L.name, color: L.color, kind: "dot"})));
+    view("c-soa-fr", hs => stackCols(hs, V.x, [...Ls].reverse(), {height: 320, max: 100, yFmt: v => v.toFixed(0) + "%", xLab: mo ? soaMon : dShort, tip: d => mo ? fmtMonth(T(d)) : "Week of " + fmtDate(T(d))}),
+      hs => table(hs, [{label: mo ? "Month" : "Week of", get: r => r.d}, ...V.labs.map(L => ({label: L.name, n: 1, get: r => pct(L.vals[r.i], 0)})),
+        ...V.labs.map(L => ({label: L.name + " top model", get: r => { const t = L.top.map(m => [m.name, m.vals[r.i] || 0]).sort((a, b) => b[1] - a[1])[0]; return t && t[1] ? t[0] + " " + pct(t[1], 0) : "–"; }}))], V.x.map((d, i) => ({d, i})).reverse()));
+  };
+  fv.onchange = drawFr; drawFr();
+  // ---- coding share
+  const cm = $("#soa-code-m");
+  const drawCode = () => {
+    const V = C["II.5b"].views[+cm.value], x = V.series[0].pts.map(p => p[0]);
+    const L0 = V.series.map(s => ({name: s.name, values: s.pts.map(p => p[1] * 100)})).sort((a, b) => /^Other/.test(a.name) - /^Other/.test(b.name) || b.values[b.values.length - 1] - a.values[a.values.length - 1]);
+    const Ls = topLayers(L0, 6, "Other labs"), col = mixColours(Ls.map(L => L.name)); Ls.forEach(L => L.color = col[L.name]);
+    legend("lg-soa-code", Ls.map(L => ({name: L.name, color: L.color, kind: "dot"})));
+    view("c-soa-code", hs => stackCols(hs, x, [...Ls].reverse(), {height: 320, max: 100, yFmt: v => v.toFixed(0) + "%", tip: d => "Week of " + fmtDate(T(d))}),
+      hs => table(hs, [{label: "Week of", get: r => r.d}, ...L0.map(L => ({label: L.name, n: 1, get: r => p100(L.values[r.i], 0)}))], x.map((d, i) => ({d, i})).reverse()));
+  };
+  cm.onchange = drawCode; drawCode();
+  // ---- price lines
+  const PV = C["III.1"].views, PS = [soaSer("All paid tokens", PV[0].series[0].pts, "var(--ink)"), ...PV[1].series.map((s, i) => soaSer(s.name, s.pts, ["var(--s3)", "var(--s1)"][i]))];
+  legend("lg-soa-price", PS.map(s => ({name: s.name, color: s.color})));
+  view("c-soa-price", hs => lineChart(hs, PS, {height: 300, log: true, yFmt: usd2, mode: "cross", title: x => "Week of " + fmtDate(x), endLabels: false}),
+    hs => table(hs, [{label: "Week of", get: r => r[0]}, {label: "All", n: 1, get: r => usd2(r[1])}, ...PV[1].series.map(s => ({label: s.name, n: 1, get: r => usd2((s.pts.find(p => p[0] === r[0]) || [])[1])}))], [...PV[0].series[0].pts].reverse()));
+  const IX = C["III.11"].views[0].series, IS = IX.map((s, i) => soaSer(s.name, s.pts, ["var(--s1)", "var(--s2)", "var(--s3)"][i]));
+  legend("lg-soa-idx", IS.map(s => ({name: s.name, color: s.color})));
+  view("c-soa-idx", hs => lineChart(hs, IS, {height: 300, log: true, yFmt: v => (v < 1 ? v.toFixed(2) : v.toFixed(v < 10 ? 1 : 0)) + "×", mode: "cross", title: x => "Week of " + fmtDate(x), endLabels: false}),
+    hs => table(hs, [{label: "Week of", get: r => r[0]}, ...IX.map(s => ({label: s.name, n: 1, get: r => { const p = s.pts.find(q => q[0] === r[0]); return p ? p[1].toFixed(2) + "×" : "–"; }}))], [...IX[0].pts].reverse()));
+  // ---- waterfall (steps are fractions of the start price; they sum to the total decline)
+  const W = C["III.2"];
+  $("#soa-wf-sub").textContent = usd2(W.start[1]) + " (week of " + W.start[0] + ") → " + usd2(W.end[1]) + " (" + W.end[0] + "), " + signPct(W.end[1] / W.start[1] - 1) + ". Each driver in points of the January price (Shapley decomposition); green lowered the price, orange raised it.";
+  view("c-soa-wf", hs => hbar(hs, W.steps.map(s => ({label: s[0], value: Math.abs(s[1]) * 100, color: s[1] < 0 ? "var(--s3)" : "var(--s2)", note: ppt(s[1]) + (s[1] > 0 ? " (pushed price up)" : "") + " · " + s[2]})), {fmt: v => v.toFixed(0) + " pt", valueLabel: "of the Jan price"}),
+    hs => table(hs, [{label: "Driver", get: r => r[0]}, {label: "Points of Jan price", n: 1, get: r => ppt(r[1])}, {label: "Detail", get: r => r[2]}], W.steps));
+  const drivers = [...new Set([...C["III.7"].panels, ...C["III.8"].panels].flatMap(p => p.steps.map(s => s[0])))];
+  const P78 = [...C["III.7"].panels, ...C["III.8"].panels];
+  table($("#soa-labwf"), [{label: "", get: p => p.title}, {label: "Jan", n: 1, get: p => usd2(p.start[1])}, {label: "Nov", n: 1, get: p => usd2(p.end[1])}, {label: "Change", n: 1, get: p => signPct(p.end[1] / p.start[1] - 1)},
+    ...drivers.map(dn => ({label: dn, n: 1, get: p => { const s = p.steps.find(q => q[0] === dn); return s ? ppt(s[1]) : ""; }}))], P78);
+  // ---- model age
+  const A = C["II.8"], AL = A.series.map((s, i) => ({name: s.name, color: ["var(--s1)", "var(--s3)", "var(--s4)", "var(--s2)", "var(--muted)"][i], values: A.x.map(m => ((s.pts.find(p => p[0] === m) || [])[1] || 0) * 100)}));
+  legend("lg-soa-age", AL.map(L => ({name: L.name, color: L.color, kind: "dot"})));
+  view("c-soa-age", hs => stackCols(hs, A.x, [...AL].reverse(), {height: 300, max: 100, yFmt: v => v.toFixed(0) + "%", xLab: soaMon, tip: d => fmtMonth(T(d))}),
+    hs => table(hs, [{label: "Month", get: r => r.d}, ...AL.map(L => ({label: L.name, n: 1, get: r => p100(L.values[r.i], 0)}))], A.x.map((d, i) => ({d, i})).reverse()));
+  // ---- price by task
+  const G = Object.fromEntries((C["III.9"].legend || []).map(([n, k]) => [k, n])), tasks = [...C["III.9"].pts].sort((a, b) => b[1] - a[1]);
+  const gc = mixColours(Object.values(G));
+  view("c-soa-task", hs => hbar(hs, tasks.map(t => ({label: t[0], value: t[1], color: gc[G[t[3]]] || "var(--s1)", note: (G[t[3]] || "") + " · " + pct(t[2], 1) + " of classified tokens"})), {fmt: usd2, valueLabel: "per 1M tokens", max: undefined}),
+    hs => table(hs, [{label: "Task", get: t => t[0]}, {label: "Group", get: t => G[t[3]] || ""}, {label: "$ / 1M", n: 1, get: t => usd2(t[1])}, {label: "Share of tokens", n: 1, get: t => pct(t[2], 1)}, {label: "Requests (sample)", n: 1, get: t => t[4].toLocaleString()}], tasks));
+  // ---- heat tables
+  soaHeat($("#soa-labag"), C["I.3b"].cols.map(soaMon), C["I.3b"].rows, v => pct(v, 0));
+  soaHeat($("#soa-labtask"), C["I.7"].cols, C["I.7"].rows, v => pct(v, 0));
+  // ---- benchmarks vs usage
+  const iq = [...C["II.6"].pts].sort((a, b) => b[1] - a[1]);
+  table($("#soa-iq"), [{label: "Model", get: r => r[0]}, {label: "Lab", get: r => r[5]}, {label: "AA index", n: 1, get: r => r[1].toFixed(1)}, {label: "Token share", n: 1, get: r => pct(r[2], 2)}, {label: "Spend share", n: 1, get: r => pct(r[3], 2)}], iq);
+  const S5 = C["III.5"];
+  table($("#soa-succ"), [{label: "Family", get: r => r[0]}, {label: S5.a, n: 1, get: r => usd2(r[1])}, {label: S5.b, n: 1, get: r => usd2(r[2])}, {label: "Change", n: 1, get: r => signPct(r[2] / r[1] - 1)}], S5.rows);
+  table($("#soa-yoy"), C["M.1"].cols.map((c, j) => ({label: c || "", n: j > 0 ? 1 : 0, get: r => r[j]})), C["M.1"].rows);
+}
+
 /* ================================================================ OpenCode Data: coding-agent tokens */
 let OC = null;
 const tT = v => v == null ? "–" : v >= 10 ? v.toFixed(1) + "T" : v >= 1 ? v.toFixed(2) + "T" : (v * 1000).toFixed(0) + "B";
@@ -2551,7 +2703,7 @@ function loadData() {
   refreshStatus();
 }
 
-const LOADERS = {overview: loadOverview, firms: loadFirms, workers: loadWorkers, compare: loadCompare, fed: loadFed, assistants: loadAssistants, tokens: loadTokens, gpu: loadGpu, credit: loadCredit, capex: capexTab, hcapex: capexTab, ramp: loadRamp, databricks: loadDatabricks, vercel: loadVercel, opencode: loadOpencode, menlo: loadMenlo, aei: loadAei, tokenecon: loadTokenEcon, pot: loadPot, rampadopt: loadRampAdopt, arr: loadArr, circular: loadCircular, population: loadPopulation, coverage: loadCoverage, data: loadData};
+const LOADERS = {overview: loadOverview, firms: loadFirms, workers: loadWorkers, compare: loadCompare, fed: loadFed, assistants: loadAssistants, tokens: loadTokens, soa: loadSoa, gpu: loadGpu, credit: loadCredit, capex: capexTab, hcapex: capexTab, ramp: loadRamp, databricks: loadDatabricks, vercel: loadVercel, opencode: loadOpencode, menlo: loadMenlo, aei: loadAei, tokenecon: loadTokenEcon, pot: loadPot, rampadopt: loadRampAdopt, arr: loadArr, circular: loadCircular, population: loadPopulation, coverage: loadCoverage, data: loadData};
 async function boot(again) {
   META = await api("/api/meta");
   document.body.classList.toggle("hosted", !!META.hosted);
