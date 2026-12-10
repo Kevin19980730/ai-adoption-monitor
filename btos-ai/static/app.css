@@ -52,6 +52,8 @@ html, body { margin: 0; }
 body { background: var(--page); color: var(--ink); font: 14px/1.5 var(--font); }
 a { color: var(--s1); }
 .wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+/* Lab ARR tab: many side-by-side charts, so let it use more of a wide screen */
+body:has(#tab-arr:not([hidden])) .wrap { max-width: 1720px; }
 .muted { color: var(--muted); }
 .small { font-size: 12.5px; }
 h1 { font-size: 22px; margin: 0; letter-spacing: -0.01em; }
