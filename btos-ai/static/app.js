@@ -1055,7 +1055,10 @@ function drawArrTrend() {
 function drawArrNetNew() {
   const TR = AR.trend || {};
   if (!(TR.monthly || []).length) return;
-  const freq = $("#arr-nn-freq").value, D = TR[freq].filter(r => r.anthropic_add_bn != null || r.openai_add_bn != null);
+  // stop at the last date both labs have a reported (non-guidance) run-rate: later periods are guidance fill (Nov–Dec 2026)
+  const rep = co => AR.points.filter(p => p.company === co && p.kind === "run_rate" && !/guidance/i.test(p.source_type || "")).map(p => p.date).sort().at(-1) || "";
+  const cut = [rep("Anthropic"), rep("OpenAI")].sort()[0];
+  const freq = $("#arr-nn-freq").value, D = TR[freq].filter(r => (r.anthropic_add_bn != null || r.openai_add_bn != null) && (!cut || r.date <= cut));
   const sb = v => (v < 0 ? "−$" : "$") + (Math.abs(v) >= 10 ? Math.abs(v).toFixed(1) : Math.abs(v).toFixed(2)) + "B";
   const lastRow = (TR.metrics || []).find(m => /latest data date/i.test(m.metric)) || {};
   const last = String(lastRow.anthropic || lastRow.openai || lastRow.combined || "").slice(0, 10);
