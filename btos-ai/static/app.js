@@ -1084,6 +1084,15 @@ function drawArrNetNew() {
     return {r: sxy / Math.sqrt(sxx * syy), n}; };
   const comb = D.map(r => est(r) ? null : (r.anthropic_add_bn || 0) + (r.openai_add_bn || 0));
   const cC = corr(comb, ndxChg), cL = corr(comb, ndxLvl);
+  // level r after removing a straight-line time trend from both series (same rows as cL)
+  const detr = (a, b) => { const P = a.map((x, i) => [i, x, b[i]]).filter(p => p[1] != null && p[2] != null); if (P.length < 4) return null;
+    const fit = k => { const n = P.length, mt = P.reduce((s, p) => s + p[0], 0) / n, my = P.reduce((s, p) => s + p[k], 0) / n;
+      const sl = P.reduce((s, p) => s + (p[0] - mt) * (p[k] - my), 0) / P.reduce((s, p) => s + (p[0] - mt) ** 2, 0); return P.map(p => p[k] - my - sl * (p[0] - mt)); };
+    const ra = fit(1), rb = fit(2); return corr(ra, rb)?.r ?? null; };
+  const cDT = detr(comb, ndxLvl);
+  if (line) { const c = ndxMode === "level" ? cL : cC, per = freq === "quarterly" ? "quarters" : "months";
+    if (c) line.badge = [`Nasdaq-100 ${ndxMode === "level" ? "close" : "% change"} vs combined net new ARR: r = ${c.r.toFixed(2)} (${c.n} ${per})`,
+      ndxMode === "level" ? `Mostly shared up-trend: with a straight-line trend removed from both, r = ${cDT ? cDT.toFixed(2) : "–"}` : `Same-${freq === "quarterly" ? "quarter" : "month"} moves; faded estimates left out`]; }
   legend("lg-arr-nn", [{name: "Anthropic", color: ENTITY_COLOR.Anthropic}, {name: "OpenAI", color: ENTITY_COLOR.OpenAI}].concat(line ? [{name: line.name, color: line.color}] : []));
   $("#arr-nn-corr").textContent = cC ? `Correlation with combined net new ARR (${cC.n} ${freq === "quarterly" ? "quarters" : "months"}, estimates excluded): Nasdaq-100 % change r = ${cC.r.toFixed(2)}; Nasdaq-100 level r = ${cL ? cL.r.toFixed(2) : "–"}. Both series trend up over time, so the level correlation mostly reflects that shared trend.` : "";
   $("#arr-nn-note").textContent = (scNN === "logstack" ? "Log (stacked): bar height = combined total; each lab's part of the bar = its share of that total. " : "") + (last ?`Faded bars come after the sheet's last data date (${fmtDate(T(last))}): they come from the latest run-rate points and company guidance, not from reported months.` : "");
@@ -1453,6 +1462,7 @@ function overlayLine(svg, L, M, W, H, bw) {
   L.values.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + "," + Y(v).toFixed(1); pen = true; });
   el("path", {d, fill: "none", stroke: L.color, "stroke-width": 2.25, "stroke-linejoin": "round", "pointer-events": "none"}, svg);
   L.values.forEach((v, i) => { if (v != null) el("circle", {cx: X(i), cy: Y(v), r: 2.5, fill: L.color, "pointer-events": "none"}, svg); });
+  if (L.badge) L.badge.forEach((b, k) => el("text", {x: M.l + 10, y: M.t + 18 + k * 19, "text-anchor": "start", style: `fill:${k ? "var(--ink-2)" : "var(--ink)"};font-weight:${k ? 400 : 650};font-size:${k ? 12.5 : 15}px`, "pointer-events": "none"}, svg, b));
 }
 const lineTip = (L, i) => !L || L.values[i] == null ? [] : [tipRow(L.color, L.fmt(L.values[i]), L.name)];
 
