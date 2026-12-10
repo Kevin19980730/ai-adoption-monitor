@@ -1134,6 +1134,7 @@ def arr():
     return jsonify({"points": records(p), "stats": stats, "crossover": cross,
                     "landscape": records(land.fillna("")) if not land.empty else [],
                     "apps": records(ar_csv("arr_app_points.csv").fillna("")) if (ARD / "arr_app_points.csv").exists() else [],
+                    "nasdaq100": records(ar_csv("nasdaq100_monthly.csv")) if (ARD / "nasdaq100_monthly.csv").exists() else [],
                     "candidates": [] if HOSTED else [c for c in cands if c.get("status") == "new"],
                     "trend": {k: (records(t.where(t.notna(), None)) if not t.empty else [])
                               for k, t in (("metrics", ar_csv("arr_trend_metrics.csv")), ("quarterly", ar_csv("arr_trend_quarterly.csv")),

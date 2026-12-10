@@ -1012,12 +1012,14 @@
   </div>
   <div class="card">
     <div class="card-head"><div><h2>Net new ARR &mdash; run-rate added each period</h2>
-      <p class="muted">Change in period-end run-rate ARR, stacked Anthropic + OpenAI, from the <i>ARR Trend Analysis</i> sheet. Months between reported run-rate points are interpolated, so single months are estimates. <span id="arr-nn-note"></span></p></div>
+      <p class="muted">Change in period-end run-rate ARR, stacked Anthropic + OpenAI, from the <i>ARR Trend Analysis</i> sheet; Nasdaq-100 month-end closes from FRED (series NASDAQ100). Months between reported run-rate points are interpolated, so single months are estimates. <span id="arr-nn-note"></span></p></div>
       <button class="btn small tbl-toggle" data-for="c-arr-nn">Table</button></div>
     <div class="filters inner"><label>Frequency <select id="arr-nn-freq"><option value="monthly">Monthly</option><option value="quarterly">Quarterly</option></select></label>
-      <label>Scale <select id="arr-nn-scale"><option value="lin">Linear (stacked)</option><option value="logstack">Log (stacked)</option><option value="log">Log (side by side)</option></select></label></div>
+      <label>Scale <select id="arr-nn-scale"><option value="lin">Linear (stacked)</option><option value="logstack">Log (stacked)</option><option value="log">Log (side by side)</option></select></label>
+      <label>Nasdaq-100 <select id="arr-nn-ndx"><option value="level">Close (right axis)</option><option value="chg">% change in the period</option><option value="off">Off</option></select></label></div>
     <div class="legend" id="lg-arr-nn"></div>
     <div class="chart" id="c-arr-nn"></div>
+    <p class="muted small" id="arr-nn-corr"></p>
   </div>
   <div class="grid2">
     <div class="card">
@@ -1282,6 +1284,7 @@
         <li><a href="https://ramp.com/data/ai-index?metric=token-volume&amp;detail=maker&amp;mode=volume" target="_blank" rel="noopener noreferrer">Ramp AI Index, tokenomics</a> (weekly token volume / spend by model, daily price by token type; <code>ramp-ai-index/*.csv</code>)</li>
         <li><a href="https://ramp.com/data/ai-index" target="_blank" rel="noopener noreferrer">Ramp AI Index, adoption</a> (monthly share of businesses paying for AI by vendor / industry / size / state, Ramp&rsquo;s Census-based US estimate, AI spend per employee; <code>ramp-ai-index/ramp_adoption_monthly.csv</code>, <code>ramp_spend_per_employee.csv</code>)</li>
         <li>OpenAI &amp; Anthropic ARR: Research workbook <i>Anthropic &amp; OpenAI ARR trend</i>, sheets Anthropic / OpenAI / Total and <i>ARR Trend Analysis</i> (<code>ai-lab-arr/source/</code>) + approved news headlines (<code>ai-lab-arr/arr_additions.csv</code>)</li>
+        <li>Nasdaq-100 month-end closes (Lab ARR net new chart): FRED series NASDAQ100, refreshed by <code>ai-lab-arr/nasdaq_update.py</code> in the weekly ARR update</li>
       </ul>
     </div>
   </div>

@@ -1067,13 +1067,32 @@ function drawArrNetNew() {
   const layers = [{name: "Anthropic", color: ENTITY_COLOR.Anthropic, values: D.map(r => r.anthropic_add_bn || 0)},
     {name: "OpenAI", color: ENTITY_COLOR.OpenAI, values: D.map(r => r.openai_add_bn || 0)}];
   const xs = D.map(r => T(r.date)), row = ms => D[xs.indexOf(ms)];
-  legend("lg-arr-nn", [{name: "Anthropic", color: ENTITY_COLOR.Anthropic}, {name: "OpenAI", color: ENTITY_COLOR.OpenAI}]);
   const scNN = $("#arr-nn-scale").value, logNN = scNN !== "lin";
+  // Nasdaq-100 on a right-hand axis: month-end (quarter-end) close, or % change over the same period as the bars
+  const ndxMode = $("#arr-nn-ndx").value, NDX = new Map((AR.nasdaq100 || []).map(r => [r.month, +r.close]));
+  const mkey = (d, back) => { const t = new Date(d + "T00:00:00Z"); t.setUTCDate(1); t.setUTCMonth(t.getUTCMonth() - back); return t.toISOString().slice(0, 7); };
+  const step = freq === "quarterly" ? 3 : 1;
+  const ndxLvl = D.map(r => NDX.get(r.date.slice(0, 7)) ?? null);
+  const ndxChg = D.map(r => { const a = NDX.get(r.date.slice(0, 7)), b = NDX.get(mkey(r.date, step)); return a && b ? a / b - 1 : null; });
+  const line = ndxMode === "off" || !NDX.size ? null : ndxMode === "level"
+    ? {name: "Nasdaq-100 (" + (freq === "quarterly" ? "quarter" : "month") + "-end close, right axis)", color: "var(--ink)", values: ndxLvl, fmt: v => Math.round(v).toLocaleString("en-US")}
+    : {name: "Nasdaq-100 % change over the " + (freq === "quarterly" ? "quarter" : "month") + " (right axis)", color: "var(--ink)", values: ndxChg, zero: true, fmt: v => (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(1) + "%"};
+  // correlation of the combined net new ARR with the index's % change, reported periods only (faded estimates left out)
+  const corr = (a, b) => { const P = a.map((x, i) => [x, b[i]]).filter(([x, y]) => x != null && y != null); const n = P.length; if (n < 4) return null;
+    const mx = P.reduce((s, p) => s + p[0], 0) / n, my = P.reduce((s, p) => s + p[1], 0) / n;
+    const sxy = P.reduce((s, p) => s + (p[0] - mx) * (p[1] - my), 0), sxx = P.reduce((s, p) => s + (p[0] - mx) ** 2, 0), syy = P.reduce((s, p) => s + (p[1] - my) ** 2, 0);
+    return {r: sxy / Math.sqrt(sxx * syy), n}; };
+  const comb = D.map(r => est(r) ? null : (r.anthropic_add_bn || 0) + (r.openai_add_bn || 0));
+  const cC = corr(comb, ndxChg), cL = corr(comb, ndxLvl);
+  legend("lg-arr-nn", [{name: "Anthropic", color: ENTITY_COLOR.Anthropic}, {name: "OpenAI", color: ENTITY_COLOR.OpenAI}].concat(line ? [{name: line.name, color: line.color}] : []));
+  $("#arr-nn-corr").textContent = cC ? `Correlation with combined net new ARR (${cC.n} ${freq === "quarterly" ? "quarters" : "months"}, estimates excluded): Nasdaq-100 % change r = ${cC.r.toFixed(2)}; Nasdaq-100 level r = ${cL ? cL.r.toFixed(2) : "–"}. Both series trend up over time, so the level correlation mostly reflects that shared trend.` : "";
   $("#arr-nn-note").textContent = (scNN === "logstack" ? "Log (stacked): bar height = combined total; each lab's part of the bar = its share of that total. " : "") + (last ?`Faded bars come after the sheet's last data date (${fmtDate(T(last))}): they come from the latest run-rate points and company guidance, not from reported months.` : "");
-  view("c-arr-nn", hst => (logNN ? logCols : stackCols)(hst, xs, layers, {height: 340, stack: scNN === "logstack", yFmt: v => v === 0 ? "0" : Math.abs(v) < 1 ? (v < 0 ? "−$" : "$") + Math.round(Math.abs(v) * 1000) + "M" : sb(v).replace(/\.0+B$/, "B"), xLab: ms => lab(row(ms)), faded: ms => est(row(ms)), aria: "net new ARR by " + (freq === "quarterly" ? "quarter" : "month"),
+  view("c-arr-nn", hst => (logNN ? logCols : stackCols)(hst, xs, layers, {height: 340, stack: scNN === "logstack", line, yFmt: v => v === 0 ? "0" : Math.abs(v) < 1 ? (v < 0 ? "−$" : "$") + Math.round(Math.abs(v) * 1000) + "M" : sb(v).replace(/\.0+B$/, "B"), xLab: ms => lab(row(ms)), faded: ms => est(row(ms)), aria: "net new ARR by " + (freq === "quarterly" ? "quarter" : "month"),
       tip: ms => { const r = row(ms); return lab(r) + " · combined " + sb((r.anthropic_add_bn || 0) + (r.openai_add_bn || 0)) + (est(r) ? " · estimate/guidance" : ""); }}),
     hst => table(hst, [{label: freq === "quarterly" ? "Quarter" : "Month", get: r => lab(r) + (est(r) ? " (est.)" : "")}, {label: "Anthropic", n: 1, get: r => r.anthropic_add_bn == null ? "–" : sb(r.anthropic_add_bn)},
-      {label: "OpenAI", n: 1, get: r => r.openai_add_bn == null ? "–" : sb(r.openai_add_bn)}, {label: "Combined", n: 1, get: r => sb((r.anthropic_add_bn || 0) + (r.openai_add_bn || 0))}], [...D].reverse()));
+      {label: "OpenAI", n: 1, get: r => r.openai_add_bn == null ? "–" : sb(r.openai_add_bn)}, {label: "Combined", n: 1, get: r => sb((r.anthropic_add_bn || 0) + (r.openai_add_bn || 0))},
+      {label: "Nasdaq-100 close", n: 1, get: r => { const v = ndxLvl[D.indexOf(r)]; return v == null ? "–" : Math.round(v).toLocaleString("en-US"); }},
+      {label: "Nasdaq-100 Δ%", n: 1, get: r => { const v = ndxChg[D.indexOf(r)]; return v == null ? "–" : (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(1) + "%"; }}], [...D].reverse()));
 }
 /* Q/Q and M/M growth trend charts (always visible, from the ARR Trend Analysis sheet) */
 function drawArrGrowth() {
@@ -1159,7 +1178,7 @@ async function loadArr() {
   ["#arr-scale", "#arr-extrap", "#arr-guide"].forEach(s => $(s).addEventListener("change", drawArr));
   ["#arr-tr-freq", "#arr-tr-meas", "#arr-scale"].forEach(s => $(s).addEventListener("change", drawArrTrend));
   $("#arr-mm-smooth").addEventListener("change", drawArrGrowth);
-  ["#arr-nn-freq", "#arr-nn-scale"].forEach(s => $(s).addEventListener("change", drawArrNetNew));
+  ["#arr-nn-freq", "#arr-nn-scale", "#arr-nn-ndx"].forEach(s => $(s).addEventListener("change", drawArrNetNew));
   ["#arr-app-grp", "#arr-app-scale", "#arr-app-guide"].forEach(s => $(s).addEventListener("change", drawArrApps));
   renderArrReview(); drawArr(); drawArrTrend(); drawArrNetNew(); drawArrGrowth(); drawArrApps();
 }
@@ -1396,7 +1415,7 @@ const p100 = (v, d = 1) => v == null ? "–" : v.toFixed(d) + "%";
 function stackCols(host, weeks, layers, opt) {
   host.replaceChildren();
   const W = Math.max(300, host.clientWidth || 900), H = opt.height || 340, narrow = W < 600;
-  const M = {l: 44, r: 10, t: 12, b: 30};
+  const M = {l: 44, r: opt.line ? 64 : 10, t: 12, b: 30};
   const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opt.aria || "stacked column chart"}, host);
   // positives stack up from 0, negatives stack down from 0
   const n = weeks.length, tot = weeks.map((_, i) => sum(layers.map(L => Math.max(L.values[i] || 0, 0)))), neg = weeks.map((_, i) => sum(layers.map(L => Math.min(L.values[i] || 0, 0))));
@@ -1415,17 +1434,33 @@ function stackCols(host, weeks, layers, opt) {
     hit.addEventListener("pointermove", ev => {
       g.style.opacity = 0.8;
       const rows = layers.map(L => [L, L.values[i]]).filter(r => r[1] != null && r[1] !== 0).reverse();
-      tipShow([tipTitle(opt.tip ? opt.tip(w) : "Week of " + fmtDate(T(w)))].concat(rows.map(([L, v]) => { const r = tipRow(L.color, opt.yFmt(v), L.name); r.querySelector("i").style.borderTopWidth = "8px"; return r; })), ev.clientX, ev.clientY);
+      tipShow([tipTitle(opt.tip ? opt.tip(w) : "Week of " + fmtDate(T(w)))].concat(rows.map(([L, v]) => { const r = tipRow(L.color, opt.yFmt(v), L.name); r.querySelector("i").style.borderTopWidth = "8px"; return r; }), lineTip(opt.line, i)), ev.clientX, ev.clientY);
     });
     hit.addEventListener("pointerleave", () => { g.style.opacity = ""; tipHide(); });
   });
+  if (opt.line) overlayLine(svg, opt.line, M, W, H, (W - M.l - M.r) / n);
 }
+
+/* a line on its own right-hand axis over a column chart: line = {name, color, values (one per column, null = gap), fmt, zero} */
+function overlayLine(svg, L, M, W, H, bw) {
+  const ok = L.values.filter(v => v != null); if (!ok.length) return;
+  let lo = Math.min(...ok), hi = Math.max(...ok); if (L.zero) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
+  const pad = (hi - lo) * 0.06 || Math.abs(hi) * 0.1 || 1; lo -= pad; hi += pad;
+  const Y = v => H - M.b - (v - lo) / (hi - lo) * (H - M.t - M.b), X = i => M.l + i * bw + bw / 2;
+  niceTicks(lo, hi, 4).forEach(v => el("text", {x: W - M.r + 6, y: Y(v) + 4, "text-anchor": "start", fill: L.color}, svg, L.fmt(v)));
+  if (L.zero && lo < 0) el("line", {x1: M.l, x2: W - M.r, y1: Y(0), y2: Y(0), stroke: L.color, "stroke-dasharray": "2 4", "stroke-opacity": 0.6, "pointer-events": "none"}, svg);
+  let d = "", pen = false;
+  L.values.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + "," + Y(v).toFixed(1); pen = true; });
+  el("path", {d, fill: "none", stroke: L.color, "stroke-width": 2.25, "stroke-linejoin": "round", "pointer-events": "none"}, svg);
+  L.values.forEach((v, i) => { if (v != null) el("circle", {cx: X(i), cy: Y(v), r: 2.5, fill: L.color, "pointer-events": "none"}, svg); });
+}
+const lineTip = (L, i) => !L || L.values[i] == null ? [] : [tipRow(L.color, L.fmt(L.values[i]), L.name)];
 
 /* log-scale columns: one bar per layer side by side (stacking has no meaning on a log axis); values ≤ 0 get no bar */
 function logCols(host, xs, layers, opt) {
   host.replaceChildren();
   const W = Math.max(300, host.clientWidth || 900), H = opt.height || 340, narrow = W < 600;
-  const M = {l: 50, r: 10, t: 12, b: 30};
+  const M = {l: 50, r: opt.line ? 64 : 10, t: 12, b: 30};
   const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": (opt.aria || "column chart") + ", log scale"}, host);
   // opt.stack: the bar top is the combined total on the log axis; the bar is split by each layer's share of that
   // total (stacking values on a log axis would make the bottom layer look far bigger than it is)
@@ -1449,10 +1484,11 @@ function logCols(host, xs, layers, opt) {
     hit.addEventListener("pointermove", ev => {
       g.style.opacity = 0.8;
       const rows = layers.map(L => [L, L.values[i]]).filter(r => r[1] != null && r[1] !== 0);
-      tipShow([tipTitle(opt.tip ? opt.tip(w) : fmtDate(T(w)))].concat(rows.map(([L, v]) => { const r = tipRow(L.color, opt.yFmt(v) + (v < 0 ? " (not drawn on log scale)" : ""), L.name); r.querySelector("i").style.borderTopWidth = "8px"; return r; })), ev.clientX, ev.clientY);
+      tipShow([tipTitle(opt.tip ? opt.tip(w) : fmtDate(T(w)))].concat(rows.map(([L, v]) => { const r = tipRow(L.color, opt.yFmt(v) + (v < 0 ? " (not drawn on log scale)" : ""), L.name); r.querySelector("i").style.borderTopWidth = "8px"; return r; }), lineTip(opt.line, i)), ev.clientX, ev.clientY);
     });
     hit.addEventListener("pointerleave", () => { g.style.opacity = ""; tipHide(); });
   });
+  if (opt.line) overlayLine(svg, opt.line, M, W, H, (W - M.l - M.r) / n);
 }
 
 /* cost (log x) vs a y metric; the Pareto frontier (cheapest for a given pass rate) is drawn as a step line */
