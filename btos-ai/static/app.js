@@ -1051,6 +1051,26 @@ function drawArrTrend() {
       {label: "Combined", n: 1, get: r => bn(r.combined_bn)}, {label: "Δ $", n: 1, get: r => r.anthropic_add_bn == null || r.openai_add_bn == null ? "–" : bn(r.anthropic_add_bn + r.openai_add_bn)}, {label: "Δ %", n: 1, get: r => pc(r.combined_growth)}, {label: "Anthropic share", n: 1, get: r => pct(r.anthropic_share, 0)},
       {label: "A ÷ O", n: 1, get: r => r.anthropic_to_openai == null ? "–" : r.anthropic_to_openai.toFixed(2) + "×"}], [...D].reverse()));
 }
+/* net new ARR per month / quarter as stacked bars (Anthropic + OpenAI); periods after the sheet's last data date are faded */
+function drawArrNetNew() {
+  const TR = AR.trend || {};
+  if (!(TR.monthly || []).length) return;
+  const freq = $("#arr-nn-freq").value, D = TR[freq].filter(r => r.anthropic_add_bn != null || r.openai_add_bn != null);
+  const sb = v => (v < 0 ? "−$" : "$") + (Math.abs(v) >= 10 ? Math.abs(v).toFixed(1) : Math.abs(v).toFixed(2)) + "B";
+  const lastRow = (TR.metrics || []).find(m => /latest data date/i.test(m.metric)) || {};
+  const last = String(lastRow.anthropic || lastRow.openai || lastRow.combined || "").slice(0, 10);
+  const est = r => last && r.date > last;
+  const lab = r => freq === "quarterly" ? r.period : fmtMonth(T(r.date));
+  const layers = [{name: "Anthropic", color: ENTITY_COLOR.Anthropic, values: D.map(r => r.anthropic_add_bn || 0)},
+    {name: "OpenAI", color: ENTITY_COLOR.OpenAI, values: D.map(r => r.openai_add_bn || 0)}];
+  const xs = D.map(r => T(r.date)), row = ms => D[xs.indexOf(ms)];
+  legend("lg-arr-nn", [{name: "Anthropic", color: ENTITY_COLOR.Anthropic}, {name: "OpenAI", color: ENTITY_COLOR.OpenAI}]);
+  $("#arr-nn-note").textContent = last ? `Faded bars come after the sheet's last data date (${fmtDate(T(last))}): they come from the latest run-rate points and company guidance, not from reported months.` : "";
+  view("c-arr-nn", hst => stackCols(hst, xs, layers, {height: 340, yFmt: v => v === 0 ? "0" : sb(v).replace(/\.0+B$/, "B"), xLab: ms => lab(row(ms)), faded: ms => est(row(ms)), aria: "net new ARR by " + (freq === "quarterly" ? "quarter" : "month"),
+      tip: ms => { const r = row(ms); return lab(r) + " · combined " + sb((r.anthropic_add_bn || 0) + (r.openai_add_bn || 0)) + (est(r) ? " · estimate/guidance" : ""); }}),
+    hst => table(hst, [{label: freq === "quarterly" ? "Quarter" : "Month", get: r => lab(r) + (est(r) ? " (est.)" : "")}, {label: "Anthropic", n: 1, get: r => r.anthropic_add_bn == null ? "–" : sb(r.anthropic_add_bn)},
+      {label: "OpenAI", n: 1, get: r => r.openai_add_bn == null ? "–" : sb(r.openai_add_bn)}, {label: "Combined", n: 1, get: r => sb((r.anthropic_add_bn || 0) + (r.openai_add_bn || 0))}], [...D].reverse()));
+}
 /* Q/Q and M/M growth trend charts (always visible, from the ARR Trend Analysis sheet) */
 function drawArrGrowth() {
   const TR = AR.trend || {};
@@ -1135,8 +1155,9 @@ async function loadArr() {
   ["#arr-scale", "#arr-extrap", "#arr-guide"].forEach(s => $(s).addEventListener("change", drawArr));
   ["#arr-tr-freq", "#arr-tr-meas", "#arr-scale"].forEach(s => $(s).addEventListener("change", drawArrTrend));
   $("#arr-mm-smooth").addEventListener("change", drawArrGrowth);
+  $("#arr-nn-freq").addEventListener("change", drawArrNetNew);
   ["#arr-app-grp", "#arr-app-scale", "#arr-app-guide"].forEach(s => $(s).addEventListener("change", drawArrApps));
-  renderArrReview(); drawArr(); drawArrTrend(); drawArrGrowth(); drawArrApps();
+  renderArrReview(); drawArr(); drawArrTrend(); drawArrNetNew(); drawArrGrowth(); drawArrApps();
 }
 
 /* ================================================================ GPU prices (Silicon Data) */
@@ -1373,23 +1394,26 @@ function stackCols(host, weeks, layers, opt) {
   const W = Math.max(300, host.clientWidth || 900), H = opt.height || 340, narrow = W < 600;
   const M = {l: 44, r: 10, t: 12, b: 30};
   const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opt.aria || "stacked column chart"}, host);
-  const n = weeks.length, tot = weeks.map((_, i) => sum(layers.map(L => L.values[i] || 0)));
-  const ymax = opt.max ?? Math.max(...tot) * 1.02;
-  const bw = (W - M.l - M.r) / n, Y = v => H - M.b - v / ymax * (H - M.t - M.b);
-  niceTicks(0, ymax, 4).forEach(v => { el("line", {x1: M.l, x2: W - M.r, y1: Y(v), y2: Y(v), stroke: "var(--grid)"}, svg); el("text", {x: M.l - 6, y: Y(v) + 4, "text-anchor": "end"}, svg, opt.yFmt(v)); });
+  // positives stack up from 0, negatives stack down from 0
+  const n = weeks.length, tot = weeks.map((_, i) => sum(layers.map(L => Math.max(L.values[i] || 0, 0)))), neg = weeks.map((_, i) => sum(layers.map(L => Math.min(L.values[i] || 0, 0))));
+  const ymax = opt.max ?? Math.max(...tot) * 1.02, ymin = Math.min(0, ...neg) * 1.02;
+  const bw = (W - M.l - M.r) / n, Y = v => H - M.b - (v - ymin) / (ymax - ymin) * (H - M.t - M.b);
+  niceTicks(ymin, ymax, 4).forEach(v => { el("line", {x1: M.l, x2: W - M.r, y1: Y(v), y2: Y(v), stroke: v === 0 && ymin < 0 ? "var(--axis)" : "var(--grid)"}, svg); el("text", {x: M.l - 6, y: Y(v) + 4, "text-anchor": "end"}, svg, opt.yFmt(v)); });
   const every = n <= 6 ? 1 : Math.ceil(n / (narrow ? 4 : 8));
   weeks.forEach((w, i) => {
-    const x = M.l + i * bw, g = el("g", null, svg);
-    let acc = 0;
-    layers.forEach(L => { const v = L.values[i] || 0; if (v > 0) el("rect", {x: x + bw * 0.12, width: bw * 0.76, y: Y(acc + v), height: Math.max(Y(acc) - Y(acc + v) - 0.5, 0), fill: L.color}, g); acc += v; });
+    const x = M.l + i * bw, g = el("g", opt.faded && opt.faded(w, i) ? {opacity: 0.45} : null, svg);
+    let up = 0, dn = 0;
+    layers.forEach(L => { const v = L.values[i] || 0;
+      if (v > 0) { el("rect", {x: x + bw * 0.12, width: bw * 0.76, y: Y(up + v), height: Math.max(Y(up) - Y(up + v) - 0.5, 0), fill: L.color}, g); up += v; }
+      else if (v < 0) { el("rect", {x: x + bw * 0.12, width: bw * 0.76, y: Y(dn), height: Math.max(Y(dn + v) - Y(dn) - 0.5, 0), fill: L.color}, g); dn += v; } });
     if (i % every === 0 || i === n - 1) el("text", {x: x + bw / 2, y: H - M.b + 16, "text-anchor": "middle"}, svg, (opt.xLab || dShort)(w));
     const hit = el("rect", {x, y: M.t, width: bw, height: H - M.t - M.b, fill: "transparent"}, svg);
     hit.addEventListener("pointermove", ev => {
       g.style.opacity = 0.8;
-      const rows = layers.map(L => [L, L.values[i]]).filter(r => r[1] != null && r[1] > 0).reverse();
+      const rows = layers.map(L => [L, L.values[i]]).filter(r => r[1] != null && r[1] !== 0).reverse();
       tipShow([tipTitle(opt.tip ? opt.tip(w) : "Week of " + fmtDate(T(w)))].concat(rows.map(([L, v]) => { const r = tipRow(L.color, opt.yFmt(v), L.name); r.querySelector("i").style.borderTopWidth = "8px"; return r; })), ev.clientX, ev.clientY);
     });
-    hit.addEventListener("pointerleave", () => { g.style.opacity = 1; tipHide(); });
+    hit.addEventListener("pointerleave", () => { g.style.opacity = ""; tipHide(); });
   });
 }
 
