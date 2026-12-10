@@ -1812,7 +1812,7 @@ async function loadMenlo() {
   // tiles
   const host = $("#mv-tiles"); host.replaceChildren();
   const tile = (t, v, d, s, cls) => { const a = h("div", {class: "tile"}, host); h("div", {class: "t"}, a, t); h("div", {class: "v"}, a, v); if (d) { const dd = h("div", {class: "d"}, a); h("span", {class: cls || "up"}, dd, d[0]); dd.appendChild(document.createTextNode(" " + d[1])); } h("div", {class: "s"}, a, s); };
-  tile("Enterprise AI deployment spend", bnB(get("deployment_spend", "Total", 2026)), [`▲ ${(get("deployment_spend", "Total", 2026) / get("deployment_spend", "Total", 2025)).toFixed(1)}×`, "vs 2025"], "Run rate, Sep 2026 · Menlo market model");
+  tile("Enterprise AI deployment spend", bnB(get("deployment_spend", "Total", 2026)), [`▲ ${(get("deployment_spend", "Total", 2026) / get("deployment_spend", "Total", 2025)).toFixed(1)}×`, "vs 2025 (Menlo's multiple)"], "Annualised run rate at Sep 2026, not a full-year total. Menlo doesn't say whether 2025 is a run rate or full year, so treat 5.4× as an upper bound.");
   tile("Anthropic share of enterprise LLM API spend", get("llm_api_share", "Anthropic", 2026) + "%", ["▲ " + pp(get("llm_api_share", "Anthropic", 2026) - get("llm_api_share", "Anthropic", 2025)), `vs 2025 · OpenAI ${get("llm_api_share", "OpenAI", 2026)}%, Google ${get("llm_api_share", "Google", 2026)}%`], "2026 survey, spend-weighted");
   const fl = ["API", "First-party apps"].reduce((s, c) => s + get("frontier_lab_spend", c, 2026), 0), tot = fl + get("frontier_lab_spend", "Everyone else", 2026);
   tile("Frontier labs' share of deployment spend", Math.round(fl / tot * 100) + "%", ["▲ +19.0pp", "vs 2025 (50%)"], `Anthropic + OpenAI + Google: ${bnB(fl)} of ${bnB(tot)}`);
