@@ -1014,7 +1014,8 @@
     <div class="card-head"><div><h2>Net new ARR &mdash; run-rate added each period</h2>
       <p class="muted">Change in period-end run-rate ARR, stacked Anthropic + OpenAI, from the <i>ARR Trend Analysis</i> sheet. Months between reported run-rate points are interpolated, so single months are estimates. <span id="arr-nn-note"></span></p></div>
       <button class="btn small tbl-toggle" data-for="c-arr-nn">Table</button></div>
-    <div class="filters inner"><label>Frequency <select id="arr-nn-freq"><option value="monthly">Monthly</option><option value="quarterly">Quarterly</option></select></label></div>
+    <div class="filters inner"><label>Frequency <select id="arr-nn-freq"><option value="monthly">Monthly</option><option value="quarterly">Quarterly</option></select></label>
+      <label>Scale <select id="arr-nn-scale"><option value="lin">Linear (stacked)</option><option value="log">Log (side by side)</option></select></label></div>
     <div class="legend" id="lg-arr-nn"></div>
     <div class="chart" id="c-arr-nn"></div>
   </div>

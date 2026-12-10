@@ -1069,7 +1069,8 @@ function drawArrNetNew() {
   const xs = D.map(r => T(r.date)), row = ms => D[xs.indexOf(ms)];
   legend("lg-arr-nn", [{name: "Anthropic", color: ENTITY_COLOR.Anthropic}, {name: "OpenAI", color: ENTITY_COLOR.OpenAI}]);
   $("#arr-nn-note").textContent = last ? `Faded bars come after the sheet's last data date (${fmtDate(T(last))}): they come from the latest run-rate points and company guidance, not from reported months.` : "";
-  view("c-arr-nn", hst => stackCols(hst, xs, layers, {height: 340, yFmt: v => v === 0 ? "0" : sb(v).replace(/\.0+B$/, "B"), xLab: ms => lab(row(ms)), faded: ms => est(row(ms)), aria: "net new ARR by " + (freq === "quarterly" ? "quarter" : "month"),
+  const logNN = $("#arr-nn-scale").value === "log";
+  view("c-arr-nn", hst => (logNN ? logCols : stackCols)(hst, xs, layers, {height: 340, yFmt: v => v === 0 ? "0" : Math.abs(v) < 1 ? (v < 0 ? "−$" : "$") + Math.round(Math.abs(v) * 1000) + "M" : sb(v).replace(/\.0+B$/, "B"), xLab: ms => lab(row(ms)), faded: ms => est(row(ms)), aria: "net new ARR by " + (freq === "quarterly" ? "quarter" : "month"),
       tip: ms => { const r = row(ms); return lab(r) + " · combined " + sb((r.anthropic_add_bn || 0) + (r.openai_add_bn || 0)) + (est(r) ? " · estimate/guidance" : ""); }}),
     hst => table(hst, [{label: freq === "quarterly" ? "Quarter" : "Month", get: r => lab(r) + (est(r) ? " (est.)" : "")}, {label: "Anthropic", n: 1, get: r => r.anthropic_add_bn == null ? "–" : sb(r.anthropic_add_bn)},
       {label: "OpenAI", n: 1, get: r => r.openai_add_bn == null ? "–" : sb(r.openai_add_bn)}, {label: "Combined", n: 1, get: r => sb((r.anthropic_add_bn || 0) + (r.openai_add_bn || 0))}], [...D].reverse()));
@@ -1158,7 +1159,7 @@ async function loadArr() {
   ["#arr-scale", "#arr-extrap", "#arr-guide"].forEach(s => $(s).addEventListener("change", drawArr));
   ["#arr-tr-freq", "#arr-tr-meas", "#arr-scale"].forEach(s => $(s).addEventListener("change", drawArrTrend));
   $("#arr-mm-smooth").addEventListener("change", drawArrGrowth);
-  $("#arr-nn-freq").addEventListener("change", drawArrNetNew);
+  ["#arr-nn-freq", "#arr-nn-scale"].forEach(s => $(s).addEventListener("change", drawArrNetNew));
   ["#arr-app-grp", "#arr-app-scale", "#arr-app-guide"].forEach(s => $(s).addEventListener("change", drawArrApps));
   renderArrReview(); drawArr(); drawArrTrend(); drawArrNetNew(); drawArrGrowth(); drawArrApps();
 }
@@ -1415,6 +1416,34 @@ function stackCols(host, weeks, layers, opt) {
       g.style.opacity = 0.8;
       const rows = layers.map(L => [L, L.values[i]]).filter(r => r[1] != null && r[1] !== 0).reverse();
       tipShow([tipTitle(opt.tip ? opt.tip(w) : "Week of " + fmtDate(T(w)))].concat(rows.map(([L, v]) => { const r = tipRow(L.color, opt.yFmt(v), L.name); r.querySelector("i").style.borderTopWidth = "8px"; return r; })), ev.clientX, ev.clientY);
+    });
+    hit.addEventListener("pointerleave", () => { g.style.opacity = ""; tipHide(); });
+  });
+}
+
+/* log-scale columns: one bar per layer side by side (stacking has no meaning on a log axis); values ≤ 0 get no bar */
+function logCols(host, xs, layers, opt) {
+  host.replaceChildren();
+  const W = Math.max(300, host.clientWidth || 900), H = opt.height || 340, narrow = W < 600;
+  const M = {l: 50, r: 10, t: 12, b: 30};
+  const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": (opt.aria || "column chart") + ", log scale"}, host);
+  const pos = layers.flatMap(L => L.values.filter(v => v > 0));
+  if (!pos.length) return;
+  const lo = 10 ** Math.floor(Math.log10(Math.min(...pos))), hi = 10 ** Math.ceil(Math.log10(Math.max(...pos)));
+  const Y = v => H - M.b - (Math.log10(v) - Math.log10(lo)) / (Math.log10(hi) - Math.log10(lo)) * (H - M.t - M.b);
+  const decades = Math.round(Math.log10(hi / lo));
+  for (let d = lo; d <= hi * 1.001; d *= 10) (decades <= 3 ? [1, 2, 5] : [1]).forEach(m => { const v = d * m; if (v > hi * 1.001) return;
+    el("line", {x1: M.l, x2: W - M.r, y1: Y(v), y2: Y(v), stroke: m === 1 ? "var(--axis)" : "var(--grid)"}, svg); el("text", {x: M.l - 6, y: Y(v) + 4, "text-anchor": "end"}, svg, opt.yFmt(v)); });
+  const n = xs.length, bw = (W - M.l - M.r) / n, every = n <= 6 ? 1 : Math.ceil(n / (narrow ? 4 : 8)), k = layers.length, sw = bw * 0.8 / k;
+  xs.forEach((w, i) => {
+    const x = M.l + i * bw, g = el("g", opt.faded && opt.faded(w, i) ? {opacity: 0.45} : null, svg);
+    layers.forEach((L, j) => { const v = L.values[i]; if (v > 0) el("rect", {x: x + bw * 0.1 + j * sw, width: Math.max(sw - 0.5, 0.5), y: Y(v), height: Math.max(H - M.b - Y(v), 0), fill: L.color}, g); });
+    if (i % every === 0 || i === n - 1) el("text", {x: x + bw / 2, y: H - M.b + 16, "text-anchor": "middle"}, svg, (opt.xLab || dShort)(w));
+    const hit = el("rect", {x, y: M.t, width: bw, height: H - M.t - M.b, fill: "transparent"}, svg);
+    hit.addEventListener("pointermove", ev => {
+      g.style.opacity = 0.8;
+      const rows = layers.map(L => [L, L.values[i]]).filter(r => r[1] != null && r[1] !== 0);
+      tipShow([tipTitle(opt.tip ? opt.tip(w) : fmtDate(T(w)))].concat(rows.map(([L, v]) => { const r = tipRow(L.color, opt.yFmt(v) + (v < 0 ? " (not drawn on log scale)" : ""), L.name); r.querySelector("i").style.borderTopWidth = "8px"; return r; })), ev.clientX, ev.clientY);
     });
     hit.addEventListener("pointerleave", () => { g.style.opacity = ""; tipHide(); });
   });
