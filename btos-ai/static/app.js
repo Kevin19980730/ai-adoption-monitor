@@ -962,7 +962,24 @@ function drawArr() {
         return {x: q ? T(g.date) - 46 * 864e5 : T(g.date), y: g.value_usd * (q ? 4 : 1), hollow: true,
           note: [g.label, q ? `${bn(g.value_usd)} quarterly revenue × 4 = ${bn(g.value_usd * 4)} average run-rate over the quarter` : "", g.note].filter(Boolean).join(" · ")}; }))});
   });
-  legend("lg-arr", [{name: "OpenAI", color: LAB_COLOR.OpenAI}, {name: "Anthropic", color: LAB_COLOR.Anthropic}].concat(showX && S.some(s => /extrapolation/.test(s.name)) ? [{name: "Workbook year-end extrapolation", color: "var(--ink-2)", dash: true}] : [])
+  // Combined: OpenAI + Anthropic on every date either lab reports, over the span both cover; the other lab's
+  // value on that date is log-interpolated between its neighbouring points (same basis as the ratio tile)
+  const runs = {}; ["OpenAI", "Anthropic"].forEach(co => { const m = new Map();
+    AR.points.filter(p => p.company === co && p.kind === "run_rate" && !isGuide(p)).forEach(p => m.set(T(p.date), p.value_usd));
+    runs[co] = [...m].sort((a, b) => a[0] - b[0]); });
+  const at = (pts, x) => { const i = pts.findIndex(p => p[0] >= x); if (i < 0) return null; if (pts[i][0] === x) return pts[i][1]; if (i === 0) return null;
+    const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; return Math.exp(Math.log(y0) + (Math.log(y1) - Math.log(y0)) * (x - x0) / (x1 - x0)); };
+  if (runs.OpenAI.length && runs.Anthropic.length) {
+    const lo = Math.max(runs.OpenAI[0][0], runs.Anthropic[0][0]), hi = Math.min(runs.OpenAI.at(-1)[0], runs.Anthropic.at(-1)[0]);
+    const xs = [...new Set(runs.OpenAI.concat(runs.Anthropic).map(p => p[0]))].filter(x => x >= lo && x <= hi).sort((a, b) => a - b);
+    const cp = xs.map(x => { const o = at(runs.OpenAI, x), a = at(runs.Anthropic, x);
+      return {x, y: o + a, note: `OpenAI ${bn(o)} + Anthropic ${bn(a)} (a lab without a figure on this date is log-interpolated)`}; });
+    if (cp.length) S.unshift({name: "Combined", color: "var(--ink-2)", points: cp});
+    const exO = AR.points.find(p => p.company === "OpenAI" && p.kind === "extrapolation"), exA = AR.points.find(p => p.company === "Anthropic" && p.kind === "extrapolation");
+    if (showX && cp.length && exO && exA && exO.date === exA.date && T(exO.date) > cp.at(-1).x) S.unshift({name: "Combined year-end extrapolation", short: "Combined 2026E", color: "var(--ink-2)", dash: true, endLabel: false,
+      points: [cp.at(-1), {x: T(exO.date), y: exO.value_usd + exA.value_usd, hollow: true, note: `Sum of the two workbook extrapolations: ${bn(exO.value_usd)} + ${bn(exA.value_usd)}`}]});
+  }
+  legend("lg-arr", [{name: "OpenAI", color: LAB_COLOR.OpenAI}, {name: "Anthropic", color: LAB_COLOR.Anthropic}].concat(S.some(s => s.name === "Combined") ? [{name: "Combined (OpenAI + Anthropic)", color: "var(--ink-2)"}] : []).concat(showX && S.some(s => /extrapolation/.test(s.name)) ? [{name: "Workbook year-end extrapolation", color: "var(--ink-2)", dash: true}] : [])
     .concat(showG && AR.points.some(isGuide) ? [{name: "Company guidance", color: "var(--ink-2)", dash: true}] : []));
   view("c-arr", hst => lineChart(hst, S, {height: 360, yFmt: bn, log, yMin: log ? 2e7 : 0, mode: "near"}),
     hst => table(hst, [{label: "Date", key: "date"}, {label: "Company", key: "company"}, {label: "Run-rate", key: "value_usd", n: 1, fmt: bn}, {label: "Type", key: "rev_type"}, {label: "Confidence", key: "confidence"}, {label: "Source type", key: "source_type"}, {label: "Reported", key: "report_date"},
