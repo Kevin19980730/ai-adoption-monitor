@@ -2510,7 +2510,7 @@ async function loadCapex() {
   const qEnd = q => +q.slice(0, 4) + +q.slice(-1) / 4;
   const XC = d.extra_cycles || [], dotNow = XC.find(r => r.series === "dotcom_now");
   const EXTRA = [...CX_EXTRA].map(k => XC.filter(r => r.series === k)).filter(g => g.length).map(g => ({key: g[0].series, label: g[0].label,
-    points: g[0].series === "rail1870" ? g.map(r => [r.year, r.pct_gdp, String(r.year)])
+    points: g[0].series === "rail1870" ? g.map(r => [r.year, r.pct_gdp, String(r.year), /^ESTIMATE/.test(r.source || "")])
       : g.flatMap(r => [[r.year, r.pct_gdp, String(r.year)], [r.year + 1, r.pct_gdp, String(r.year)]])}));
   S.push(...EXTRA);
   const FHS = [];
@@ -2536,15 +2536,21 @@ async function loadCapex() {
     /* BofA data re-dated to the true period end (+0.75 year) unless the PDF placement is asked for; railroads have no shift */
     const shift = !fhMode && $("#cx-date").value === "end" ? 0.75 : 0, trueDates = fhMode || shift > 0;
     $("#cx-date").disabled = fhMode;
+    /* 1865-69 railroad values are estimates from miles built: drawn as a separate dashed piece that joins at 1870 */
+    const isEst = (s, p) => s.key === "rail1870" && p[3];
     const series = SS.map(s => ({name: s.label, short: shortOf(s.key, fhMode), color: colOf(s.key), markers: s.key === "exp", dash: s.key === "exp",
-      points: s.points.map(p => ({x: s.key.startsWith("rail") ? cxPos(s.key, p[0]) : CX_EXTRA.has(s.key) ? p[0] : p[0] + shift, y: p[1],
+      points: s.points.filter(p => !isEst(s, p)).map(p => ({x: s.key.startsWith("rail") ? cxPos(s.key, p[0]) : CX_EXTRA.has(s.key) ? p[0] : p[0] + shift, y: p[1],
         note: fhMode || CX_EXTRA.has(s.key) ? `${p[2]} (annual)` : s.key === "rail" ? null : p[2] != null ? `${p[2]} annual value` : cxQ(p[0])}))}));
+    const rE = SS.find(s => s.key === "rail1870");
+    if (rE && rE.points.some(p => p[3])) series.push({name: "US railroads 1865-69, estimated from miles built", short: "Est.", endLabel: false, color: colOf("rail1870"),
+      markers: false, dash: true, points: rE.points.filter((p, i, a) => p[3] || (i > 0 && a[i - 1][3])).map(p => ({x: cxPos("rail1870", p[0]), y: p[1],
+        note: p[3] ? `${p[2]} estimate: miles built × Ulmer's 1870-73 spend per mile` : `${p[2]} (annual)`}))});
     if (!fhMode && EXT.length) series.push({name: "Hyperscalers, first-hand after BofA's last point", short: "First-hand", color: colOf("hyperExt"),
       markers: true, dash: true, points: EXT.map(p => ({x: p[0] + shift, y: p[1], note: p[2]}))});
     legend("lg-cx", series.map(s => ({name: s.name, color: s.color, dash: s.dash})));
-    const ticks = [{x: 1948, label: "1871"}, {x: 1955, label: "1899"}, {x: 1960, label: "1919"}, {x: 1965, label: "//"}].concat([1970, 1975, 1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025].map(y => ({x: y, label: String(y)})));
+    const ticks = [{x: 1946.5, label: "1865"}, {x: 1955, label: "1899"}, {x: 1960, label: "1919"}, {x: 1965, label: "//"}].concat([1970, 1975, 1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025].map(y => ({x: y, label: String(y)})));
     const title = x => x < 1965 ? String(Math.round((x - 1960) * 4 + 1919)) : trueDates ? (x > 2020 ? `Four quarters to Q${Math.round((x % 1) * 4) || 4} ${Math.round((x % 1) * 4) ? Math.floor(x) : Math.floor(x) - 1}` : String(Math.floor(x))) : x > 2020 ? cxQ(x) : "Drawn at " + x.toFixed(2);
-    view("c-cx", hst => lineChart(hst, series, {height: 380, xType: "num", xTicks: ticks, x0: 1947.5, x1: trueDates ? 2027 : 2026, yMin: 0, yMax: 7, yFmt: (v, t) => t ? v.toFixed(1) + "%" : fx(v), mode: "near", xFmt: title}),
+    view("c-cx", hst => lineChart(hst, series, {height: 380, xType: "num", xTicks: ticks, x0: 1946, x1: trueDates ? 2027 : 2026, yMin: 0, yMax: 7, yFmt: (v, t) => t ? v.toFixed(1) + "%" : fx(v), mode: "near", xFmt: title}),
       hst => table(hst, [{label: "Series", key: "label"}, {label: fhMode ? "Year / four quarters to" : "Year / chart point", get: r => r.year ?? cxQ(r.pos)}, {label: "% of US GDP", n: 1, get: r => fx(r.v)}],
         fhMode ? SS.flatMap(s => s.points.filter((p, i, a) => i === a.findIndex(q => q[2] === p[2])).map(p => ({label: s.label, year: p[2], v: p[1]})))
         : SS.flatMap(s => s.key === "rail" ? s.points.map(p => ({label: s.label, year: p[0], v: p[1]}))
@@ -2601,7 +2607,7 @@ async function loadCapex() {
   /* compare each past peak with the latest reading: first-hand TTM when it runs past BofA (no lease adjustment, so
      conservative), else BofA's lease-adjusted last point */
   const cur = xl && EXT.length > 1 ? {v: xl.pct, who: "hyperscalers", at: ` (TTM to ${xl.ttm_ending})`} : {v: hla.last, who: "hyperscalers (LA)", at: ""};
-  prior.forEach(r => tile(`${CX_SHORT[r.key]} peak`, fx(r.peak), (cur.v >= r.peak ? `▲ ${cur.who} already above` : `▼ ${cur.who} still below`) + ` by ${Math.abs(Math.round((cur.v - r.peak) * 100))}bp${cur.at}`, (r.key === "rail1870" ? `${r.pkAt} · first year Kuznets GNP allows; the boom ran from the late 1860s to the 1873 panic` : `${r.pkAt} · ${r.yrs} years after ${r.start}`) + (r.key === "dotcom" && dotNow ? ` · ${fx(dotNow.pct_gdp)} in ${dotNow.year}` : r.key === "rail1870" ? " · NBER, not in BofA's exhibit" : CX_EXTRA.has(r.key) ? " · BEA, not in BofA's exhibit" : "")));
+  prior.forEach(r => tile(`${CX_SHORT[r.key]} peak`, fx(r.peak), (cur.v >= r.peak ? `▲ ${cur.who} already above` : `▼ ${cur.who} still below`) + ` by ${Math.abs(Math.round((cur.v - r.peak) * 100))}bp${cur.at}`, `${r.pkAt} · ${r.yrs} years after ${r.start}` + (r.key === "rail1870" ? " (1865-69 estimated from miles built)" : "") + (r.key === "dotcom" && dotNow ? ` · ${fx(dotNow.pct_gdp)} in ${dotNow.year}` : r.key === "rail1870" ? " · NBER, not in BofA's exhibit" : CX_EXTRA.has(r.key) ? " · BEA, not in BofA's exhibit" : "")));
   // first-hand check: table per panel + hyperscaler line, BofA vs first-hand extended
   const VERD = {rail: "Exact", og70s: "Exact", shale: "Exact", telecom: "Exact", hyper: "Matches"};
   const chk = (d.check || []).map(c => ({...c, label: by[c.key] ? by[c.key].label : c.key, verdict: VERD[c.key] || ""}));
