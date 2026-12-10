@@ -382,6 +382,18 @@
     <div class="legend" id="lg-rp-main"></div>
     <div class="chart" id="c-rp-main"></div>
   </div>
+  <div class="card">
+    <div class="card-head"><div><h2 id="rp-mm-title">Share of weekly tokens by model</h2>
+      <p class="muted" id="rp-mm-sub"></p></div>
+      <button class="btn small tbl-toggle" data-for="c-rp-mm">Table</button></div>
+    <div class="filters inner">
+      <label>Metric <select id="rp-mm-metric"><option value="vol">Token share</option><option value="spend">Spend share</option></select></label>
+      <label>Models <select id="rp-mm-n"><option value="8">Top 8</option><option value="12" selected>Top 12</option><option value="16">Top 16</option></select></label>
+      <label>Range <select id="rp-mm-range"><option value="13">3 months</option><option value="26" selected>6 months</option><option value="52">1 year</option><option value="0">All</option></select></label>
+    </div>
+    <div class="legend" id="lg-rp-mm"></div>
+    <div class="chart" id="c-rp-mm"></div>
+  </div>
   <div class="grid2">
     <div class="card">
       <div class="card-head"><div><h2>Price paid per million tokens, by token type</h2><p class="muted">Trailing 7 days, cost &divide; tokens. Cached input = all tokens minus output minus uncached input. Ramp publishes this split for Anthropic and OpenAI only.</p></div>

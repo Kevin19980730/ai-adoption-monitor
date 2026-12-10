@@ -1276,6 +1276,8 @@ function drawRamp() {
   view("c-rp-main", hst => lineChart(hst, series, {height: 360, yFmt: fmt, log, yMin: share ? 0 : null, yMax: share ? 1 : null, mode: "cross", title: x => "Week ending " + wkEnd(x)}),
     hst => table(hst, [{label: "Week ending", get: k => wkEndIso(W[k])}].concat(series.map(s => ({label: s.name, n: 1, get: k => fmt(s.points[k - i0].y)}))), W.map((_, k) => k).slice(i0).reverse()));
 
+  drawRampModels();
+
   // price paid by token type (trailing 7 days)
   const P = RP.prices[$("#rp-px-maker").value] || [];
   const PC = [["Output", 2, "var(--s2)"], ["Uncached input", 3, "var(--s1)"], ["Blended (all tokens)", 1, "var(--ink)"], ["Cached input", 4, "var(--s3)"]];
@@ -1305,8 +1307,37 @@ function drawRamp() {
       {label: "Spend", n: 1, get: r => usdN(r.spend)}, {label: "$ / M tokens", n: 1, get: r => perM(ppm(r))},
       {label: "Tokens vs 4 wks", n: 1, get: r => r.tokens_4w ? ((r.tokens / r.tokens_4w - 1) * 100).toFixed(0) + "%" : "new"}], RP.top));
 }
+/* model-level share over time: top N models in the shown range (ranked on its last 4 weeks), the rest as one layer */
+function drawRampModels() {
+  const W = RP.weeks, n = W.length, M = RP.models || [];
+  if (!M.length) return;
+  const met = $("#rp-mm-metric").value, N = +$("#rp-mm-n").value, rg = +$("#rp-mm-range").value, i0 = rg ? Math.max(0, n - rg) : 0;
+  const idx = W.map((_, i) => i).slice(i0);  // API sends each model's weekly share in %
+  const sh = m => idx.map(i => m[met][i]);
+  // the 6 biggest models in the latest week, then the highest peak weekly share in the range (so earlier leaders stay visible)
+  const peak = m => Math.max(...idx.map(i => m[met][i])), last = m => m[met][n - 1];
+  const byLast = [...M].sort((a, b) => last(b) - last(a)), pick = byLast.slice(0, Math.min(6, N));
+  [...M].sort((a, b) => peak(b) - peak(a)).forEach(m => { if (pick.length < N && !pick.includes(m)) pick.push(m); });
+  pick.sort((a, b) => last(b) - last(a) || peak(b) - peak(a));
+  // maker hue, shades spread evenly from darker to lighter across that maker's models
+  const mk = m => RP_COL[m.maker] ? m.maker : "Other makers", cnt = {}, seen = {};
+  pick.forEach(m => cnt[mk(m)] = (cnt[mk(m)] || 0) + 1);
+  const shade = m => { const g = mk(m), j = seen[g] = (seen[g] ?? -1) + 1, c = cnt[g], t = c === 1 ? 0 : -0.45 + 0.95 * j / (c - 1);
+    return Math.abs(t) < 0.03 ? RP_COL[g] : `color-mix(in oklab, ${RP_COL[g]} ${Math.round((1 - Math.abs(t)) * 100)}%, ${t < 0 ? "black" : "white"})`; };
+  const layers = pick.map(m => ({name: `${m.label} (${m.maker})`, short: m.label, color: shade(m), values: sh(m)}));
+  const rest = idx.map((_, k) => Math.max(0, 100 - sum(layers.map(L => L.values[k]))));
+  layers.push({name: "All other models", short: "All other models", color: "var(--grid)", values: rest});
+  const ws = idx.map(i => W[i]), fmt = v => p100(v, v < 10 ? 1 : 0);
+  $("#rp-mm-title").textContent = `Share of weekly ${met === "spend" ? "token spend" : "tokens"} by model`;
+  $("#rp-mm-sub").textContent = `${N} models: the 6 biggest in the latest week, plus those with the highest peak weekly share in the range shown; ordered by latest share, every week sums to 100%. Colour = model maker (shades within a maker). Ramp AI Index, Monday–Sunday weeks, latest week ending ${wkEnd(T(W[n - 1]))}.`;
+  legend("lg-rp-mm", layers.map(L => ({name: L.short, color: L.color, kind: "dot"})));
+  const bottomUp = [...layers].reverse();
+  view("c-rp-mm", hst => stackCols(hst, ws, bottomUp, {height: 380, max: 100, yFmt: v => p100(v, 0), tip: w => "Week ending " + wkEnd(T(w)), xLab: w => dShort(wkEndIso(w))}),
+    hst => table(hst, [{label: "Week ending", get: k => wkEndIso(ws[k])}].concat(layers.map(L => ({label: L.short, n: 1, get: k => fmt(L.values[k])}))), ws.map((_, k) => k).reverse()));
+}
 async function loadRamp() {
   RP = await api("/api/ramp");
+  ["#rp-mm-metric", "#rp-mm-n", "#rp-mm-range"].forEach(id => $(id)?.addEventListener("change", drawRamp));
   if (!RP.weeks.length) { $("#rp-tiles").textContent = "No Ramp data yet - run ramp-ai-index/ramp_update.py."; return; }
   const sel = $("#rp-px-maker"); Object.keys(RP.prices).forEach(m => h("option", {value: m}, sel, m));
   ["#rp-metric", "#rp-mode", "#rp-scale", "#rp-range", "#rp-px-maker"].forEach(id => $(id).addEventListener("change", drawRamp));

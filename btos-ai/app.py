@@ -712,6 +712,19 @@ def ramp():
         top.append({"model": model, "label": label, "maker": RAMP_MAKERS.get(maker, maker or "–"),
                     "tokens": float(tok), "spend": clean(spend), "tokens_4w": clean(tok4)})
     top.sort(key=lambda r: -r["tokens"])
+    # weekly series per model, for models that made a week's top 20 on tokens or spend (the rest = total minus these)
+    wk = v.pivot_table(index=["model", "label", "maker"], columns=["metric", "week"], values="value", aggfunc="sum", fill_value=0)
+    keep = set()
+    for m in ("token_volume", "token_spend"):
+        if m in wk.columns.get_level_values(0):
+            keep |= set(wk[m].rank(ascending=False, method="first").le(20).any(axis=1).loc[lambda s: s].index)
+    models = []
+    wtot = {m: v[v.metric == m].groupby("week").value.sum() for m in ("token_volume", "token_spend")}
+    for key in keep:
+        r = wk.loc[key]  # share of the week's total, in %
+        ser = lambda m: [round(float(r.get((m, w), 0)) / wtot[m].get(w, 0) * 100, 2) if wtot[m].get(w, 0) else 0 for w in weeks]
+        models.append({"label": key[1], "maker": RAMP_MAKERS.get(key[2], key[2] or "–"), "vol": ser("token_volume"), "spend": ser("token_spend")})
+    models.sort(key=lambda m: -sum(m["vol"][-4:]))
     # list prices actually paid, by token type (trailing 7 days, USD per million tokens)
     p = rp_csv("ramp_token_prices_daily.csv")
     prices = {}
@@ -736,7 +749,7 @@ def ramp():
                         per_m(cached_c, cached_t) if cached_t is not None else None,
                         float(cached_t / (t["all_tokens"] - t["output"])) if cached_t is not None and t["all_tokens"] > t["output"] else None])
     return jsonify({"weeks": weeks, "makers": makers, "by": by, "top": top[:25], "last": last, "prior": prior,
-                    "n_models": len(top), "prices": prices,
+                    "n_models": len(top), "prices": prices, "models": models,
                     "price_cols": ["blended", "output", "uncached_input", "cached_input", "cached_share_of_input"]})
 
 
