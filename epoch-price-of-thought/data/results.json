@@ -1,9 +1,9 @@
 {
- "built": "2026-12-04T07:06",
+ "built": "2026-12-11T07:03",
  "epoch_cutoff": "2026-08-02",
- "update_through": "2026-11-20",
- "hub_file": "20261204_benchmark_data.zip",
- "price_file": "20261204_openrouter_models.json",
+ "update_through": "2026-11-23",
+ "hub_file": "20261211_benchmark_data.zip",
+ "price_file": "20261211_openrouter_models.json",
  "labels": {
   "aime": "AIME (OTIS Mock)",
   "chess": "Chess Puzzles",
@@ -302,24 +302,24 @@
  "updated": {
   "aime": {
    "start": "2023-03",
-   "end": "2026-11-20",
-   "model_free": 43.4754760741804,
-   "share_moved": 0.4462056667327125,
-   "linear": 37.85893119311549,
-   "bt": 46.49511983939506,
-   "lam_a": 0.334680843742028,
-   "lam_t": -3.574314781217063,
-   "n": 5750,
+   "end": "2026-11-23",
+   "model_free": 43.391457460049274,
+   "share_moved": 0.44356592211899587,
+   "linear": 37.651352414982355,
+   "bt": 46.31013428390792,
+   "lam_a": 0.3270170225534629,
+   "lam_t": -3.555852131966053,
+   "n": 5762,
    "post_sota": [
-    86.09783248092128,
-    72.94687649040858,
-    59.40025136944447,
-    47.448816091709965,
-    37.595985166418956,
-    29.6928236717118,
-    23.439727865527658,
-    18.478493169475176,
-    14.519142422807363
+    86.0079247536453,
+    72.8799882663385,
+    59.370186069970785,
+    47.461578123617834,
+    37.63081515086032,
+    29.777049705168512,
+    23.549460795131104,
+    18.612061073877207,
+    14.660669625905498
    ]
   },
   "chess": {
@@ -346,68 +346,68 @@
   },
   "fm13": {
    "start": "2023-11",
-   "end": "2026-11-20",
-   "model_free": 66.74342855185837,
-   "share_moved": 0.6852377572746629,
-   "linear": 55.770236741235315,
-   "bt": 65.38376606983267,
-   "lam_a": 0.31793186344642965,
-   "lam_t": 0.9476996090980359,
-   "n": 3517,
+   "end": "2026-11-23",
+   "model_free": 65.83376989414214,
+   "share_moved": 0.676852827537759,
+   "linear": 55.23375159660501,
+   "bt": 63.8967151712578,
+   "lam_a": 0.29439039858010685,
+   "lam_t": 0.7239231479734372,
+   "n": 3551,
    "post_sota": [
-    72.95291772444646,
-    71.02900129758464,
-    68.89504736259194,
-    65.84397811315479,
-    62.35232850716122,
-    58.045594658734586,
-    53.8229011031292,
-    49.360119430850304,
-    45.60902255335917
+    71.44207258051607,
+    69.59233612871074,
+    67.0206416002055,
+    64.146061523939,
+    60.50884427862847,
+    56.5955573954814,
+    52.345167948311186,
+    48.480236677227396,
+    44.50114932947735
    ]
   },
   "gpqa": {
    "start": "2023-03",
-   "end": "2026-11-20",
-   "model_free": 44.27051059570797,
-   "share_moved": 0.4354421651439407,
-   "linear": 32.31354392515418,
-   "bt": 46.18711142389647,
-   "lam_a": 0.6556474028209978,
-   "lam_t": -1.9851654088988688,
-   "n": 6482,
+   "end": "2026-11-23",
+   "model_free": 44.162344118983576,
+   "share_moved": 0.4343782294178436,
+   "linear": 32.11674537095311,
+   "bt": 46.0017824236032,
+   "lam_a": 0.6539677506340513,
+   "lam_t": -1.9899154539444441,
+   "n": 6488,
    "post_sota": [
-    82.27855884349025,
-    72.37745536603992,
-    62.71934967790376,
-    53.83653874088752,
-    45.93326172624005,
-    39.102746932858004,
-    33.09684067983741,
-    28.01410842779711,
-    23.686734938756604
+    82.23556881649571,
+    72.29424195602539,
+    62.61100488778067,
+    53.71801130406937,
+    45.81549448919186,
+    38.990215501275905,
+    33.05176168698131,
+    27.92774635138552,
+    23.613200816090007
    ]
   },
   "mystery": {
    "start": "2023-06",
-   "end": "2026-11-18",
-   "model_free": 47.9305721118857,
-   "share_moved": 0.2844335778321108,
-   "linear": 40.36474293116756,
-   "bt": 55.13620406409694,
-   "lam_a": 0.2301032360499237,
-   "lam_t": 2.5094224538240697,
-   "n": 1801,
+   "end": "2026-11-23",
+   "model_free": 46.45543679598517,
+   "share_moved": 0.27768456375838924,
+   "linear": 39.84249883352717,
+   "bt": 54.704391178133434,
+   "lam_a": 0.21635103892367463,
+   "lam_t": 2.4170549109850943,
+   "n": 1860,
    "post_sota": [
-    59.44814887817124,
-    59.06448891708737,
-    58.17439271335856,
-    56.87506570874962,
-    55.79530026671781,
-    53.753916462709086,
-    52.41438490792436,
-    50.626346856871486,
-    49.753822025759675
+    58.54062124397925,
+    58.20391847248509,
+    57.42582569902637,
+    56.30701194546358,
+    54.9747650061164,
+    53.18849845777298,
+    51.33644906345356,
+    49.64778399670221,
+    48.80852616463039
    ]
   },
   "fm_2025_02_private": {
@@ -546,24 +546,24 @@
  "sensitivity": {
   "half": {
    "aime": {
-    "model_free": 44.30769187671954,
-    "bt": 46.89162666332302
+    "model_free": 44.28532319035312,
+    "bt": 46.753555592612564
    },
    "chess": {
     "model_free": 42.96237768104104,
     "bt": 43.36780468504633
    },
    "fm13": {
-    "model_free": 68.81957215873385,
-    "bt": 68.55010635156337
+    "model_free": 67.98991648316317,
+    "bt": 67.22420446311162
    },
    "gpqa": {
-    "model_free": 45.06534790268799,
-    "bt": 46.78419500614419
+    "model_free": 44.96972143531514,
+    "bt": 46.62640742789357
    },
    "mystery": {
-    "model_free": 50.14856830350127,
-    "bt": 63.04691021038473
+    "model_free": 48.74217287071711,
+    "bt": 62.73316942279382
    },
    "fm_2025_02_private": {
     "model_free": 43.30147645003274,
@@ -592,24 +592,24 @@
   },
   "double": {
    "aime": {
-    "model_free": 42.75296894434719,
-    "bt": 46.16015489259178
+    "model_free": 42.7130128335292,
+    "bt": 45.99199477067827
    },
    "chess": {
     "model_free": 42.96237768104104,
     "bt": 43.36780468504633
    },
    "fm13": {
-    "model_free": 65.07621221552074,
-    "bt": 62.944260076251354
+    "model_free": 64.31644842132047,
+    "bt": 61.781441962734306
    },
    "gpqa": {
-    "model_free": 43.63336826859962,
-    "bt": 45.72966560382644
+    "model_free": 43.429803902642114,
+    "bt": 45.47444025101065
    },
    "mystery": {
-    "model_free": 45.71543996267875,
-    "bt": 48.53963853095827
+    "model_free": 44.19147866916091,
+    "bt": 47.7511400060778
    },
    "fm_2025_02_private": {
     "model_free": 43.30147645003274,
@@ -644,25 +644,25 @@
    "bt": 46.98008938993008
   },
   "upd": {
-   "model_free": 50.04387609900153,
-   "linear": 40.936872620228534,
-   "bt": 52.05936455373292
+   "model_free": 49.45751379387849,
+   "linear": 40.61690424779979,
+   "bt": 51.494879069809926
   },
   "rep4": {
    "model_free": 47.915381982225824,
    "bt": 47.84656837318032
   },
   "upd4": {
-   "model_free": 51.672362593126905,
-   "bt": 54.015244305855646
+   "model_free": 50.96226546509415,
+   "bt": 53.3374315166373
   },
   "half": {
-   "model_free": 51.39594060936612,
-   "bt": 54.92794140411549
+   "model_free": 50.8463301811654,
+   "bt": 54.42662109150467
   },
   "double": {
-   "model_free": 48.88518119830939,
-   "bt": 49.903013348081394
+   "model_free": 48.335202232979654,
+   "bt": 49.35989976216114
   }
  },
  "post_sota_avg": {
@@ -678,15 +678,15 @@
    32.39594330564215
   ],
   "upd": [
-   72.5042326485652,
-   65.38734073498226,
-   59.43186264648088,
-   54.31970061478963,
-   50.030483961608105,
-   45.98566231837504,
-   42.683060806493366,
-   39.62901333616862,
-   37.2758059660519
+   72.03080961760828,
+   64.86647565706497,
+   58.77840845475393,
+   53.73195470872343,
+   49.34812893487825,
+   45.47795447105344,
+   42.070658195978275,
+   39.187775557960045,
+   36.79591296268099
   ]
  },
  "rolling_rep": [
@@ -867,101 +867,101 @@
   },
   {
    "quarter": "2024Q2",
-   "avg": 82.8617245703371,
+   "avg": 83.15822921259503,
    "n": 4,
-   "aime": 64.54877989867859,
+   "aime": 65.17475475218497,
    "chess": 31.815845831780788,
-   "gpqa": 60.16140018825718,
+   "gpqa": 62.179818702471,
    "mystery": 99.10412016291421
   },
   {
    "quarter": "2024Q3",
-   "avg": 43.80977360376639,
+   "avg": 42.98260710591262,
    "n": 5,
-   "aime": 72.01178269615693,
+   "aime": 71.87463586995977,
    "chess": 4.750362525976948,
    "fm13": 0.0,
-   "gpqa": 53.894042322050026,
+   "gpqa": 50.640926610376425,
    "mystery": 54.42692914013918
   },
   {
    "quarter": "2024Q4",
-   "avg": 69.95683189390066,
+   "avg": 70.35650275594729,
    "n": 5,
-   "aime": 83.06882973851101,
+   "aime": 83.43622260108098,
    "chess": 32.97255627935455,
    "fm13": 91.7624772739388,
-   "gpqa": 73.81862929621687,
+   "gpqa": 74.97128649299812,
    "mystery": 0.0
   },
   {
    "quarter": "2025Q1",
-   "avg": 50.18061507234045,
+   "avg": 50.00642741819973,
    "n": 5,
-   "aime": 60.406440859424706,
+   "aime": 61.35551437598843,
    "chess": 24.993968340796645,
    "fm13": 75.91129199284313,
-   "gpqa": 57.09997277385058,
+   "gpqa": 55.272601658669295,
    "mystery": 0.0
   },
   {
    "quarter": "2025Q2",
-   "avg": 38.23406711237145,
+   "avg": 40.03494322278151,
    "n": 5,
-   "aime": 49.39490535194948,
+   "aime": 47.98537950124516,
    "chess": 48.193150825650854,
-   "fm13": 54.11941280271619,
-   "gpqa": 19.857160643623615,
+   "fm13": 61.03600728336327,
+   "gpqa": 20.814572405862442,
    "mystery": 6.745475421674274
   },
   {
    "quarter": "2025Q3",
-   "avg": 25.261076545628637,
+   "avg": 22.694880352768177,
    "n": 5,
-   "aime": 17.50169767041244,
+   "aime": 16.788768135946864,
    "chess": 30.22665397883405,
-   "fm13": 34.024708048432885,
-   "gpqa": 8.141621388503529,
+   "fm13": 23.490770106528235,
+   "gpqa": 7.027091045900935,
    "mystery": 33.150289379612495
   },
   {
    "quarter": "2025Q4",
-   "avg": 33.34946239970736,
+   "avg": 31.988742914629174,
    "n": 5,
-   "aime": 2.77087957631289,
+   "aime": 1.9736887879648224,
    "chess": 44.09719426688833,
-   "fm13": 32.74748663451656,
-   "gpqa": 18.590118447886216,
-   "mystery": 55.80199373910136
+   "fm13": 32.201892275979674,
+   "gpqa": 18.881172777924004,
+   "mystery": 51.717637823212215
   },
   {
    "quarter": "2026Q1",
-   "avg": 49.40532340503614,
+   "avg": 50.97952986133387,
    "n": 5,
-   "aime": 29.60192823289267,
+   "aime": 29.495565378109866,
    "chess": 62.00585825012554,
-   "fm13": 38.90452047241146,
-   "gpqa": 30.250067293739292,
-   "mystery": 70.91334044265413
+   "fm13": 37.15505954115409,
+   "gpqa": 31.069063848605715,
+   "mystery": 75.60674298056023
   },
   {
    "quarter": "2026Q2",
-   "avg": 56.41960529120217,
+   "avg": 52.938686909699584,
    "n": 5,
-   "aime": 11.796922218273043,
+   "aime": 15.370001977116543,
    "chess": 56.60197965300087,
-   "fm13": 91.1373393806967,
-   "gpqa": 25.892819138575717,
-   "mystery": 37.47154090631973
+   "fm13": 87.61778846882268,
+   "gpqa": 26.50963895810544,
+   "mystery": 30.92874405451197
   },
   {
    "quarter": "2026Q3",
-   "avg": 49.54781711442352,
+   "avg": 48.750869074161244,
    "n": 4,
-   "aime": 28.982057342823563,
-   "fm13": 56.119403246835276,
-   "gpqa": 20.641783320217954,
-   "mystery": 73.80084203217329
+   "aime": 24.275297737334135,
+   "fm13": 67.78400896964274,
+   "gpqa": 20.555232433352522,
+   "mystery": 64.40642163827793
   }
  ],
  "records": [
@@ -1347,9 +1347,9 @@
    "benchmark": "mystery",
    "level": 0.25,
    "date": "2026-08-13",
-   "cost": 0.13545611,
-   "model": "gemini-3.7-flash",
-   "effort": "high",
+   "cost": 0.0793157875,
+   "model": "deepseek-v4-pro-0813",
+   "effort": "max",
    "source": "estimated"
   },
   {
@@ -1365,7 +1365,7 @@
    "benchmark": "mystery",
    "level": 0.25,
    "date": "2026-09-09",
-   "cost": 0.0193589994,
+   "cost": 0.02229102792,
    "model": "deepseek-v4.1-flash",
    "effort": "max",
    "source": "estimated"
@@ -1374,7 +1374,7 @@
    "benchmark": "mystery",
    "level": 0.25,
    "date": "2026-10-17",
-   "cost": 0.00672931855,
+   "cost": 0.008904691625,
    "model": "deepseek-v4.1-flash-1017",
    "effort": "max",
    "source": "estimated"
@@ -1399,6 +1399,38 @@
   }
  ],
  "points": [
+  {
+   "model": "inkling-2-mini",
+   "effort": "xhigh",
+   "benchmark": "aime",
+   "releasedate": "2026-11-20",
+   "acc_raw": 0.925,
+   "cost_est": 0.004542515999999999,
+   "method": "peer",
+   "predecessor": "",
+   "cost_pred": null,
+   "cost_peer": 0.004542515999999999,
+   "n_peers": 9,
+   "openrouter_id": "thinkingmachines/inkling-2-mini",
+   "p_in": 0.06,
+   "p_out": 0.24
+  },
+  {
+   "model": "glm-5.4",
+   "effort": "max",
+   "benchmark": "aime",
+   "releasedate": "2026-11-23",
+   "acc_raw": 0.9722222222222222,
+   "cost_est": 0.09938318821647886,
+   "method": "blend",
+   "predecessor": "glm-5.1 (default)",
+   "cost_pred": 0.118525246,
+   "cost_peer": 0.08333261,
+   "n_peers": 9,
+   "openrouter_id": "z-ai/glm-5.4",
+   "p_in": 1.4,
+   "p_out": 4.4
+  },
   {
    "model": "qwen3.8-27b",
    "effort": "xhigh",
@@ -1430,22 +1462,6 @@
    "openrouter_id": "openai/gpt-6.2-sol",
    "p_in": 2.0,
    "p_out": 10.0
-  },
-  {
-   "model": "inkling-2-mini",
-   "effort": "xhigh",
-   "benchmark": "aime",
-   "releasedate": "2026-11-20",
-   "acc_raw": 0.925,
-   "cost_est": 0.004542515999999999,
-   "method": "peer",
-   "predecessor": "",
-   "cost_pred": null,
-   "cost_peer": 0.004542515999999999,
-   "n_peers": 9,
-   "openrouter_id": "thinkingmachines/inkling-2-mini",
-   "p_in": 0.06,
-   "p_out": 0.24
   },
   {
    "model": "qwen4-max",
@@ -1565,15 +1581,15 @@
    "benchmark": "aime",
    "releasedate": "2026-10-17",
    "acc_raw": 0.9944444444444444,
-   "cost_est": 0.0017253919999999999,
+   "cost_est": 0.002160352,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.0017253919999999999,
+   "cost_peer": 0.002160352,
    "n_peers": 3,
    "openrouter_id": "deepseek/deepseek-v4.1-flash-1017",
-   "p_in": 0.02,
-   "p_out": 0.19999999999999998
+   "p_in": 0.045,
+   "p_out": 0.25
   },
   {
    "model": "Muse-Spark-Open-816B-A42B",
@@ -1645,14 +1661,14 @@
    "benchmark": "aime",
    "releasedate": "2026-09-09",
    "acc_raw": 0.9833333333333332,
-   "cost_est": 0.0134450493,
+   "cost_est": 0.01346052,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.0134450493,
+   "cost_peer": 0.01346052,
    "n_peers": 6,
    "openrouter_id": "deepseek/deepseek-v4.1-flash",
-   "p_in": 0.0505,
+   "p_in": 0.12,
    "p_out": 0.48
   },
   {
@@ -1869,15 +1885,15 @@
    "benchmark": "aime",
    "releasedate": "2026-08-20",
    "acc_raw": 0.9388888888888888,
-   "cost_est": 0.00862864,
+   "cost_est": 0.005868269,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.00862864,
+   "cost_peer": 0.005868269,
    "n_peers": 7,
    "openrouter_id": "z-ai/glm-5.3-flash",
-   "p_in": 0.15,
-   "p_out": 0.5
+   "p_in": 0.105,
+   "p_out": 0.33999999999999997
   },
   {
    "model": "glm-5.3",
@@ -1901,15 +1917,15 @@
    "benchmark": "aime",
    "releasedate": "2026-08-13",
    "acc_raw": 0.9861111111111112,
-   "cost_est": 0.10841697368171348,
+   "cost_est": 0.04938199644394843,
    "method": "blend",
    "predecessor": "deepseek-v4-pro (high)",
-   "cost_pred": 0.10907582444000001,
-   "cost_peer": 0.10776210258,
+   "cost_pred": 0.049667365,
+   "cost_peer": 0.049098267499999994,
    "n_peers": 8,
    "openrouter_id": "deepseek/deepseek-v4-pro-0813",
-   "p_in": 0.1188,
-   "p_out": 4.4
+   "p_in": 0.55,
+   "p_out": 2.0
   },
   {
    "model": "gemini-3.7-flash",
@@ -1958,6 +1974,22 @@
    "openrouter_id": "x-ai/grok-4.6",
    "p_in": 2.0,
    "p_out": 6.0
+  },
+  {
+   "model": "glm-5.4",
+   "effort": "max",
+   "benchmark": "fm13",
+   "releasedate": "2026-11-23",
+   "acc_raw": 0.6736842105263158,
+   "cost_est": 0.5353835997061116,
+   "method": "blend",
+   "predecessor": "glm-5.1 (default)",
+   "cost_pred": 0.682290384,
+   "cost_peer": 0.420107927,
+   "n_peers": 10,
+   "openrouter_id": "z-ai/glm-5.4",
+   "p_in": 1.4,
+   "p_out": 4.4
   },
   {
    "model": "inkling-2-mini",
@@ -2109,15 +2141,15 @@
    "benchmark": "fm13",
    "releasedate": "2026-10-17",
    "acc_raw": 0.712280701754386,
-   "cost_est": 0.012364416555808614,
+   "cost_est": 0.017345190914722596,
    "method": "blend",
    "predecessor": "deepseek-v4-flash-0731 (max)",
-   "cost_pred": 0.0119724924,
-   "cost_peer": 0.0127691705,
+   "cost_pred": 0.0167206185,
+   "cost_peer": 0.017993093249999998,
    "n_peers": 11,
    "openrouter_id": "deepseek/deepseek-v4.1-flash-1017",
-   "p_in": 0.02,
-   "p_out": 0.19999999999999998
+   "p_in": 0.045,
+   "p_out": 0.25
   },
   {
    "model": "Muse-Spark-Open-816B-A42B",
@@ -2189,14 +2221,14 @@
    "benchmark": "fm13",
    "releasedate": "2026-09-09",
    "acc_raw": 0.6736842105263158,
-   "cost_est": 0.03687343624777246,
+   "cost_est": 0.03538939523661581,
    "method": "blend",
    "predecessor": "deepseek-v4-flash-0731 (max)",
-   "cost_pred": 0.03533042745,
-   "cost_peer": 0.038483833875,
+   "cost_pred": 0.033193841759999995,
+   "cost_peer": 0.03773017008,
    "n_peers": 12,
    "openrouter_id": "deepseek/deepseek-v4.1-flash",
-   "p_in": 0.0505,
+   "p_in": 0.12,
    "p_out": 0.48
   },
   {
@@ -2413,15 +2445,15 @@
    "benchmark": "fm13",
    "releasedate": "2026-08-20",
    "acc_raw": 0.5578947368421052,
-   "cost_est": 0.058712623,
+   "cost_est": 0.0400960025,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.058712623,
+   "cost_peer": 0.0400960025,
    "n_peers": 14,
    "openrouter_id": "z-ai/glm-5.3-flash",
-   "p_in": 0.15,
-   "p_out": 0.5
+   "p_in": 0.105,
+   "p_out": 0.33999999999999997
   },
   {
    "model": "glm-5.3",
@@ -2445,15 +2477,15 @@
    "benchmark": "fm13",
    "releasedate": "2026-08-13",
    "acc_raw": 0.6456140350877193,
-   "cost_est": 0.3165257113068944,
+   "cost_est": 0.2962555022014052,
    "method": "blend",
    "predecessor": "deepseek-v4-pro (max)",
-   "cost_pred": 0.32763009016,
-   "cost_peer": 0.30579769358,
+   "cost_pred": 0.32940868,
+   "cost_peer": 0.26643901000000003,
    "n_peers": 14,
    "openrouter_id": "deepseek/deepseek-v4-pro-0813",
-   "p_in": 0.1188,
-   "p_out": 4.4
+   "p_in": 0.55,
+   "p_out": 2.0
   },
   {
    "model": "gemini-3.7-flash",
@@ -2486,6 +2518,22 @@
    "openrouter_id": "x-ai/grok-4.6",
    "p_in": 2.0,
    "p_out": 6.0
+  },
+  {
+   "model": "glm-5.4",
+   "effort": "max",
+   "benchmark": "gpqa",
+   "releasedate": "2026-11-23",
+   "acc_raw": 0.9053030303030304,
+   "cost_est": 0.04891087603735236,
+   "method": "blend",
+   "predecessor": "glm-5.1 (default)",
+   "cost_pred": 0.082542659,
+   "cost_peer": 0.028982272000000003,
+   "n_peers": 11,
+   "openrouter_id": "z-ai/glm-5.4",
+   "p_in": 1.4,
+   "p_out": 4.4
   },
   {
    "model": "qwen3.8-27b",
@@ -2524,7 +2572,7 @@
    "effort": "xhigh",
    "benchmark": "gpqa",
    "releasedate": "2026-11-20",
-   "acc_raw": 0.8680555555555556,
+   "acc_raw": 0.8693181818181818,
    "cost_est": 0.0015783503999999998,
    "method": "peer",
    "predecessor": "",
@@ -2653,15 +2701,15 @@
    "benchmark": "gpqa",
    "releasedate": "2026-10-17",
    "acc_raw": 0.9318181818181818,
-   "cost_est": 0.00118036335,
+   "cost_est": 0.001480538625,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.00118036335,
+   "cost_peer": 0.001480538625,
    "n_peers": 4,
    "openrouter_id": "deepseek/deepseek-v4.1-flash-1017",
-   "p_in": 0.02,
-   "p_out": 0.19999999999999998
+   "p_in": 0.045,
+   "p_out": 0.25
   },
   {
    "model": "Muse-Spark-Open-816B-A42B",
@@ -2717,14 +2765,14 @@
    "benchmark": "gpqa",
    "releasedate": "2026-09-09",
    "acc_raw": 0.8983585858585859,
-   "cost_est": 0.003010989849999999,
+   "cost_est": 0.003035679839999999,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.003010989849999999,
+   "cost_peer": 0.003035679839999999,
    "n_peers": 7,
    "openrouter_id": "deepseek/deepseek-v4.1-flash",
-   "p_in": 0.0505,
+   "p_in": 0.12,
    "p_out": 0.48
   },
   {
@@ -2893,15 +2941,15 @@
    "benchmark": "gpqa",
    "releasedate": "2026-08-20",
    "acc_raw": 0.9015151515151516,
-   "cost_est": 0.0031055314999999997,
+   "cost_est": 0.00211268425,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.0031055314999999997,
+   "cost_peer": 0.00211268425,
    "n_peers": 8,
    "openrouter_id": "z-ai/glm-5.3-flash",
-   "p_in": 0.15,
-   "p_out": 0.5
+   "p_in": 0.105,
+   "p_out": 0.33999999999999997
   },
   {
    "model": "glm-5.3",
@@ -2925,15 +2973,15 @@
    "benchmark": "gpqa",
    "releasedate": "2026-08-13",
    "acc_raw": 0.9166666666666666,
-   "cost_est": 0.03967269736504733,
+   "cost_est": 0.018207497196115394,
    "method": "blend",
    "predecessor": "deepseek-v4-pro (high)",
-   "cost_pred": 0.057283862320000004,
-   "cost_peer": 0.02747585188,
+   "cost_pred": 0.026159129999999996,
+   "cost_peer": 0.012672934999999998,
    "n_peers": 9,
    "openrouter_id": "deepseek/deepseek-v4-pro-0813",
-   "p_in": 0.1188,
-   "p_out": 4.4
+   "p_in": 0.55,
+   "p_out": 2.0
   },
   {
    "model": "gemini-3.7-flash",
@@ -2982,6 +3030,22 @@
    "openrouter_id": "x-ai/grok-4.6",
    "p_in": 2.0,
    "p_out": 6.0
+  },
+  {
+   "model": "glm-5.4",
+   "effort": "max",
+   "benchmark": "mystery",
+   "releasedate": "2026-11-23",
+   "acc_raw": 0.43,
+   "cost_est": 0.21887407800000003,
+   "method": "peer",
+   "predecessor": "",
+   "cost_pred": null,
+   "cost_peer": 0.21887407800000003,
+   "n_peers": 3,
+   "openrouter_id": "z-ai/glm-5.4",
+   "p_in": 1.4,
+   "p_out": 4.4
   },
   {
    "model": "qwen3.8-27b",
@@ -3133,15 +3197,15 @@
    "benchmark": "mystery",
    "releasedate": "2026-10-17",
    "acc_raw": 0.49,
-   "cost_est": 0.00672931855,
+   "cost_est": 0.008904691625,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.00672931855,
+   "cost_peer": 0.008904691625,
    "n_peers": 4,
    "openrouter_id": "deepseek/deepseek-v4.1-flash-1017",
-   "p_in": 0.02,
-   "p_out": 0.19999999999999998
+   "p_in": 0.045,
+   "p_out": 0.25
   },
   {
    "model": "muse-wonder-1.0",
@@ -3197,14 +3261,14 @@
    "benchmark": "mystery",
    "releasedate": "2026-09-09",
    "acc_raw": 0.43,
-   "cost_est": 0.0193589994,
+   "cost_est": 0.02229102792,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.0193589994,
+   "cost_peer": 0.02229102792,
    "n_peers": 5,
    "openrouter_id": "deepseek/deepseek-v4.1-flash",
-   "p_in": 0.0505,
+   "p_in": 0.12,
    "p_out": 0.48
   },
   {
@@ -3421,15 +3485,15 @@
    "benchmark": "mystery",
    "releasedate": "2026-08-20",
    "acc_raw": 0.08,
-   "cost_est": 0.019557529,
+   "cost_est": 0.013365638749999999,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.019557529,
+   "cost_peer": 0.013365638749999999,
    "n_peers": 6,
    "openrouter_id": "z-ai/glm-5.3-flash",
-   "p_in": 0.15,
-   "p_out": 0.5
+   "p_in": 0.105,
+   "p_out": 0.33999999999999997
   },
   {
    "model": "deepseek-v4-pro-0813",
@@ -3437,15 +3501,15 @@
    "benchmark": "mystery",
    "releasedate": "2026-08-13",
    "acc_raw": 0.43,
-   "cost_est": 0.14162150686,
+   "cost_est": 0.0793157875,
    "method": "peer",
    "predecessor": "",
    "cost_pred": null,
-   "cost_peer": 0.14162150686,
+   "cost_peer": 0.0793157875,
    "n_peers": 6,
    "openrouter_id": "deepseek/deepseek-v4-pro-0813",
-   "p_in": 0.1188,
-   "p_out": 4.4
+   "p_in": 0.55,
+   "p_out": 2.0
   },
   {
    "model": "gemini-3.7-flash",
@@ -3481,6 +3545,8 @@
   }
  ],
  "skipped": [
+  "flint (aime): no OpenRouter price",
+  "flint-int4-gguf (aime): no OpenRouter price",
   "Ergo (aime): no OpenRouter price",
   "muse-ember-1.0_max (aime): no OpenRouter price",
   "kimi-k3.1-pro-together_max (aime): no OpenRouter price",
@@ -3489,12 +3555,16 @@
   "Ergo (fm13): no OpenRouter price",
   "muse-ember-1.0_max (fm13): no OpenRouter price",
   "kimi-k3.1-pro-together_max (fm13): no OpenRouter price",
+  "flint (gpqa): no OpenRouter price",
+  "flint-int4-gguf (gpqa): no OpenRouter price",
   "Ergo (gpqa): no OpenRouter price",
   "claude-fable-5-2-fallback_max (gpqa): no OpenRouter price",
   "kimi-k3.1-pro-together_max (gpqa): no OpenRouter price",
   "doubao-seed-evolving_high (gpqa): no OpenRouter price",
   "mistral-large-4-0-oss_high (gpqa): no OpenRouter price",
   "claude-opus-5-5-fallback_max (gpqa): no OpenRouter price",
+  "flint (mystery): no OpenRouter price",
+  "flint-int4-gguf (mystery): no OpenRouter price",
   "Ergo (mystery): no OpenRouter price",
   "muse-ember-1.0_max (mystery): no OpenRouter price",
   "kimi-k3.1-pro-together_max (mystery): no OpenRouter price",
