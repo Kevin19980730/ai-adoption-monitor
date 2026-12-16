@@ -1,0 +1,75 @@
+{
+ "workbook": "AI company CDS_2026-12-16.xlsx",
+ "companies": {
+  "ORCL": {
+   "name": "Oracle",
+   "contract": "ORCLCP CDS USD SR 5Y D14",
+   "currency": "USD",
+   "tenor": "5Y",
+   "security": "ORCLCP CDS USD SR 5Y D14"
+  },
+  "CRWV": {
+   "name": "CoreWeave",
+   "contract": "CRWV CDS USD SR 5Y D14",
+   "currency": "USD",
+   "tenor": "5Y",
+   "security": "CZ037664 CMAN Curncy"
+  },
+  "META": {
+   "name": "Meta",
+   "contract": "META CDS USD SR 5Y D14",
+   "currency": "USD",
+   "tenor": "5Y",
+   "security": "CZ038494 CMAN Curncy"
+  },
+  "GOOGL": {
+   "name": "Alphabet",
+   "contract": "GOOGL CDS USD SR 5Y D14",
+   "currency": "USD",
+   "tenor": "5Y",
+   "security": "CZ038511 CMAN Curncy"
+  },
+  "AMZN": {
+   "name": "Amazon",
+   "contract": "AMZN CDS USD SR 5Y D14",
+   "currency": "USD",
+   "tenor": "5Y",
+   "security": "CY372412 CBIN Curncy"
+  },
+  "MSFT": {
+   "name": "Microsoft",
+   "contract": "MSFT CDS USD SR 5Y D14",
+   "currency": "USD",
+   "tenor": "5Y",
+   "security": "CX399237 CBIN Curncy"
+  },
+  "SOFTB": {
+   "name": "SoftBank",
+   "contract": "SOFTB CDS JPY SR 5Y D14",
+   "currency": "JPY",
+   "tenor": "5Y",
+   "security": "CSOF1J5 CMAN Curncy"
+  },
+  "AVGO": {
+   "name": "Broadcom",
+   "contract": "AVGO B CDS USD SR 5Y D14",
+   "currency": "USD",
+   "tenor": "5Y",
+   "security": "CY907035 CMAN Curncy"
+  },
+  "NVDA": {
+   "name": "Nvidia",
+   "contract": "NVDA CDS USD SR 5Y D14",
+   "currency": "USD",
+   "tenor": "5Y",
+   "security": "CZ038477 CMAN Curncy"
+  },
+  "AMD": {
+   "name": "AMD",
+   "contract": "AMD CDS USD SR 5Y D14",
+   "currency": "USD",
+   "tenor": "5Y",
+   "security": "CT355268 CBIN Curncy"
+  }
+ }
+}

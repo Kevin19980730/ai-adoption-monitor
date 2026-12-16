@@ -39,6 +39,7 @@ SOURCES = {
     "Anthropic Economic Index": ("aei", 150, 30, "irregular releases (about quarterly)"),
     "Silicon Data GPU prices": ("gpu", 5, 1, "daily"),
     "FRED credit & rates": ("credit", 6, 1, "daily"),
+    "AI company CDS": ("credit", 10, 1, "when the Research workbook is updated"),
     "npm downloads": ("assistants", 6, 1, "daily"),
     "Lab ARR": ("arr", 120, 0, "irregular (disclosures)"),
     "AI assistant disclosures": ("assistants", 120, 0, "irregular (disclosures)"),
@@ -225,6 +226,13 @@ def _build_series():
             both = w[["BAMLH0A1HYBB", "BAMLH0A3HYC"]].dropna()
             q = both.BAMLH0A3HYC / both.BAMLH0A1HYBB
             add("hy_ratio", "CCC ÷ BB spread ratio", "FRED credit & rates", _pts(q.index, q.values), "x", "x", False)
+    cd = _csv("credit-spreads/cds_daily.csv")
+    if not cd.empty:
+        for tk, nm in (("ORCL", "Oracle"), ("CRWV", "CoreWeave"), ("META", "Meta"), ("GOOGL", "Alphabet"), ("AMZN", "Amazon"),
+                       ("MSFT", "Microsoft"), ("SOFTB", "SoftBank"), ("AVGO", "Broadcom"), ("NVDA", "Nvidia"), ("AMD", "AMD")):
+            g = cd[cd.ticker == tk]
+            if not g.empty:  # held in % like the other spreads, shown in bp
+                add("cds_" + tk, nm + " 5-year CDS", "AI company CDS", _pts(g.date, g.value / 100), "cds", "bp", False)
     nd = _csv("codex-user-trend/cli_npm_daily.csv")
     if not nd.empty:
         nd = nd.sort_values("day")

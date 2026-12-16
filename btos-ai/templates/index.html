@@ -1203,6 +1203,18 @@
     <div class="legend" id="lg-rates"></div>
     <div class="chart" id="c-rates"></div>
   </div>
+  <div class="card" id="cds-card" hidden>
+    <div class="card-head"><div><h2>AI company credit default swaps, 5-year</h2>
+      <p class="muted">Basis points a year to insure senior debt against default, daily: higher = the market sees more credit risk. 100bp = $10,000 a year per $1M insured. Solid = AI clouds, dashed = chip makers, dotted = SoftBank (yen contract, not directly comparable with the dollar ones). History in the source starts at different dates; Amazon and Microsoft only from Aug 2026.</p></div>
+      <button class="btn small tbl-toggle" data-for="c-cds">Table</button></div>
+    <div class="filters inner"><label>Companies <select id="cds-set"><option value="all" selected>All</option><option value="cloud">Hyperscalers (MSFT, GOOGL, AMZN, META, ORCL)</option><option value="chip">Chip makers (NVDA, AMD, AVGO)</option><option value="lev">CoreWeave &amp; SoftBank</option></select></label>
+      <label>Range <select id="cds-range"><option value="91">3 months</option><option value="182">6 months</option><option value="365">1 year</option><option value="0" selected>All (since Jan 2025)</option></select></label>
+      <label>Scale <select id="cds-scale"><option value="log" selected>Log</option><option value="lin">Linear</option></select></label></div>
+    <div class="legend" id="lg-cds"></div>
+    <div class="chart" id="c-cds"></div>
+    <div id="cds-latest" class="tblwrap"></div>
+    <p class="muted small" id="cds-src"></p>
+  </div>
   <div class="card">
     <div class="card-head"><div><h2>US high-yield option-adjusted spreads, BB vs CCC &amp; lower</h2>
       <p class="muted">ICE BofA index OAS over Treasuries, daily close, percent. FRED <i>BAMLH0A1HYBB</i> and <i>BAMLH0A3HYC</i>. FRED only serves the last 3 years (ICE licence), so 1996&ndash;2023 comes from archived copies of FRED&rsquo;s full-history files; the two match exactly where they overlap. Shaded = NBER recessions.</p></div>
@@ -1279,6 +1291,7 @@
         <li>BofA Global Research Exhibit 2 (capex cycles), from BofA Institute <i>Can the AI buildout keep building?</i> (27 Aug 2026), read from the PDF&rsquo;s vector paths (<code>bofa-capex-cycles/extract_pdf.py</code>)</li>
         <li><a href="https://fred.stlouisfed.org/series/DFII10" target="_blank" rel="noopener noreferrer">10-year real yield (DFII10)</a>, <a href="https://fred.stlouisfed.org/series/THREEFYTP10" target="_blank" rel="noopener noreferrer">10-year term premium (THREEFYTP10, Kim&ndash;Wright)</a> and <a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener noreferrer">10-year Treasury (DGS10)</a> via FRED (<code>credit-spreads/macro_daily.csv</code>)</li>
         <li><a href="https://fred.stlouisfed.org/series/BAMLH0A1HYBB" target="_blank" rel="noopener noreferrer">ICE BofA BB</a> and <a href="https://fred.stlouisfed.org/series/BAMLH0A3HYC" target="_blank" rel="noopener noreferrer">CCC &amp; lower</a> US High Yield OAS via FRED (<code>credit-spreads/*.csv</code>; pre-2023 history from Wayback copies in <code>credit-spreads/source/</code>)</li>
+        <li>AI company 5-year CDS: Research workbook <i>AI company CDS</i> (<i>Critical data</i> folder), a Bloomberg pull (<code>credit-spreads/cds_daily.csv</code>). Updates when a newer workbook is saved there.</li>
         <li><a href="https://ramp.com/data/ai-index?metric=token-volume&amp;detail=maker&amp;mode=volume" target="_blank" rel="noopener noreferrer">Ramp AI Index, tokenomics</a> (weekly token volume / spend by model, daily price by token type; <code>ramp-ai-index/*.csv</code>)</li>
         <li><a href="https://ramp.com/data/ai-index" target="_blank" rel="noopener noreferrer">Ramp AI Index, adoption</a> (monthly share of businesses paying for AI by vendor / industry / size / state, Ramp&rsquo;s Census-based US estimate, AI spend per employee; <code>ramp-ai-index/ramp_adoption_monthly.csv</code>, <code>ramp_spend_per_employee.csv</code>)</li>
         <li>OpenAI &amp; Anthropic ARR: Research workbook <i>Anthropic &amp; OpenAI ARR trend</i>, sheets Anthropic / OpenAI / Total and <i>ARR Trend Analysis</i> (<code>ai-lab-arr/source/</code>) + approved news headlines (<code>ai-lab-arr/arr_additions.csv</code>)</li>

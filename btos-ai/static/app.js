@@ -404,7 +404,7 @@ async function loadOverview() {
 }
 
 /* ---------------------------------------------------------------- what changed + data freshness */
-const fmtVal = (f, v) => v == null ? "–" : f === "share" ? pct(v) : f === "pct100" ? v.toFixed(2) + "%" : f === "tokens" ? tok(v)
+const fmtVal = (f, v) => v == null ? "–" : f === "share" ? pct(v) : f === "pct100" ? v.toFixed(2) + "%" : f === "cds" ? Math.round(v * 100) + "bp" : f === "tokens" ? tok(v)
   : f === "usd" ? bn(v) : f === "usd_small" ? "$" + v.toFixed(2) : f === "per_m" ? perM(v) + " / M" : f === "usd_hr" ? usd(v) + "/hr"
   : f === "users_m" ? usersM(v) : f === "count" ? perDay(v) : f === "x" ? v.toFixed(2) + "×" : String(v);
 const fmtChg = (k, c) => c == null ? "" : k === "rel" ? (c >= 0 ? "+" : "−") + Math.abs(c * 100).toFixed(Math.abs(c) < 0.1 ? 1 : 0) + "%"
@@ -2800,13 +2800,37 @@ function drawCredit() {
   if (HY.checks.length) { h("h3", null, ck, "Revisions found (FRED now reports a different value for a stored day; FRED's value was kept)"); const box = h("div", {class: "tblwrap"}, ck);
     table(box, [{label: "Checked", key: "checked"}, {label: "Series", key: "series"}, {label: "Date", key: "date"}, {label: "Stored", key: "stored", n: 1}, {label: "FRED", key: "fred", n: 1}], HY.checks); }
 }
+/* colour = company (hyperscalers as on the Hyperscaler capex tab), dash = group */
+const CDS_STYLE = {AMZN: ["var(--s1)", "cloud"], GOOGL: ["var(--s2)", "cloud"], MSFT: ["var(--s3)", "cloud"], META: ["var(--s4)", "cloud"], ORCL: ["var(--s5)", "cloud"],
+  CRWV: ["var(--ink-2)", "lev"], SOFTB: ["var(--s6)", "lev", "2 4"], NVDA: ["var(--s6)", "chip", "6 4"], AMD: ["var(--s2)", "chip", "6 4"], AVGO: ["var(--s1)", "chip", "6 4"]};
+function drawCds() {
+  const C = HY.cds && HY.cds.companies; if (!C) return;
+  $("#cds-card").hidden = false;
+  const set = $("#cds-set").value, days = +$("#cds-range").value, log = $("#cds-scale").value === "log";
+  const tks = Object.keys(C).filter(k => set === "all" || (CDS_STYLE[k] || [])[1] === set).sort((a, b) => C[b].stats.value - C[a].stats.value);
+  const end = Math.max(...Object.values(C).map(c => T(c.stats.date))), start = days ? end - days * 864e5 : null;
+  const S = tks.map(k => ({k, name: C[k].name, color: (CDS_STYLE[k] || ["var(--axis)"])[0], dash: (CDS_STYLE[k] || [])[2], markers: false,
+    points: C[k].points.filter(p => !start || T(p[0]) >= start).map(p => ({x: T(p[0]), y: p[1]}))})).filter(s => s.points.length);
+  const f = v => (v < 100 ? v.toFixed(1) : Math.round(v).toLocaleString("en-US")) + "bp";
+  legend("lg-cds", S);
+  view("c-cds", hst => lineChart(hst, S, {height: 400, yFmt: (v, tick) => tick ? Math.round(v).toLocaleString("en-US") : f(v), log, yMin: log ? null : 0, mode: "cross", title: x => fmtDate(x), aria: "5-year CDS spreads of AI companies, basis points"}),
+    hst => { const L = S.map(s => new Map(s.points.map(p => [p.x, p.y]))), dates = [...new Set(S.flatMap(s => s.points.map(p => p.x)))].sort((a, b) => b - a);
+      table(hst, [{label: "Date", get: x => new Date(x).toISOString().slice(0, 10)}].concat(S.map((s, i) => ({label: s.name + " (bp)", n: 1, get: x => L[i].has(x) ? L[i].get(x).toFixed(1) : "–"}))), dates); });
+  const ch = (r, b) => b == null ? "–" : bp((r.value - b) / 100);
+  table($("#cds-latest"), [{label: "Company", get: r => `${r.name} (${r.k})`}, {label: "Latest", n: 1, get: r => f(r.value)}, {label: "As of", key: "date"},
+    {label: "1 week", n: 1, get: r => ch(r, r.d7)}, {label: "1 month", n: 1, get: r => ch(r, r.d30)}, {label: "YTD", n: 1, get: r => ch(r, r.ytd_base)}, {label: "1 year", n: 1, get: r => ch(r, r.d365)},
+    {label: "Low", n: 1, get: r => `${f(r.min)} (${r.min_date})`}, {label: "High", n: 1, get: r => `${f(r.max)} (${r.max_date})`}, {label: "Data from", key: "first"}, {label: "Currency", key: "currency"}],
+    tks.map(k => ({k, name: C[k].name, currency: C[k].currency, ...C[k].stats})));
+  $("#cds-src").textContent = `Source: Bloomberg, via the Research workbook "${HY.cds.workbook}". Senior unsecured, 2014 ISDA definitions. Changes in basis points; "–" = no quote that far back.`;
+}
 async function loadCredit() {
   HY = await api("/api/spreads");
   if (!HY.stats.BAMLH0A3HYC) { $("#hy-tiles").textContent = "No spread data yet - run credit-spreads/spreads_update.py."; return; }
   $("#hy-range").addEventListener("change", drawCredit);
   $("#hy-scale").addEventListener("change", drawCredit);
   ["#rt-range", "#rt-nominal", "#rt-be"].forEach(id => $(id).addEventListener("change", drawCredit));
-  drawCredit();
+  ["#cds-set", "#cds-range", "#cds-scale"].forEach(id => $(id).addEventListener("change", drawCds));
+  drawCredit(); drawCds();
 }
 
 /* ================================================================ data */

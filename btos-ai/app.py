@@ -15,6 +15,7 @@ One page over four sources, all read from files so it runs with no Claude:
   bofa-capex-cycles/exhibit2_*.csv        BofA Exhibit 2 capex cycles, read from the PDF's vector chart
   credit-spreads/macro_daily.csv          ICE BofA BB / CCC HY OAS (FRED + Wayback history), US 10y real yield,
                                            term premium and nominal yield (FRED)
+  credit-spreads/cds_daily.csv            5-year CDS of AI companies, from the Research workbook (Bloomberg)
   global-population/                      world population by region / income / age + AI users per country
                                            (Microsoft AI Diffusion and national official sources); the
                                            "World population" tab frames its self-contained page at /population/
@@ -583,6 +584,21 @@ def _hy_stats(s):
             "first": s.index[0].strftime("%Y-%m-%d"), "n": int(len(s))}
 
 
+def cds_payload():
+    """5-year CDS of AI companies, bp (credit-spreads/cds_update.py)."""
+    p, m = CSD / "cds_daily.csv", CSD / "cds_meta.json"
+    if not (p.exists() and m.exists()):
+        return None
+    d = cached("cds", [p], lambda: pd.read_csv(p))
+    meta = json.loads(m.read_text(encoding="utf-8"))
+    out = {}
+    for tk, g in d.groupby("ticker"):
+        s = pd.Series(g.value.values, index=pd.to_datetime(g.date)).sort_index()
+        out[tk] = {**meta["companies"].get(tk, {"name": tk}), "stats": _hy_stats(s),
+                   "points": [[i.strftime("%Y-%m-%d"), float(v)] for i, v in s.items()]}
+    return {"workbook": meta["workbook"], "companies": out}
+
+
 @app.route("/api/spreads")
 def spreads():
     d = hy_frame()
@@ -615,7 +631,7 @@ def spreads():
                                "points": [[i.strftime("%Y-%m-%d"), float(v)] for i, v in be.items()]}
         stats["breakeven"] = {"label": "10-year breakeven inflation (nominal − real)", "short": "Breakeven", **_hy_stats(be)}
     chk = CSD / "spreads_checks.csv"
-    return jsonify({"series": series, "stats": stats,
+    return jsonify({"series": series, "stats": stats, "cds": cds_payload(),
                     "checks": records(pd.read_csv(chk).tail(20)) if chk.exists() else []})
 
 
