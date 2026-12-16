@@ -1,5 +1,5 @@
 {
-"built": "2026-12-15T08:12:08",
+"built": "2026-12-16T08:12:22",
 "quarters": [
 "2023Q1",
 "2023Q2",
@@ -434,8 +434,8 @@
 "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm"
 },
 "2025Q4": {
-"text": "(source: Oracle 10-Q (period to 2025-11-30), SEC XBRL, 2025-12-11, link) - 6-month YTD less prior YTD",
-"url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525315925/0001193125-25-315925-index.htm"
+"text": "(source: Oracle 10-Q (period to 2025-11-30), SEC XBRL, 2026-12-15, link) - 6-month YTD less prior YTD",
+"url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm"
 },
 "2026Q1": {
 "text": "(source: Oracle 10-Q (period to 2026-02-28), SEC XBRL, 2026-03-11, link) - 9-month YTD less prior YTD",
@@ -875,15 +875,27 @@
 "2025Q1": null,
 "2025Q2": null,
 "2025Q3": 1.122,
-"2025Q4": null,
-"2026Q1": null,
-"2026Q2": null,
+"2025Q4": 1.02,
+"2026Q1": 1.277,
+"2026Q2": 1.527,
 "2026Q3": 1.539
 },
 "sources": {
 "2025Q3": {
 "text": "(source: Oracle 10-Q (period to 2025-08-31), SEC XBRL, 2026-09-11, link) - 3 months as filed",
 "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm"
+},
+"2025Q4": {
+"text": "(source: Oracle 10-Q (period to 2025-11-30), SEC XBRL, 2026-12-15, link) - 6-month YTD less prior YTD",
+"url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm"
+},
+"2026Q1": {
+"text": "(source: Oracle 10-Q (period to 2026-02-28), SEC XBRL, 2026-03-11, link) - 9-month YTD less prior YTD",
+"url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/0001193125-26-101045-index.htm"
+},
+"2026Q2": {
+"text": "(source: Oracle 10-K (period to 2026-05-31), SEC XBRL, 2026-06-22, link) - 12-month YTD less prior YTD",
+"url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm"
 },
 "2026Q3": {
 "text": "(source: Oracle 10-Q (period to 2026-08-31), SEC XBRL, 2026-09-11, link) - 3 months as filed",
@@ -1741,7 +1753,7 @@
 "2025Q1": 1.003,
 "2025Q2": 1.152,
 "2025Q3": 1.351,
-"2025Q4": 1.704,
+"2025Q4": 1.7,
 "2026Q1": 2.153,
 "2026Q2": 2.415,
 "2026Q3": 3.156
@@ -1792,8 +1804,8 @@
 "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm"
 },
 "2025Q4": {
-"text": "(source: Oracle 10-Q (period to 2025-11-30), SEC XBRL, 2025-12-11, link) - 6-month YTD less prior YTD",
-"url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525315925/0001193125-25-315925-index.htm"
+"text": "(source: Oracle 10-Q (period to 2025-11-30), SEC XBRL, 2026-12-15, link) - 3 months as filed",
+"url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm"
 },
 "2026Q1": {
 "text": "(source: Oracle 10-Q (period to 2026-02-28), SEC XBRL, 2026-03-11, link) - 9-month YTD less prior YTD",
@@ -1827,7 +1839,7 @@
 "2025Q1": 24.185999999999996,
 "2025Q2": 26.496000000000002,
 "2025Q3": 29.747,
-"2025Q4": 32.877,
+"2025Q4": 32.873000000000005,
 "2026Q1": 36.148999999999994,
 "2026Q2": 39.687999999999995,
 "2026Q3": 44.577000000000005
@@ -2382,7 +2394,7 @@
 "2025Q1": 1.003,
 "2025Q2": 1.1378304,
 "2025Q3": 1.3343827,
-"2025Q4": 1.6830408,
+"2025Q4": 1.67909,
 "2026Q1": 2.1265181,
 "2026Q2": 2.120853,
 "2026Q3": 2.7715992000000003
@@ -2407,7 +2419,7 @@
 "2025Q1": 17.271427499999998,
 "2025Q2": 18.5749032,
 "2025Q3": 20.876210499999996,
-"2025Q4": 22.6550475,
+"2025Q4": 22.651096699999997,
 "2026Q1": 25.079130299999996,
 "2026Q2": 27.2315113,
 "2026Q3": 30.7168712
@@ -2432,7 +2444,7 @@
 "2025Q1": 0.3110179517514531,
 "2025Q2": 0.272239689291659,
 "2025Q3": 0.2812343414671041,
-"2025Q4": 0.2516129032258065,
+"2025Q4": 0.25158229059044124,
 "2026Q1": 0.24361626849075038,
 "2026Q2": 0.21861487361121054,
 "2026Q3": 0.19345808993932873
@@ -2979,8 +2991,8 @@
 "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm"
 },
 "2026Q2": {
-"text": "(source: Oracle XBRL 10-Q for 2026-08-31, 2026-05-31, link)",
-"url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm"
+"text": "(source: Oracle XBRL 10-Q for 2026-11-30, 2026-05-31, link)",
+"url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm"
 },
 "2026Q3": {
 "text": "(source: Oracle XBRL 10-Q for 2026-08-31, 2026-08-31, link)",
@@ -5639,5 +5651,5 @@
 "sources": {}
 }
 ],
-"workbook": "20261215_AI capex coverage tracker.xlsx"
+"workbook": "20261216_AI capex coverage tracker.xlsx"
 }
