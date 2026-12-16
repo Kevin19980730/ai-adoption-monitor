@@ -403,6 +403,12 @@ def freshness(now=None):
             src = "Hyperscaler capex (SEC)"
             if src not in by or d > by[src]:
                 by[src] = d
+    # Silicon Data: judge by the index that is furthest behind, not the newest. In Dec 2026 five of the 12 indices
+    # froze for two weeks while the other seven kept the source "ok". B200-HYP is hand-entered, so it is left out.
+    sd = _csv("silicon-data/silicon_index_daily.csv")
+    if not sd.empty:
+        sd = sd[sd["index"] != "B200-HYP"]
+        by["Silicon Data GPU prices"] = pd.to_datetime(sd.groupby("index").date.max()).min().date()
     rows = []
     for src, (tab, max_age, lag, cadence) in SOURCES.items():
         d = by.get(src)
