@@ -1,5 +1,5 @@
 {
-"built": "2026-12-17T08:12:07",
+"built": "2026-12-18T07:18:10",
 "quarters": [
 "2023Q1",
 "2023Q2",
@@ -2753,7 +2753,7 @@
 "values": {
 "2023Q1": 30.573,
 "2023Q2": 32.019,
-"2023Q3": 32.305,
+"2023Q3": null,
 "2023Q4": 35.136,
 "2024Q1": 37.679,
 "2024Q2": 40.742,
@@ -2775,10 +2775,6 @@
 "2023Q2": {
 "text": "(source: Alphabet XBRL 10-Q for 2023-06-30, 2023-06-30, link)",
 "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000070/0001652044-23-000070-index.htm"
-},
-"2023Q3": {
-"text": "(source: Alphabet XBRL 10-Q for 2023-09-30, 2023-09-30, link)",
-"url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000094/0001652044-23-000094-index.htm"
 },
 "2023Q4": {
 "text": "(source: Alphabet XBRL 10-K for 2024-12-31, 2023-12-31, link)",
@@ -3117,7 +3113,7 @@
 "values": {
 "2023Q1": 55.612,
 "2023Q2": 60.708,
-"2023Q3": 55.25,
+"2023Q3": null,
 "2023Q4": 88.245,
 "2024Q1": 60.654,
 "2024Q2": 68.042,
@@ -5651,5 +5647,5 @@
 "sources": {}
 }
 ],
-"workbook": "20261217_AI capex coverage tracker.xlsx"
+"workbook": "20261218_AI capex coverage tracker.xlsx"
 }

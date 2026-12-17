@@ -7212,12 +7212,10 @@ date,company,author,model,tokens,partial
 2026-09-18,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,17007359,0
 2026-09-18,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,632198,0
 2026-09-18,Meituan,meituan,meituan/longcat-2.0-20260720,1292062103,0
-2026-09-18,Meta,meta,meta/muse-spark-1.3-contributor-20260902,344793292407,0
 2026-09-18,Meta,meta,meta/muse-spark-1.3-20260902,29744248272,0
 2026-09-18,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,5189052171,0
 2026-09-18,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5187002121,0
 2026-09-18,Meta,meta,meta/muse-glimmer-30b-20260810,4662136926,0
-2026-09-18,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3256611876,0
 2026-09-18,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1967050811,0
 2026-09-18,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1261651515,0
 2026-09-18,Meta,meta,meta/muse-spark-1.2-20260805,688467787,0
@@ -7451,9 +7449,7 @@ date,company,author,model,tokens,partial
 2026-09-19,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,18497655,0
 2026-09-19,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,317455,0
 2026-09-19,Meituan,meituan,meituan/longcat-2.0-20260720,1022163408,0
-2026-09-19,Meta,meta,meta/muse-spark-1.3-contributor-20260902,304937909430,0
 2026-09-19,Meta,meta,meta/muse-spark-1.3-20260902,22756941166,0
-2026-09-19,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4094926836,0
 2026-09-19,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3870538329,0
 2026-09-19,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2710364284,0
 2026-09-19,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,2456446765,0
@@ -7690,9 +7686,7 @@ date,company,author,model,tokens,partial
 2026-09-20,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,19796003,0
 2026-09-20,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,200553,0
 2026-09-20,Meituan,meituan,meituan/longcat-2.0-20260720,1192598876,0
-2026-09-20,Meta,meta,meta/muse-spark-1.3-contributor-20260902,296141445074,0
 2026-09-20,Meta,meta,meta/muse-spark-1.3-20260902,19030919720,0
-2026-09-20,Meta,meta,meta/muse-spark-1.2-contributor-20260805,6317873732,0
 2026-09-20,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3616096985,0
 2026-09-20,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,2928120553,0
 2026-09-20,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2080250767,0
@@ -7929,11 +7923,9 @@ date,company,author,model,tokens,partial
 2026-09-21,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,17741526,0
 2026-09-21,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,315884,0
 2026-09-21,Meituan,meituan,meituan/longcat-2.0-20260720,1385664750,0
-2026-09-21,Meta,meta,meta/muse-spark-1.3-contributor-20260902,295442694513,0
 2026-09-21,Meta,meta,meta/muse-spark-1.3-20260902,58112517505,0
 2026-09-21,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,6730828544,0
 2026-09-21,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4538059597,0
-2026-09-21,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3247713755,0
 2026-09-21,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2085163544,0
 2026-09-21,Meta,meta,meta/muse-spark-1.2-20260805,1287912519,0
 2026-09-21,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1245087445,0
@@ -8175,12 +8167,10 @@ date,company,author,model,tokens,partial
 2026-09-22,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,8911956,0
 2026-09-22,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,218681,0
 2026-09-22,Meituan,meituan,meituan/longcat-2.0-20260720,443597348,0
-2026-09-22,Meta,meta,meta/muse-spark-1.3-contributor-20260902,267380631951,0
 2026-09-22,Meta,meta,meta/muse-spark-1.3-20260902,89434580673,0
 2026-09-22,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,7685117704,0
 2026-09-22,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5151073085,0
 2026-09-22,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,3055406517,0
-2026-09-22,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2881008469,0
 2026-09-22,Meta,meta,meta/muse-spark-1.2-20260805,2164213219,0
 2026-09-22,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1198602114,0
 2026-09-22,Meta,meta,meta/muse-glimmer-30b-20260810,1032354845,0
@@ -8421,11 +8411,9 @@ date,company,author,model,tokens,partial
 2026-09-23,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,6270685,0
 2026-09-23,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,198076,0
 2026-09-23,Meituan,meituan,meituan/longcat-2.0-20260720,675688583,0
-2026-09-23,Meta,meta,meta/muse-spark-1.3-contributor-20260902,253826690603,0
 2026-09-23,Meta,meta,meta/muse-spark-1.3-20260902,102257510532,0
 2026-09-23,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,6748541003,0
 2026-09-23,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5896165859,0
-2026-09-23,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2735173835,0
 2026-09-23,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2267290564,0
 2026-09-23,Meta,meta,meta/muse-spark-1.2-20260805,1425611260,0
 2026-09-23,Meta,meta,meta/muse-glimmer-30b-20260810,1327171923,0
@@ -8669,12 +8657,10 @@ date,company,author,model,tokens,partial
 2026-09-24,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,4699903,0
 2026-09-24,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,283989,0
 2026-09-24,Meituan,meituan,meituan/longcat-2.0-20260720,524942432,0
-2026-09-24,Meta,meta,meta/muse-spark-1.3-contributor-20260902,238899999214,0
 2026-09-24,Meta,meta,meta/muse-spark-1.3-20260902,69351732956,0
 2026-09-24,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,7217987231,0
 2026-09-24,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,6789725595,0
 2026-09-24,Meta,meta,meta/muse-spark-1.2-20260805,4285785431,0
-2026-09-24,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2166124266,0
 2026-09-24,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1978849347,0
 2026-09-24,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1532560078,0
 2026-09-24,Meta,meta,meta/muse-glimmer-30b-20260810,1376798994,0
@@ -8919,12 +8905,10 @@ date,company,author,model,tokens,partial
 2026-09-25,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,8430109,0
 2026-09-25,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,160202,0
 2026-09-25,Meituan,meituan,meituan/longcat-2.0-20260720,1379329781,0
-2026-09-25,Meta,meta,meta/muse-spark-1.3-contributor-20260902,219373045696,0
 2026-09-25,Meta,meta,meta/muse-spark-1.3-20260902,114341205094,0
 2026-09-25,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,8225752213,0
 2026-09-25,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5711459006,0
 2026-09-25,Meta,meta,meta/muse-glimmer-30b-20260810,2994297844,0
-2026-09-25,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2450450193,0
 2026-09-25,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2211331279,0
 2026-09-25,Meta,meta,meta/muse-spark-1.2-20260805,2018721746,0
 2026-09-25,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1463618684,0
@@ -9174,12 +9158,10 @@ date,company,author,model,tokens,partial
 2026-09-26,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,6955447,0
 2026-09-26,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,224426,0
 2026-09-26,Meituan,meituan,meituan/longcat-2.0-20260720,1129963930,0
-2026-09-26,Meta,meta,meta/muse-spark-1.3-contributor-20260902,192339947090,0
 2026-09-26,Meta,meta,meta/muse-spark-1.3-20260902,88438268899,0
 2026-09-26,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,6355793921,0
 2026-09-26,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3344048340,0
 2026-09-26,Meta,meta,meta/muse-glimmer-30b-20260810,2632093247,0
-2026-09-26,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2287900234,0
 2026-09-26,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2267635195,0
 2026-09-26,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1052618847,0
 2026-09-26,Meta,meta,meta/muse-spark-1.2-20260805,707617140,0
@@ -9421,13 +9403,11 @@ date,company,author,model,tokens,partial
 2026-09-27,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,7057748,0
 2026-09-27,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,197497,0
 2026-09-27,Meituan,meituan,meituan/longcat-2.0-20260720,1200035970,0
-2026-09-27,Meta,meta,meta/muse-spark-1.3-contributor-20260902,203507458832,0
 2026-09-27,Meta,meta,meta/muse-spark-1.3-20260902,38050284326,0
 2026-09-27,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,9792380420,0
 2026-09-27,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4422997682,0
 2026-09-27,Meta,meta,meta/muse-glimmer-30b-20260810,3392025936,0
 2026-09-27,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1977446261,0
-2026-09-27,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1685758763,0
 2026-09-27,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,892902231,0
 2026-09-27,Meta,meta,meta/muse-spark-1.2-20260805,518833452,0
 2026-09-27,Meta,meta-llama,meta-llama/llama-guard-4-12b,332257960,0
@@ -9669,11 +9649,9 @@ date,company,author,model,tokens,partial
 2026-09-28,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,17761707,0
 2026-09-28,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,228711,0
 2026-09-28,Meituan,meituan,meituan/longcat-2.0-20260720,1283337897,0
-2026-09-28,Meta,meta,meta/muse-spark-1.3-contributor-20260902,200969331434,0
 2026-09-28,Meta,meta,meta/muse-spark-1.3-20260902,52908619312,0
 2026-09-28,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,9686145222,0
 2026-09-28,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,7099862958,0
-2026-09-28,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2896063873,0
 2026-09-28,Meta,meta,meta/muse-glimmer-30b-20260810,2304387169,0
 2026-09-28,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1863695827,0
 2026-09-28,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1482042036,0
@@ -9921,10 +9899,8 @@ date,company,author,model,tokens,partial
 2026-09-29,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,4682671,0
 2026-09-29,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,445072,0
 2026-09-29,Meituan,meituan,meituan/longcat-2.0-20260720,1645083321,0
-2026-09-29,Meta,meta,meta/muse-spark-1.3-contributor-20260902,221322368152,0
 2026-09-29,Meta,meta,meta/muse-spark-1.3-20260902,70378778199,0
 2026-09-29,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,10840822437,0
-2026-09-29,Meta,meta,meta/muse-spark-1.2-contributor-20260805,8647135838,0
 2026-09-29,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5733366622,0
 2026-09-29,Meta,meta,meta/muse-spark-1.2-20260805,2902255339,0
 2026-09-29,Meta,meta,meta/muse-glimmer-30b-20260810,2760929636,0
@@ -10170,11 +10146,9 @@ date,company,author,model,tokens,partial
 2026-09-30,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,14730682,0
 2026-09-30,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,393862,0
 2026-09-30,Meituan,meituan,meituan/longcat-2.0-20260720,1331633024,0
-2026-09-30,Meta,meta,meta/muse-spark-1.3-contributor-20260902,214410810360,0
 2026-09-30,Meta,meta,meta/muse-spark-1.3-20260902,33017970537,0
 2026-09-30,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,8830881309,0
 2026-09-30,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,6492686856,0
-2026-09-30,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2837629481,0
 2026-09-30,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2818827743,0
 2026-09-30,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2084952503,0
 2026-09-30,Meta,meta,meta/muse-spark-1.2-20260805,1505674111,0
@@ -10420,11 +10394,9 @@ date,company,author,model,tokens,partial
 2026-10-01,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,16544603,0
 2026-10-01,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,481995,0
 2026-10-01,Meituan,meituan,meituan/longcat-2.0-20260720,1505461414,0
-2026-10-01,Meta,meta,meta/muse-spark-1.3-contributor-20260902,241772721968,0
 2026-10-01,Meta,meta,meta/muse-spark-1.3-20260902,23554377668,0
 2026-10-01,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,7340172824,0
 2026-10-01,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4756324943,0
-2026-10-01,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2999125507,0
 2026-10-01,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2238750533,0
 2026-10-01,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2220345219,0
 2026-10-01,Meta,meta,meta/muse-spark-1.2-20260805,1929314971,0
@@ -10675,11 +10647,9 @@ date,company,author,model,tokens,partial
 2026-10-02,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,16013032,0
 2026-10-02,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,201253,0
 2026-10-02,Meituan,meituan,meituan/longcat-2.0-20260720,1855348474,0
-2026-10-02,Meta,meta,meta/muse-spark-1.3-contributor-20260902,202634890187,0
 2026-10-02,Meta,meta,meta/muse-spark-1.3-20260902,29824822765,0
 2026-10-02,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4866537335,0
 2026-10-02,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3402407366,0
-2026-10-02,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3212381047,0
 2026-10-02,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2114732318,0
 2026-10-02,Meta,meta,meta/muse-glimmer-30b-20260810,1625990970,0
 2026-10-02,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1287889915,0
@@ -10927,11 +10897,9 @@ date,company,author,model,tokens,partial
 2026-10-03,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,4792109,0
 2026-10-03,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,473299,0
 2026-10-03,Meituan,meituan,meituan/longcat-2.0-20260720,1249952741,0
-2026-10-03,Meta,meta,meta/muse-spark-1.3-contributor-20260902,178866013186,0
 2026-10-03,Meta,meta,meta/muse-spark-1.3-20260902,37103171344,0
 2026-10-03,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4584140321,0
 2026-10-03,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4472516668,0
-2026-10-03,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2809669954,0
 2026-10-03,Meta,meta,meta/muse-glimmer-30b-20260810,1770896016,0
 2026-10-03,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1739147291,0
 2026-10-03,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1696030513,0
@@ -11180,11 +11148,9 @@ date,company,author,model,tokens,partial
 2026-10-04,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,12903884,0
 2026-10-04,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,632737,0
 2026-10-04,Meituan,meituan,meituan/longcat-2.0-20260720,1956126966,0
-2026-10-04,Meta,meta,meta/muse-spark-1.3-contributor-20260902,173298633995,0
 2026-10-04,Meta,meta,meta/muse-spark-1.3-20260902,25359613092,0
 2026-10-04,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4867354944,0
 2026-10-04,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4298949150,0
-2026-10-04,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2288579374,0
 2026-10-04,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2150686861,0
 2026-10-04,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1542264714,0
 2026-10-04,Meta,meta,meta/muse-spark-1.1-20260709,1499590704,0
@@ -11433,7 +11399,6 @@ date,company,author,model,tokens,partial
 2026-10-05,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,14438194,0
 2026-10-05,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,869996,0
 2026-10-05,Meituan,meituan,meituan/longcat-2.0-20260720,1317711650,0
-2026-10-05,Meta,meta,meta/muse-spark-1.3-contributor-20260902,214258273146,0
 2026-10-05,Meta,meta,meta/muse-spark-1.3-20260902,31737974362,0
 2026-10-05,Meta,meta,meta/muse-glimmer-30b-20260810,10996028869,0
 2026-10-05,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,9359850122,0
@@ -11441,7 +11406,6 @@ date,company,author,model,tokens,partial
 2026-10-05,Meta,meta,meta/muse-spark-1.2-20260805,2914119435,0
 2026-10-05,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1796683439,0
 2026-10-05,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1497587679,0
-2026-10-05,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1468047607,0
 2026-10-05,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,315515776,0
 2026-10-05,Meta,meta,meta/muse-image-1.0-eval-20260824,203851925,0
 2026-10-05,Meta,meta-llama,meta-llama/llama-guard-4-12b,184632297,0
@@ -11687,7 +11651,6 @@ date,company,author,model,tokens,partial
 2026-10-06,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,16152581,0
 2026-10-06,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,95668,0
 2026-10-06,Meituan,meituan,meituan/longcat-2.0-20260720,1098690951,0
-2026-10-06,Meta,meta,meta/muse-spark-1.3-contributor-20260902,201326683415,0
 2026-10-06,Meta,meta,meta/muse-spark-1.3-20260902,28463586482,0
 2026-10-06,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,10065171855,0
 2026-10-06,Meta,meta,meta/muse-glimmer-30b-20260810,9582904502,0
@@ -11695,7 +11658,6 @@ date,company,author,model,tokens,partial
 2026-10-06,Meta,meta,meta/muse-spark-1.2-20260805,1850349452,0
 2026-10-06,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1794423125,0
 2026-10-06,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1661172184,0
-2026-10-06,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1429216405,0
 2026-10-06,Meta,meta,meta/muse-spark-1.1-20260709,259575179,0
 2026-10-06,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,239487999,0
 2026-10-06,Meta,meta,meta/muse-image-1.0-eval-20260824,203093989,0
@@ -11940,12 +11902,10 @@ date,company,author,model,tokens,partial
 2026-10-07,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,22761638,0
 2026-10-07,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,310098,0
 2026-10-07,Meituan,meituan,meituan/longcat-2.0-20260720,1792897844,0
-2026-10-07,Meta,meta,meta/muse-spark-1.3-contributor-20260902,244486909961,0
 2026-10-07,Meta,meta,meta/muse-spark-1.3-20260902,34556394628,0
 2026-10-07,Meta,meta,meta/muse-glimmer-30b-20260810,12937376969,0
 2026-10-07,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,9383812433,0
 2026-10-07,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5545202276,0
-2026-10-07,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2821881030,0
 2026-10-07,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2593324798,0
 2026-10-07,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1572524350,0
 2026-10-07,Meta,meta,meta/muse-spark-1.2-20260805,1373778022,0
@@ -12194,11 +12154,9 @@ date,company,author,model,tokens,partial
 2026-10-08,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,16295284,0
 2026-10-08,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,210567,0
 2026-10-08,Meituan,meituan,meituan/longcat-2.0-20260720,1596032514,0
-2026-10-08,Meta,meta,meta/muse-spark-1.3-contributor-20260902,377535892678,0
 2026-10-08,Meta,meta,meta/muse-spark-1.3-20260902,75778984564,0
 2026-10-08,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,6207299419,0
 2026-10-08,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4814589047,0
-2026-10-08,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2686236308,0
 2026-10-08,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2575627244,0
 2026-10-08,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1292623498,0
 2026-10-08,Meta,meta,meta/muse-spark-1.2-20260805,1276779180,0
@@ -12447,11 +12405,9 @@ date,company,author,model,tokens,partial
 2026-10-09,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,12342794,0
 2026-10-09,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,75695,0
 2026-10-09,Meituan,meituan,meituan/longcat-2.0-20260720,988128305,0
-2026-10-09,Meta,meta,meta/muse-spark-1.3-contributor-20260902,406060705452,0
 2026-10-09,Meta,meta,meta/muse-spark-1.3-20260902,165675436160,0
 2026-10-09,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,6036099480,0
 2026-10-09,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4170942981,0
-2026-10-09,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3003601773,0
 2026-10-09,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2927678476,0
 2026-10-09,Meta,meta,meta/muse-glimmer-30b-20260810,2038832675,0
 2026-10-09,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1329752543,0
@@ -12701,9 +12657,7 @@ date,company,author,model,tokens,partial
 2026-10-10,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,7986687,0
 2026-10-10,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,442974,0
 2026-10-10,Meituan,meituan,meituan/longcat-2.0-20260720,1470724300,0
-2026-10-10,Meta,meta,meta/muse-spark-1.3-contributor-20260902,412737462268,0
 2026-10-10,Meta,meta,meta/muse-spark-1.3-20260902,66696417861,0
-2026-10-10,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4696312095,0
 2026-10-10,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4016678663,0
 2026-10-10,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3249838135,0
 2026-10-10,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2266946027,0
@@ -12955,12 +12909,10 @@ date,company,author,model,tokens,partial
 2026-10-11,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,15398728,0
 2026-10-11,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,392144,0
 2026-10-11,Meituan,meituan,meituan/longcat-2.0-20260720,1097599383,0
-2026-10-11,Meta,meta,meta/muse-spark-1.3-contributor-20260902,409426883526,0
 2026-10-11,Meta,meta,meta/muse-spark-1.3-20260902,78442323363,0
 2026-10-11,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4556019521,0
 2026-10-11,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3954130108,0
 2026-10-11,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2320366401,0
-2026-10-11,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1953867551,0
 2026-10-11,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1943592238,0
 2026-10-11,Meta,meta,meta/muse-glimmer-30b-20260810,1577901010,0
 2026-10-11,Meta,meta,meta/muse-spark-1.2-20260805,578863673,0
@@ -13208,14 +13160,12 @@ date,company,author,model,tokens,partial
 2026-10-12,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,11431870,0
 2026-10-12,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,311239,0
 2026-10-12,Meituan,meituan,meituan/longcat-2.0-20260720,1210882520,0
-2026-10-12,Meta,meta,meta/muse-spark-1.3-contributor-20260902,480307860708,0
 2026-10-12,Meta,meta,meta/muse-spark-1.3-20260902,91646943898,0
 2026-10-12,Meta,meta,meta/muse-wonder-20261012,11855351487,0
 2026-10-12,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,5890903222,0
 2026-10-12,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4408116443,0
 2026-10-12,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2510755332,0
 2026-10-12,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2072329504,0
-2026-10-12,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2029615718,0
 2026-10-12,Meta,meta,meta/muse-glimmer-30b-20260810,1756724430,0
 2026-10-12,Meta,meta,meta/muse-spark-1.2-20260805,881644346,0
 2026-10-12,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,280816461,0
@@ -13466,13 +13416,11 @@ date,company,author,model,tokens,partial
 2026-10-13,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,16318634,0
 2026-10-13,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,330917,0
 2026-10-13,Meituan,meituan,meituan/longcat-2.0-20260720,794390835,0
-2026-10-13,Meta,meta,meta/muse-spark-1.3-contributor-20260902,459002398562,0
 2026-10-13,Meta,meta,meta/muse-wonder-20261012,60240777480,0
 2026-10-13,Meta,meta,meta/muse-spark-1.3-20260902,41466535863,0
 2026-10-13,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,7115905945,0
 2026-10-13,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5208370877,0
 2026-10-13,Meta,meta,meta/muse-spark-1.2-20260805,4229122675,0
-2026-10-13,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3085420396,0
 2026-10-13,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2548209189,0
 2026-10-13,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2188924969,0
 2026-10-13,Meta,meta,meta/muse-glimmer-30b-20260810,1194217269,0
@@ -13721,14 +13669,12 @@ date,company,author,model,tokens,partial
 2026-10-14,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,29589842,0
 2026-10-14,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,616423,0
 2026-10-14,Meituan,meituan,meituan/longcat-2.0-20260720,457684127,0
-2026-10-14,Meta,meta,meta/muse-spark-1.3-contributor-20260902,457000020354,0
 2026-10-14,Meta,meta,meta/muse-wonder-20261012,46816805780,0
 2026-10-14,Meta,meta,meta/muse-spark-1.3-20260902,14970801934,0
 2026-10-14,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,9178694672,0
 2026-10-14,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5232155458,0
 2026-10-14,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,3246446270,0
 2026-10-14,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2723372524,0
-2026-10-14,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1921989140,0
 2026-10-14,Meta,meta,meta/muse-glimmer-30b-20260810,1415190267,0
 2026-10-14,Meta,meta,meta/muse-spark-1.2-20260805,1190454290,0
 2026-10-14,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,297065729,0
@@ -13978,7 +13924,6 @@ date,company,author,model,tokens,partial
 2026-10-15,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,30376333,0
 2026-10-15,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,239964,0
 2026-10-15,Meituan,meituan,meituan/longcat-2.0-20260720,486035794,0
-2026-10-15,Meta,meta,meta/muse-spark-1.3-contributor-20260902,460875665732,0
 2026-10-15,Meta,meta,meta/muse-wonder-20261012,52270388303,0
 2026-10-15,Meta,meta,meta/muse-spark-1.3-20260902,19803279361,0
 2026-10-15,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,9610915282,0
@@ -13987,7 +13932,6 @@ date,company,author,model,tokens,partial
 2026-10-15,Meta,meta,meta/muse-spark-open-20261015,3424592300,0
 2026-10-15,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2630136424,0
 2026-10-15,Meta,meta,meta/muse-spark-1.2-20260805,2572977970,0
-2026-10-15,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1667410919,0
 2026-10-15,Meta,meta,meta/muse-glimmer-30b-20260810,743627940,0
 2026-10-15,Meta,meta,meta/muse-image-1.0-eval-20260824,294913318,0
 2026-10-15,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,278859167,0
@@ -13995,7 +13939,7 @@ date,company,author,model,tokens,partial
 2026-10-15,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,154886812,0
 2026-10-15,Meta,meta,meta/muse-spark-1.1-20260709,147475734,0
 2026-10-15,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,106441256,0
-2026-10-15,Meta,meta,Others,0,0
+2026-10-15,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-15,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,2215631516,0
 2026-10-15,Microsoft,microsoft,microsoft/wizardlm-2-8x22b,115857998,0
 2026-10-15,Microsoft,microsoft,microsoft/phi-4,76371892,0
@@ -14238,7 +14182,6 @@ date,company,author,model,tokens,partial
 2026-10-16,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,27260523,0
 2026-10-16,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,213552,0
 2026-10-16,Meituan,meituan,meituan/longcat-2.0-20260720,789905320,0
-2026-10-16,Meta,meta,meta/muse-spark-1.3-contributor-20260902,459081627226,0
 2026-10-16,Meta,meta,meta/muse-wonder-20261012,29564834601,0
 2026-10-16,Meta,meta,meta/muse-spark-open-20261015,20501730829,0
 2026-10-16,Meta,meta,meta/muse-spark-1.3-20260902,9259630452,0
@@ -14247,7 +14190,6 @@ date,company,author,model,tokens,partial
 2026-10-16,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,4074254525,0
 2026-10-16,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2352082772,0
 2026-10-16,Meta,meta,meta/muse-glimmer-30b-20260810,2215317550,0
-2026-10-16,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1581335328,0
 2026-10-16,Meta,meta,meta/muse-spark-1.2-20260805,1103428933,0
 2026-10-16,Meta,meta,meta/muse-spark-1.1-20260709,317959424,0
 2026-10-16,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,290458975,0
@@ -14255,7 +14197,7 @@ date,company,author,model,tokens,partial
 2026-10-16,Meta,meta-llama,meta-llama/llama-guard-4-12b,177504859,0
 2026-10-16,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,94246431,0
 2026-10-16,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,45060072,0
-2026-10-16,Meta,meta,Others,0,0
+2026-10-16,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-16,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,2199329078,0
 2026-10-16,Microsoft,microsoft,microsoft/phi-4,323424657,0
 2026-10-16,Microsoft,microsoft,microsoft/wizardlm-2-8x22b,158764817,0
@@ -14501,7 +14443,6 @@ date,company,author,model,tokens,partial
 2026-10-17,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,11377029,0
 2026-10-17,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,193316,0
 2026-10-17,Meituan,meituan,meituan/longcat-2.0-20260720,2044497417,0
-2026-10-17,Meta,meta,meta/muse-spark-1.3-contributor-20260902,471758427793,0
 2026-10-17,Meta,meta,meta/muse-spark-open-20261015,39766153470,0
 2026-10-17,Meta,meta,meta/muse-wonder-20261012,14561944808,0
 2026-10-17,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,9061365432,0
@@ -14509,7 +14450,6 @@ date,company,author,model,tokens,partial
 2026-10-17,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4591307786,0
 2026-10-17,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2861879975,0
 2026-10-17,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2449272550,0
-2026-10-17,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2035431656,0
 2026-10-17,Meta,meta,meta/muse-glimmer-30b-20260810,1414422747,0
 2026-10-17,Meta,meta,meta/muse-spark-1.2-20260805,572451001,0
 2026-10-17,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,298162448,0
@@ -14518,7 +14458,7 @@ date,company,author,model,tokens,partial
 2026-10-17,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,124203840,0
 2026-10-17,Meta,meta,meta/muse-spark-1.1-20260709,74723393,0
 2026-10-17,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,32365590,0
-2026-10-17,Meta,meta,Others,0,0
+2026-10-17,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-17,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1566557727,0
 2026-10-17,Microsoft,microsoft,microsoft/phi-4,617720313,0
 2026-10-17,Microsoft,microsoft,microsoft/wizardlm-2-8x22b,192123996,0
@@ -14765,7 +14705,6 @@ date,company,author,model,tokens,partial
 2026-10-18,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,12575375,0
 2026-10-18,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,290681,0
 2026-10-18,Meituan,meituan,meituan/longcat-2.0-20260720,3503730552,0
-2026-10-18,Meta,meta,meta/muse-spark-1.3-contributor-20260902,481828152001,0
 2026-10-18,Meta,meta,meta/muse-wonder-20261012,17827960800,0
 2026-10-18,Meta,meta,meta/muse-spark-1.3-20260902,14038370621,0
 2026-10-18,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,8489824117,0
@@ -14773,7 +14712,6 @@ date,company,author,model,tokens,partial
 2026-10-18,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4443359839,0
 2026-10-18,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2582151589,0
 2026-10-18,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2421482535,0
-2026-10-18,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1369041675,0
 2026-10-18,Meta,meta,meta/muse-glimmer-30b-20260810,1170348622,0
 2026-10-18,Meta,meta,meta/muse-spark-1.2-20260805,467725809,0
 2026-10-18,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,416212385,0
@@ -14782,7 +14720,7 @@ date,company,author,model,tokens,partial
 2026-10-18,Meta,meta,meta/muse-image-1.0-eval-20260824,180618086,0
 2026-10-18,Meta,meta,meta/muse-spark-1.1-20260709,63435283,0
 2026-10-18,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,23513737,0
-2026-10-18,Meta,meta,Others,0,0
+2026-10-18,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-18,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1897023119,0
 2026-10-18,Microsoft,microsoft,microsoft/wizardlm-2-8x22b,179442874,0
 2026-10-18,Microsoft,microsoft,microsoft/phi-4,60315923,0
@@ -15028,14 +14966,12 @@ date,company,author,model,tokens,partial
 2026-10-19,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,9632355,0
 2026-10-19,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,381633,0
 2026-10-19,Meituan,meituan,meituan/longcat-2.0-20260720,630119152,0
-2026-10-19,Meta,meta,meta/muse-spark-1.3-contributor-20260902,476994532023,0
 2026-10-19,Meta,meta,meta/muse-wonder-20261012,38924033966,0
 2026-10-19,Meta,meta,meta/muse-spark-open-20261015,14225742353,0
 2026-10-19,Meta,meta,meta/muse-spark-1.3-20260902,11896929719,0
 2026-10-19,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,8150884705,0
 2026-10-19,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4488217198,0
 2026-10-19,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2328007409,0
-2026-10-19,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2323746472,0
 2026-10-19,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2310046616,0
 2026-10-19,Meta,meta,meta/muse-glimmer-30b-20260810,1584957645,0
 2026-10-19,Meta,meta,meta/muse-spark-1.2-20260805,670403374,0
@@ -15045,7 +14981,7 @@ date,company,author,model,tokens,partial
 2026-10-19,Meta,meta,meta/muse-spark-1.1-20260709,181346057,0
 2026-10-19,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,29243142,0
 2026-10-19,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,9756905,0
-2026-10-19,Meta,meta,Others,0,0
+2026-10-19,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-19,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1606829455,0
 2026-10-19,Microsoft,microsoft,microsoft/phi-4,110865904,0
 2026-10-19,Microsoft,microsoft,microsoft/wizardlm-2-8x22b,63369163,0
@@ -15291,7 +15227,6 @@ date,company,author,model,tokens,partial
 2026-10-20,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,18183920,0
 2026-10-20,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,310589,0
 2026-10-20,Meituan,meituan,meituan/longcat-2.0-20260720,628449310,0
-2026-10-20,Meta,meta,meta/muse-spark-1.3-contributor-20260902,445579203337,0
 2026-10-20,Meta,meta,meta/muse-wonder-20261012,18938799153,0
 2026-10-20,Meta,meta,meta/muse-spark-open-20261015,16180316749,0
 2026-10-20,Meta,meta,meta/muse-spark-1.3-20260902,9113892569,0
@@ -15300,7 +15235,6 @@ date,company,author,model,tokens,partial
 2026-10-20,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2449520994,0
 2026-10-20,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2375376180,0
 2026-10-20,Meta,meta,meta/muse-spark-1.2-20260805,1561244939,0
-2026-10-20,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1427457052,0
 2026-10-20,Meta,meta,meta/muse-glimmer-30b-20260810,1368124610,0
 2026-10-20,Meta,meta-llama,meta-llama/llama-guard-4-12b,712574484,0
 2026-10-20,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,494964921,0
@@ -15308,7 +15242,7 @@ date,company,author,model,tokens,partial
 2026-10-20,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,102862383,0
 2026-10-20,Meta,meta,meta/muse-spark-1.1-20260709,87998737,0
 2026-10-20,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,22086771,0
-2026-10-20,Meta,meta,Others,0,0
+2026-10-20,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-20,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1936452467,0
 2026-10-20,Microsoft,microsoft,microsoft/phi-4,73620463,0
 2026-10-20,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,14079299,0
@@ -15553,7 +15487,6 @@ date,company,author,model,tokens,partial
 2026-10-21,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,8594064,0
 2026-10-21,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,574699,0
 2026-10-21,Meituan,meituan,meituan/longcat-2.0-20260720,1164114280,0
-2026-10-21,Meta,meta,meta/muse-spark-1.3-contributor-20260902,378807938608,0
 2026-10-21,Meta,meta,meta/muse-spark-1.3-20260902,22755944881,0
 2026-10-21,Meta,meta,meta/muse-spark-open-20261015,11033766856,0
 2026-10-21,Meta,meta,meta/muse-wonder-20261012,10931876483,0
@@ -15561,7 +15494,6 @@ date,company,author,model,tokens,partial
 2026-10-21,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,6635650705,0
 2026-10-21,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,3514089706,0
 2026-10-21,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2613942831,0
-2026-10-21,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1740356638,0
 2026-10-21,Meta,meta,meta/muse-spark-1.2-20260805,1334323598,0
 2026-10-21,Meta,meta,meta/muse-glimmer-30b-20260810,1325880430,0
 2026-10-21,Meta,meta-llama,meta-llama/llama-guard-4-12b,286927659,0
@@ -15570,7 +15502,7 @@ date,company,author,model,tokens,partial
 2026-10-21,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,104496794,0
 2026-10-21,Meta,meta,meta/muse-spark-1.1-20260709,91571249,0
 2026-10-21,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,20883189,0
-2026-10-21,Meta,meta,Others,0,0
+2026-10-21,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-21,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1767347699,0
 2026-10-21,Microsoft,microsoft,microsoft/phi-4,81052634,0
 2026-10-21,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,12844812,0
@@ -15817,14 +15749,12 @@ date,company,author,model,tokens,partial
 2026-10-22,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,5953222,0
 2026-10-22,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,221601,0
 2026-10-22,Meituan,meituan,meituan/longcat-2.0-20260720,1133741759,0
-2026-10-22,Meta,meta,meta/muse-spark-1.3-contributor-20260902,372176062681,0
 2026-10-22,Meta,meta,meta/muse-wonder-20261012,26289387642,0
 2026-10-22,Meta,meta,meta/muse-spark-open-20261015,8746812184,0
 2026-10-22,Meta,meta,meta/muse-spark-1.3-20260902,8656204438,0
 2026-10-22,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,7087880523,0
 2026-10-22,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4712067210,0
 2026-10-22,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2525537532,0
-2026-10-22,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2425737488,0
 2026-10-22,Meta,meta,meta/muse-glimmer-30b-20260810,2181302154,0
 2026-10-22,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2108417482,0
 2026-10-22,Meta,meta,meta/muse-spark-1.2-20260805,974167763,0
@@ -15834,7 +15764,7 @@ date,company,author,model,tokens,partial
 2026-10-22,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,88552690,0
 2026-10-22,Meta,meta,meta/muse-spark-1.1-20260709,74179899,0
 2026-10-22,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,13234524,0
-2026-10-22,Meta,meta,Others,0,0
+2026-10-22,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-22,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1554723354,0
 2026-10-22,Microsoft,microsoft,microsoft/phi-4,127889157,0
 2026-10-22,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,9413948,0
@@ -16082,14 +16012,12 @@ date,company,author,model,tokens,partial
 2026-10-23,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,4310671,0
 2026-10-23,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,47603,0
 2026-10-23,Meituan,meituan,meituan/longcat-2.0-20260720,783759132,0
-2026-10-23,Meta,meta,meta/muse-spark-1.3-contributor-20260902,364915012934,0
 2026-10-23,Meta,meta,meta/muse-spark-open-20261015,26635179867,0
 2026-10-23,Meta,meta,meta/muse-wonder-20261012,17105892604,0
 2026-10-23,Meta,meta,meta/muse-spark-1.3-20260902,9264625070,0
 2026-10-23,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4818771765,0
 2026-10-23,Meta,meta,meta/muse-glimmer-30b-20260810,4471172458,0
 2026-10-23,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4414887660,0
-2026-10-23,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3012102859,0
 2026-10-23,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2240776543,0
 2026-10-23,Meta,meta,meta/muse-spark-1.2-20260805,1344330249,0
 2026-10-23,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1263302733,0
@@ -16099,7 +16027,7 @@ date,company,author,model,tokens,partial
 2026-10-23,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,112724753,0
 2026-10-23,Meta,meta,meta/muse-spark-1.1-20260709,69016382,0
 2026-10-23,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,26351307,0
-2026-10-23,Meta,meta,Others,0,0
+2026-10-23,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-23,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1531503602,0
 2026-10-23,Microsoft,microsoft,microsoft/phi-4,148185694,0
 2026-10-23,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,11668460,0
@@ -16347,7 +16275,6 @@ date,company,author,model,tokens,partial
 2026-10-24,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,9835645,0
 2026-10-24,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,122295,0
 2026-10-24,Meituan,meituan,meituan/longcat-2.0-20260720,519790392,0
-2026-10-24,Meta,meta,meta/muse-spark-1.3-contributor-20260902,364449714311,0
 2026-10-24,Meta,meta,meta/muse-spark-1.3-20260902,16126806465,0
 2026-10-24,Meta,meta,meta/muse-wonder-20261012,8269757015,0
 2026-10-24,Meta,meta,meta/muse-spark-open-20261015,6063587117,0
@@ -16355,7 +16282,6 @@ date,company,author,model,tokens,partial
 2026-10-24,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4161452295,0
 2026-10-24,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,3884839364,0
 2026-10-24,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1776927345,0
-2026-10-24,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1541463125,0
 2026-10-24,Meta,meta,meta/muse-spark-1.2-20260805,755818510,0
 2026-10-24,Meta,meta,meta/muse-glimmer-30b-20260810,700456003,0
 2026-10-24,Meta,meta-llama,meta-llama/llama-guard-4-12b,194305462,0
@@ -16364,7 +16290,7 @@ date,company,author,model,tokens,partial
 2026-10-24,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,117476230,0
 2026-10-24,Meta,meta,meta/muse-spark-1.1-20260709,32983490,0
 2026-10-24,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,24205151,0
-2026-10-24,Meta,meta,Others,0,0
+2026-10-24,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-24,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1628592580,0
 2026-10-24,Microsoft,microsoft,microsoft/phi-4,40141514,0
 2026-10-24,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,5067771,0
@@ -16612,13 +16538,11 @@ date,company,author,model,tokens,partial
 2026-10-25,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,9635796,0
 2026-10-25,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,4402172,0
 2026-10-25,Meituan,meituan,meituan/longcat-2.0-20260720,728834414,0
-2026-10-25,Meta,meta,meta/muse-spark-1.3-contributor-20260902,363091813449,0
 2026-10-25,Meta,meta,meta/muse-wonder-20261012,8397442688,0
 2026-10-25,Meta,meta,meta/muse-spark-1.3-20260902,8138073041,0
 2026-10-25,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5534283250,0
 2026-10-25,Meta,meta,meta/muse-spark-open-20261015,5472960540,0
 2026-10-25,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4350523519,0
-2026-10-25,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1934244400,0
 2026-10-25,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1852603762,0
 2026-10-25,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1172521748,0
 2026-10-25,Meta,meta,meta/muse-spark-1.2-20260805,1085992308,0
@@ -16629,7 +16553,7 @@ date,company,author,model,tokens,partial
 2026-10-25,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,90765815,0
 2026-10-25,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,83614415,0
 2026-10-25,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,5699368,0
-2026-10-25,Meta,meta,Others,0,0
+2026-10-25,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-25,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1971103090,0
 2026-10-25,Microsoft,microsoft,microsoft/phi-4,80875143,0
 2026-10-25,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,6566310,0
@@ -16880,14 +16804,12 @@ date,company,author,model,tokens,partial
 2026-10-26,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,6760302,0
 2026-10-26,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,1084622,0
 2026-10-26,Meituan,meituan,meituan/longcat-2.0-20260720,789214056,0
-2026-10-26,Meta,meta,meta/muse-spark-1.3-contributor-20260902,378231123038,0
 2026-10-26,Meta,meta,meta/muse-spark-1.3-20260902,12256843837,0
 2026-10-26,Meta,meta,meta/muse-wonder-20261012,8586646520,0
 2026-10-26,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5816673173,0
 2026-10-26,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,5117249175,0
 2026-10-26,Meta,meta,meta/muse-glimmer-30b-20260810,3546625509,0
 2026-10-26,Meta,meta,meta/muse-spark-open-20261015,3253961491,0
-2026-10-26,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2044882267,0
 2026-10-26,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1974301706,0
 2026-10-26,Meta,meta,meta/muse-spark-1.2-20260805,1082187137,0
 2026-10-26,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,933203453,0
@@ -16897,7 +16819,7 @@ date,company,author,model,tokens,partial
 2026-10-26,Meta,meta,meta/muse-spark-1.1-20260709,98207809,0
 2026-10-26,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,94088679,0
 2026-10-26,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,7261596,0
-2026-10-26,Meta,meta,Others,0,0
+2026-10-26,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-26,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1824446222,0
 2026-10-26,Microsoft,microsoft,microsoft/phi-4,93753910,0
 2026-10-26,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,9528541,0
@@ -17148,14 +17070,12 @@ date,company,author,model,tokens,partial
 2026-10-27,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,7186039,0
 2026-10-27,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,974936,0
 2026-10-27,Meituan,meituan,meituan/longcat-2.0-20260720,940953760,0
-2026-10-27,Meta,meta,meta/muse-spark-1.3-contributor-20260902,382926042701,0
 2026-10-27,Meta,meta,meta/muse-spark-1.3-20260902,15282313505,0
 2026-10-27,Meta,meta,meta/muse-wonder-20261012,9286481015,0
 2026-10-27,Meta,meta,meta/muse-spark-open-20261015,6720037620,0
 2026-10-27,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,5584426302,0
 2026-10-27,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5265030315,0
 2026-10-27,Meta,meta,meta/muse-glimmer-30b-20260810,2952387567,0
-2026-10-27,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2137652490,0
 2026-10-27,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1877932694,0
 2026-10-27,Meta,meta,meta/muse-spark-1.2-20260805,1163499962,0
 2026-10-27,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1107261217,0
@@ -17165,7 +17085,7 @@ date,company,author,model,tokens,partial
 2026-10-27,Meta,meta,meta/muse-spark-1.1-20260709,108083854,0
 2026-10-27,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,98981642,0
 2026-10-27,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,9990039,0
-2026-10-27,Meta,meta,Others,0,0
+2026-10-27,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-27,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,2820845951,0
 2026-10-27,Microsoft,microsoft,microsoft/phi-4,97524829,0
 2026-10-27,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,11991843,0
@@ -17417,7 +17337,6 @@ date,company,author,model,tokens,partial
 2026-10-28,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,15435460,0
 2026-10-28,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,8687586,0
 2026-10-28,Meituan,meituan,meituan/longcat-2.0-20260720,1009948922,0
-2026-10-28,Meta,meta,meta/muse-spark-1.3-contributor-20260902,391249122637,0
 2026-10-28,Meta,meta,meta/muse-spark-1.3-20260902,16454863767,0
 2026-10-28,Meta,meta,meta/muse-wonder-20261012,10117425364,0
 2026-10-28,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,6562876102,0
@@ -17426,7 +17345,6 @@ date,company,author,model,tokens,partial
 2026-10-28,Meta,meta,meta/muse-glimmer-30b-20260810,2730041869,0
 2026-10-28,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1915124527,0
 2026-10-28,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1884909495,0
-2026-10-28,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1697441798,0
 2026-10-28,Meta,meta,meta/muse-spark-1.2-20260805,1083972405,0
 2026-10-28,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,456459551,0
 2026-10-28,Meta,meta-llama,meta-llama/llama-guard-4-12b,387904704,0
@@ -17434,7 +17352,7 @@ date,company,author,model,tokens,partial
 2026-10-28,Meta,meta,meta/muse-image-1.0-eval-20260824,249908238,0
 2026-10-28,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,63400958,0
 2026-10-28,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,10416982,0
-2026-10-28,Meta,meta,Others,0,0
+2026-10-28,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-28,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1770706463,0
 2026-10-28,Microsoft,microsoft,microsoft/phi-4,83149526,0
 2026-10-28,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,10779818,0
@@ -17687,13 +17605,11 @@ date,company,author,model,tokens,partial
 2026-10-29,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,15642684,0
 2026-10-29,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,2473768,0
 2026-10-29,Meituan,meituan,meituan/longcat-2.0-20260720,745742436,0
-2026-10-29,Meta,meta,meta/muse-spark-1.3-contributor-20260902,395002818569,0
 2026-10-29,Meta,meta,meta/muse-spark-1.3-20260902,24904289460,0
 2026-10-29,Meta,meta,meta/muse-wonder-20261012,15264066295,0
 2026-10-29,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,6624875769,0
 2026-10-29,Meta,meta,meta/muse-spark-open-20261015,5594177025,0
 2026-10-29,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4581812587,0
-2026-10-29,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2162349759,0
 2026-10-29,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2076858326,0
 2026-10-29,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1927212498,0
 2026-10-29,Meta,meta,meta/muse-glimmer-30b-20260810,1547579386,0
@@ -17704,7 +17620,7 @@ date,company,author,model,tokens,partial
 2026-10-29,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,186424178,0
 2026-10-29,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,67206255,0
 2026-10-29,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,6090384,0
-2026-10-29,Meta,meta,Others,0,0
+2026-10-29,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-29,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,2769381206,0
 2026-10-29,Microsoft,microsoft,microsoft/phi-4,91789969,0
 2026-10-29,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,8737134,0
@@ -17957,14 +17873,12 @@ date,company,author,model,tokens,partial
 2026-10-30,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,8258964,0
 2026-10-30,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,1165851,0
 2026-10-30,Meituan,meituan,meituan/longcat-2.0-20260720,967981315,0
-2026-10-30,Meta,meta,meta/muse-spark-1.3-contributor-20260902,356642437557,0
 2026-10-30,Meta,meta,meta/muse-wonder-20261012,29989386005,0
 2026-10-30,Meta,meta,meta/muse-spark-1.3-20260902,17408640366,0
 2026-10-30,Meta,meta,meta/muse-spark-open-20261015,7619718705,0
 2026-10-30,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,6946343766,0
 2026-10-30,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3675446189,0
 2026-10-30,Meta,meta,meta/muse-glimmer-30b-20260810,2669097127,0
-2026-10-30,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1996135135,0
 2026-10-30,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1941279737,0
 2026-10-30,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1890574160,0
 2026-10-30,Meta,meta,meta/muse-spark-1.2-20260805,900508377,0
@@ -17974,7 +17888,7 @@ date,company,author,model,tokens,partial
 2026-10-30,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,91670317,0
 2026-10-30,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,36057491,0
 2026-10-30,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,18344596,0
-2026-10-30,Meta,meta,Others,0,0
+2026-10-30,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-30,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,8541985761,0
 2026-10-30,Microsoft,microsoft,microsoft/phi-4,115519818,0
 2026-10-30,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,14601407,0
@@ -18226,7 +18140,6 @@ date,company,author,model,tokens,partial
 2026-10-31,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,5436515,0
 2026-10-31,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,2561530,0
 2026-10-31,Meituan,meituan,meituan/longcat-2.0-20260720,655391574,0
-2026-10-31,Meta,meta,meta/muse-spark-1.3-contributor-20260902,336327345247,0
 2026-10-31,Meta,meta,meta/muse-spark-1.3-20260902,15698558827,0
 2026-10-31,Meta,meta,meta/muse-wonder-20261012,8068937612,0
 2026-10-31,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4678894271,0
@@ -18234,7 +18147,6 @@ date,company,author,model,tokens,partial
 2026-10-31,Meta,meta,meta/muse-spark-open-20261015,3316548776,0
 2026-10-31,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2489446939,0
 2026-10-31,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2233655612,0
-2026-10-31,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1968272530,0
 2026-10-31,Meta,meta,meta/muse-glimmer-30b-20260810,1065087830,0
 2026-10-31,Meta,meta,meta/muse-spark-1.2-20260805,818214987,0
 2026-10-31,Meta,meta-llama,meta-llama/llama-guard-4-12b,282107147,0
@@ -18243,7 +18155,7 @@ date,company,author,model,tokens,partial
 2026-10-31,Meta,meta,meta/muse-spark-1.1-20260709,106108555,0
 2026-10-31,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,47011492,0
 2026-10-31,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,20570823,0
-2026-10-31,Meta,meta,Others,0,0
+2026-10-31,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-10-31,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,8649074087,0
 2026-10-31,Microsoft,microsoft,microsoft/phi-4,95832310,0
 2026-10-31,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,5743329,0
@@ -18494,7 +18406,6 @@ date,company,author,model,tokens,partial
 2026-11-01,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,6740898,0
 2026-11-01,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,1422586,0
 2026-11-01,Meituan,meituan,meituan/longcat-2.0-20260720,844753492,0
-2026-11-01,Meta,meta,meta/muse-spark-1.3-contributor-20260902,351339040698,0
 2026-11-01,Meta,meta,meta/muse-spark-1.3-20260902,28612550220,0
 2026-11-01,Meta,meta,meta/muse-wonder-20261012,10107333965,0
 2026-11-01,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4466587342,0
@@ -18502,7 +18413,6 @@ date,company,author,model,tokens,partial
 2026-11-01,Meta,meta,meta/muse-spark-open-20261015,3110705652,0
 2026-11-01,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2503331899,0
 2026-11-01,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1978557174,0
-2026-11-01,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1811401658,0
 2026-11-01,Meta,meta,meta/muse-glimmer-30b-20260810,1057706760,0
 2026-11-01,Meta,meta,meta/muse-spark-1.2-20260805,808835556,0
 2026-11-01,Meta,meta-llama,meta-llama/llama-guard-4-12b,591690479,0
@@ -18511,7 +18421,7 @@ date,company,author,model,tokens,partial
 2026-11-01,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,123953354,0
 2026-11-01,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,64600036,0
 2026-11-01,Meta,meta,meta/muse-spark-1.1-20260709,41220904,0
-2026-11-01,Meta,meta,Others,0,0
+2026-11-01,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-01,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,4818181813,0
 2026-11-01,Microsoft,microsoft,microsoft/phi-4,109555278,0
 2026-11-01,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,5396841,0
@@ -18762,14 +18672,12 @@ date,company,author,model,tokens,partial
 2026-11-02,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,9756961,0
 2026-11-02,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,6153868,0
 2026-11-02,Meituan,meituan,meituan/longcat-2.0-20260720,790314224,0
-2026-11-02,Meta,meta,meta/muse-spark-1.3-contributor-20260902,398398763283,0
 2026-11-02,Meta,meta,meta/muse-spark-1.3-20260902,24772331439,0
 2026-11-02,Meta,meta,meta/muse-spark-open-20261015,10455416125,0
 2026-11-02,Meta,meta,meta/muse-wonder-20261012,10162610228,0
 2026-11-02,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,5429620674,0
 2026-11-02,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4096712648,0
 2026-11-02,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2240015076,0
-2026-11-02,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2147425705,0
 2026-11-02,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2035879413,0
 2026-11-02,Meta,meta,meta/muse-glimmer-30b-20260810,1770684124,0
 2026-11-02,Meta,meta,meta/muse-spark-1.2-20260805,798926432,0
@@ -18779,7 +18687,7 @@ date,company,author,model,tokens,partial
 2026-11-02,Meta,meta,meta/muse-image-1.0-eval-20260824,149183676,0
 2026-11-02,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,146055559,0
 2026-11-02,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,18115958,0
-2026-11-02,Meta,meta,Others,0,0
+2026-11-02,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-02,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1116193884,0
 2026-11-02,Microsoft,microsoft,microsoft/phi-4,283812851,0
 2026-11-02,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,8606226,0
@@ -19030,7 +18938,6 @@ date,company,author,model,tokens,partial
 2026-11-03,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,12885926,0
 2026-11-03,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,6223163,0
 2026-11-03,Meituan,meituan,meituan/longcat-2.0-20260720,1119243749,0
-2026-11-03,Meta,meta,meta/muse-spark-1.3-contributor-20260902,415585853644,0
 2026-11-03,Meta,meta,meta/muse-spark-open-20261015,24272476828,0
 2026-11-03,Meta,meta,meta/muse-spark-1.3-20260902,15711341683,0
 2026-11-03,Meta,meta,meta/muse-wonder-20261012,15248883316,0
@@ -19039,7 +18946,6 @@ date,company,author,model,tokens,partial
 2026-11-03,Meta,meta,meta/muse-glimmer-30b-20260810,2341357509,0
 2026-11-03,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2142602392,0
 2026-11-03,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2131294393,0
-2026-11-03,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1744620716,0
 2026-11-03,Meta,meta,meta/muse-spark-1.2-20260805,946753304,0
 2026-11-03,Meta,meta,meta/muse-spark-1.1-20260709,691480465,0
 2026-11-03,Meta,meta-llama,meta-llama/llama-guard-4-12b,414688784,0
@@ -19047,7 +18953,7 @@ date,company,author,model,tokens,partial
 2026-11-03,Meta,meta,meta/muse-image-1.0-eval-20260824,176769643,0
 2026-11-03,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,117066622,0
 2026-11-03,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,59120139,0
-2026-11-03,Meta,meta,Others,0,0
+2026-11-03,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-03,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1587545701,0
 2026-11-03,Microsoft,microsoft,microsoft/phi-4,271814921,0
 2026-11-03,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,10688681,0
@@ -19299,7 +19205,6 @@ date,company,author,model,tokens,partial
 2026-11-04,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,30172666,0
 2026-11-04,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,4485518,0
 2026-11-04,Meituan,meituan,meituan/longcat-2.0-20260720,1074770459,0
-2026-11-04,Meta,meta,meta/muse-spark-1.3-contributor-20260902,368875881481,0
 2026-11-04,Meta,meta,meta/muse-spark-open-20261015,15892212504,0
 2026-11-04,Meta,meta,meta/muse-spark-1.3-20260902,13074404320,0
 2026-11-04,Meta,meta,meta/muse-wonder-20261012,7617421331,0
@@ -19308,7 +19213,6 @@ date,company,author,model,tokens,partial
 2026-11-04,Meta,meta,meta/muse-glimmer-30b-20260810,3663570286,0
 2026-11-04,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2531170513,0
 2026-11-04,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2380263945,0
-2026-11-04,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1512776703,0
 2026-11-04,Meta,meta,meta/muse-spark-1.2-20260805,971811223,0
 2026-11-04,Meta,meta-llama,meta-llama/llama-guard-4-12b,933258404,0
 2026-11-04,Meta,meta,meta/muse-spark-1.1-20260709,439175128,0
@@ -19316,7 +19220,7 @@ date,company,author,model,tokens,partial
 2026-11-04,Meta,meta,meta/muse-image-1.0-eval-20260824,176817933,0
 2026-11-04,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,81888063,0
 2026-11-04,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,45766162,0
-2026-11-04,Meta,meta,Others,0,0
+2026-11-04,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-04,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,8717040613,0
 2026-11-04,Microsoft,microsoft,microsoft/phi-4,219235433,0
 2026-11-04,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,7537364,0
@@ -19572,7 +19476,6 @@ date,company,author,model,tokens,partial
 2026-11-05,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,8218839,0
 2026-11-05,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,947021,0
 2026-11-05,Meituan,meituan,meituan/longcat-2.0-20260720,952475334,0
-2026-11-05,Meta,meta,meta/muse-spark-1.3-contributor-20260902,366681436110,0
 2026-11-05,Meta,meta,meta/muse-spark-open-20261015,25283125215,0
 2026-11-05,Meta,meta,meta/muse-wonder-20261012,15392765508,0
 2026-11-05,Meta,meta,meta/muse-spark-1.3-20260902,10013861335,0
@@ -19581,7 +19484,6 @@ date,company,author,model,tokens,partial
 2026-11-05,Meta,meta,meta/muse-glimmer-30b-20260810,3263120746,0
 2026-11-05,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2441940491,0
 2026-11-05,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2193709844,0
-2026-11-05,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2168908258,0
 2026-11-05,Meta,meta,meta/muse-spark-1.2-20260805,1324586093,0
 2026-11-05,Meta,meta-llama,meta-llama/llama-guard-4-12b,504687751,0
 2026-11-05,Meta,meta,meta/muse-spark-1.1-20260709,399702079,0
@@ -19589,7 +19491,7 @@ date,company,author,model,tokens,partial
 2026-11-05,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,73978586,0
 2026-11-05,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,58614643,0
 2026-11-05,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,22614425,0
-2026-11-05,Meta,meta,Others,0,0
+2026-11-05,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-05,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,8724822865,0
 2026-11-05,Microsoft,microsoft,microsoft/phi-4,124708386,0
 2026-11-05,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,13331495,0
@@ -19845,14 +19747,12 @@ date,company,author,model,tokens,partial
 2026-11-06,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,8049300,0
 2026-11-06,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,639727,0
 2026-11-06,Meituan,meituan,meituan/longcat-2.0-20260720,1030732999,0
-2026-11-06,Meta,meta,meta/muse-spark-1.3-contributor-20260902,353631429161,0
 2026-11-06,Meta,meta,meta/muse-spark-open-20261015,29003701449,0
 2026-11-06,Meta,meta,meta/muse-wonder-20261012,27817904321,0
 2026-11-06,Meta,meta,meta/muse-spark-1.3-20260902,11443202885,0
 2026-11-06,Meta,meta,meta/muse-glimmer-30b-20260810,4820684041,0
 2026-11-06,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3939287510,0
 2026-11-06,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3697050608,0
-2026-11-06,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3435596520,0
 2026-11-06,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2289757298,0
 2026-11-06,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1954173370,0
 2026-11-06,Meta,meta,meta/muse-spark-1.2-20260805,950636347,0
@@ -19862,7 +19762,8 @@ date,company,author,model,tokens,partial
 2026-11-06,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,78279703,0
 2026-11-06,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,71632039,0
 2026-11-06,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,9980156,0
-2026-11-06,Meta,meta,Others,126,0
+2026-11-06,Meta,meta,meta/muse-glimmer-30b-20260810:batch,126,0
+2026-11-06,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-06,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,9633572758,0
 2026-11-06,Microsoft,microsoft,microsoft/phi-4,113920167,0
 2026-11-06,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,12403742,0
@@ -20119,14 +20020,12 @@ date,company,author,model,tokens,partial
 2026-11-07,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,7402188,0
 2026-11-07,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,4039406,0
 2026-11-07,Meituan,meituan,meituan/longcat-2.0-20260720,923833876,0
-2026-11-07,Meta,meta,meta/muse-spark-1.3-contributor-20260902,426676671770,0
 2026-11-07,Meta,meta,meta/muse-wonder-20261012,22171680737,0
 2026-11-07,Meta,meta,meta/muse-spark-open-20261015,20806610520,0
 2026-11-07,Meta,meta,meta/muse-glimmer-30b-20260810,11045941064,0
 2026-11-07,Meta,meta,meta/muse-spark-1.3-20260902,7389226530,0
 2026-11-07,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3916733775,0
 2026-11-07,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,2901336361,0
-2026-11-07,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2137656677,0
 2026-11-07,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1963482916,0
 2026-11-07,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,943107680,0
 2026-11-07,Meta,meta-llama,meta-llama/llama-guard-4-12b,326665709,0
@@ -20136,7 +20035,8 @@ date,company,author,model,tokens,partial
 2026-11-07,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,133681213,0
 2026-11-07,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,100120137,0
 2026-11-07,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,53762218,0
-2026-11-07,Meta,meta,Others,28409,0
+2026-11-07,Meta,meta,meta/muse-glimmer-30b-20260810:batch,28409,0
+2026-11-07,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-07,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,2173219686,0
 2026-11-07,Microsoft,microsoft,microsoft/phi-4,95556488,0
 2026-11-07,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,4824031,0
@@ -20392,14 +20292,12 @@ date,company,author,model,tokens,partial
 2026-11-08,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,5685737,0
 2026-11-08,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,4537099,0
 2026-11-08,Meituan,meituan,meituan/longcat-2.0-20260720,1779392403,0
-2026-11-08,Meta,meta,meta/muse-spark-1.3-contributor-20260902,467562070811,0
 2026-11-08,Meta,meta,meta/muse-wonder-20261012,20828948185,0
 2026-11-08,Meta,meta,meta/muse-spark-open-20261015,18185314427,0
 2026-11-08,Meta,meta,meta/muse-spark-1.3-20260902,5781447863,0
 2026-11-08,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4214472217,0
 2026-11-08,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3885722009,0
 2026-11-08,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2008271690,0
-2026-11-08,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1544206701,0
 2026-11-08,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,792486430,0
 2026-11-08,Meta,meta-llama,meta-llama/llama-guard-4-12b,319396208,0
 2026-11-08,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,264500950,0
@@ -20409,7 +20307,8 @@ date,company,author,model,tokens,partial
 2026-11-08,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,66296549,0
 2026-11-08,Meta,meta,meta/muse-spark-1.1-20260709,62072212,0
 2026-11-08,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,7835236,0
-2026-11-08,Meta,meta,Others,19956,0
+2026-11-08,Meta,meta,meta/muse-glimmer-30b-20260810:batch,19956,0
+2026-11-08,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-08,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1988694013,0
 2026-11-08,Microsoft,microsoft,microsoft/phi-4,118854214,0
 2026-11-08,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,4326018,0
@@ -20668,7 +20567,6 @@ date,company,author,model,tokens,partial
 2026-11-09,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,7079936,0
 2026-11-09,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,6057581,0
 2026-11-09,Meituan,meituan,meituan/longcat-2.0-20260720,2030626618,0
-2026-11-09,Meta,meta,meta/muse-spark-1.3-contributor-20260902,474113583807,0
 2026-11-09,Meta,meta,meta/muse-wonder-20261012,20572651501,0
 2026-11-09,Meta,meta,meta/muse-ember-20261109,12081126501,0
 2026-11-09,Meta,meta,meta/muse-spark-1.3-20260902,9338347637,0
@@ -20676,16 +20574,16 @@ date,company,author,model,tokens,partial
 2026-11-09,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,6147361289,0
 2026-11-09,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4014832760,0
 2026-11-09,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,2243210282,0
-2026-11-09,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1308004326,0
 2026-11-09,Meta,meta,meta/muse-glimmer-30b-20260810,1208086047,0
 2026-11-09,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1063796871,0
 2026-11-09,Meta,meta,meta/muse-spark-1.2-20260805,493566201,0
 2026-11-09,Meta,meta,meta/muse-spark-1.1-20260709,376328737,0
 2026-11-09,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,278519869,0
 2026-11-09,Meta,meta-llama,meta-llama/llama-guard-4-12b,221496680,0
-2026-11-09,Meta,meta,Others,185559457,0
+2026-11-09,Meta,meta,meta/muse-image-1.0-eval-20260824,185559457,0
 2026-11-09,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,115787293,0
 2026-11-09,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,18046589,0
+2026-11-09,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-09,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1392761021,0
 2026-11-09,Microsoft,microsoft,microsoft/phi-4,116200559,0
 2026-11-09,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,10916627,0
@@ -20946,7 +20844,6 @@ date,company,author,model,tokens,partial
 2026-11-10,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,21749956,0
 2026-11-10,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,7327897,0
 2026-11-10,Meituan,meituan,meituan/longcat-2.0-20260720,1290235567,0
-2026-11-10,Meta,meta,meta/muse-spark-1.3-contributor-20260902,433929385249,0
 2026-11-10,Meta,meta,meta/muse-ember-20261109,80093198386,0
 2026-11-10,Meta,meta,meta/muse-wonder-20261012,15649170777,0
 2026-11-10,Meta,meta,meta/muse-spark-1.3-20260902,15330881236,0
@@ -20955,15 +20852,15 @@ date,company,author,model,tokens,partial
 2026-11-10,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4725913881,0
 2026-11-10,Meta,meta,meta/muse-glimmer-30b-20260810,2158467106,0
 2026-11-10,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1950638978,0
-2026-11-10,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1794022456,0
 2026-11-10,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1287827593,0
 2026-11-10,Meta,meta,meta/muse-spark-1.2-20260805,697788094,0
 2026-11-10,Meta,meta,meta/muse-spark-1.1-20260709,551331036,0
 2026-11-10,Meta,meta-llama,meta-llama/llama-guard-4-12b,262455268,0
-2026-11-10,Meta,meta,Others,202118228,0
+2026-11-10,Meta,meta,meta/muse-image-1.0-eval-20260824,202118228,0
 2026-11-10,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,163450999,0
 2026-11-10,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,124211785,0
 2026-11-10,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,41334629,0
+2026-11-10,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-10,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,4692019183,0
 2026-11-10,Microsoft,microsoft,microsoft/phi-4,84317581,0
 2026-11-10,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,12162224,0
@@ -21225,24 +21122,23 @@ date,company,author,model,tokens,partial
 2026-11-11,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,13605197,0
 2026-11-11,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,6092690,0
 2026-11-11,Meituan,meituan,meituan/longcat-2.0-20260720,5617271176,0
-2026-11-11,Meta,meta,meta/muse-spark-1.3-contributor-20260902,420248110653,0
 2026-11-11,Meta,meta,meta/muse-ember-20261109,70265383160,0
 2026-11-11,Meta,meta,meta/muse-spark-1.3-20260902,12989015833,0
 2026-11-11,Meta,meta,meta/muse-spark-open-20261015,11508918566,0
 2026-11-11,Meta,meta,meta/muse-wonder-20261012,8854988588,0
 2026-11-11,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,5739536092,0
 2026-11-11,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4184607656,0
-2026-11-11,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2834851961,0
 2026-11-11,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1969088417,0
 2026-11-11,Meta,meta,meta/muse-glimmer-30b-20260810,1261700128,0
 2026-11-11,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1254887124,0
 2026-11-11,Meta,meta,meta/muse-spark-1.2-20260805,519288617,0
 2026-11-11,Meta,meta,meta/muse-spark-1.1-20260709,438656123,0
 2026-11-11,Meta,meta-llama,meta-llama/llama-guard-4-12b,182102068,0
-2026-11-11,Meta,meta,Others,178100888,0
+2026-11-11,Meta,meta,meta/muse-image-1.0-eval-20260824,178100888,0
 2026-11-11,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,160319176,0
 2026-11-11,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,127036154,0
 2026-11-11,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,12643689,0
+2026-11-11,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-11,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1400915925,0
 2026-11-11,Microsoft,microsoft,microsoft/phi-4,235971860,0
 2026-11-11,Microsoft,microsoft,microsoft/mai-image-2.5,15489649,0
@@ -21506,24 +21402,23 @@ date,company,author,model,tokens,partial
 2026-11-12,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,4309136,0
 2026-11-12,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,1598734,0
 2026-11-12,Meituan,meituan,meituan/longcat-2.0-20260720,1012475306,0
-2026-11-12,Meta,meta,meta/muse-spark-1.3-contributor-20260902,412361261904,0
 2026-11-12,Meta,meta,meta/muse-ember-20261109,85620034215,0
 2026-11-12,Meta,meta,meta/muse-wonder-20261012,10093956537,0
 2026-11-12,Meta,meta,meta/muse-spark-open-20261015,9902277049,0
 2026-11-12,Meta,meta,meta/muse-spark-1.3-20260902,7786935778,0
 2026-11-12,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4688821175,0
 2026-11-12,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4384511442,0
-2026-11-12,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2118385015,0
 2026-11-12,Meta,meta,meta/muse-glimmer-30b-20260810,1809542983,0
 2026-11-12,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1502538398,0
 2026-11-12,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1245122386,0
 2026-11-12,Meta,meta,meta/muse-spark-1.2-20260805,653940355,0
 2026-11-12,Meta,meta,meta/muse-spark-1.1-20260709,347465691,0
 2026-11-12,Meta,meta-llama,meta-llama/llama-guard-4-12b,225256328,0
-2026-11-12,Meta,meta,Others,158447237,0
+2026-11-12,Meta,meta,meta/muse-image-1.0-eval-20260824,158447237,0
 2026-11-12,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,153178842,0
 2026-11-12,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,123474353,0
 2026-11-12,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,58759656,0
+2026-11-12,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-12,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1777266860,0
 2026-11-12,Microsoft,microsoft,microsoft/phi-4,101280490,0
 2026-11-12,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,11759593,0
@@ -21792,14 +21687,12 @@ date,company,author,model,tokens,partial
 2026-11-13,Liquid AI,liquid,liquid/lfm-2.5-embedding-350m-20260818:free,7005349,0
 2026-11-13,Liquid AI,liquid,liquid/lfm-2.5-2.6b-20260811,1286701,0
 2026-11-13,Meituan,meituan,meituan/longcat-2.0-20260720,2871490117,0
-2026-11-13,Meta,meta,meta/muse-spark-1.3-contributor-20260902,373542773504,0
 2026-11-13,Meta,meta,meta/muse-ember-20261109,112689009583,0
 2026-11-13,Meta,meta,meta/muse-wonder-20261012,21043073810,0
 2026-11-13,Meta,meta,meta/muse-spark-open-20261015,14539414472,0
 2026-11-13,Meta,meta,meta/muse-spark-1.3-20260902,8064561594,0
 2026-11-13,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3989599870,0
 2026-11-13,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3800107282,0
-2026-11-13,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2802565690,0
 2026-11-13,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1403421720,0
 2026-11-13,Meta,meta,meta/muse-glimmer-30b-20260810,1270796779,0
 2026-11-13,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,915602278,0
@@ -21807,9 +21700,11 @@ date,company,author,model,tokens,partial
 2026-11-13,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,296433643,0
 2026-11-13,Meta,meta,meta/muse-spark-1.1-20260709,249584305,0
 2026-11-13,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,185163949,0
-2026-11-13,Meta,meta,Others,165352220,0
+2026-11-13,Meta,meta,meta/muse-image-1.0-eval-20260824,165351747,0
 2026-11-13,Meta,meta-llama,meta-llama/llama-guard-4-12b,158429779,0
 2026-11-13,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,15243292,0
+2026-11-13,Meta,meta,meta/muse-glimmer-30b-20260810:batch,473,0
+2026-11-13,Meta,meta,Others,0,0
 2026-11-13,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,3355652740,0
 2026-11-13,Microsoft,microsoft,microsoft/phi-4,98962097,0
 2026-11-13,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,8920666,0
@@ -22077,7 +21972,6 @@ date,company,author,model,tokens,partial
 2026-11-14,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,221583406,0
 2026-11-14,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,16701185,0
 2026-11-14,Meituan,meituan,meituan/longcat-2.0-20260720,2975253932,0
-2026-11-14,Meta,meta,meta/muse-spark-1.3-contributor-20260902,427421131128,0
 2026-11-14,Meta,meta,meta/muse-ember-20261109,107573751226,0
 2026-11-14,Meta,meta,meta/muse-wonder-20261012,22496100113,0
 2026-11-14,Meta,meta,meta/muse-spark-open-20261015,13957467165,0
@@ -22085,7 +21979,6 @@ date,company,author,model,tokens,partial
 2026-11-14,Meta,meta,meta/muse-glimmer-30b-20260810,3970863570,0
 2026-11-14,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3658814939,0
 2026-11-14,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3257840390,0
-2026-11-14,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2379621877,0
 2026-11-14,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1395562820,0
 2026-11-14,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,966802596,0
 2026-11-14,Meta,meta,meta/muse-spark-1.2-20260805,399934445,0
@@ -22093,8 +21986,9 @@ date,company,author,model,tokens,partial
 2026-11-14,Meta,meta,meta/muse-image-1.0-eval-20260824,170295688,0
 2026-11-14,Meta,meta-llama,meta-llama/llama-guard-4-12b,157374453,0
 2026-11-14,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,133051565,0
-2026-11-14,Meta,meta,Others,93095308,0
+2026-11-14,Meta,meta,meta/muse-spark-1.1-20260709,93095308,0
 2026-11-14,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,8747806,0
+2026-11-14,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-14,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,8322276034,0
 2026-11-14,Microsoft,microsoft,microsoft/phi-4,91927711,0
 2026-11-14,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,5236304,0
@@ -22361,14 +22255,12 @@ date,company,author,model,tokens,partial
 2026-11-15,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,109177606,0
 2026-11-15,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,32395475,0
 2026-11-15,Meituan,meituan,meituan/longcat-2.0-20260720,3007269673,0
-2026-11-15,Meta,meta,meta/muse-spark-1.3-contributor-20260902,449492078446,0
 2026-11-15,Meta,meta,meta/muse-ember-20261109,88396419516,0
 2026-11-15,Meta,meta,meta/muse-wonder-20261012,9824292698,0
 2026-11-15,Meta,meta,meta/muse-spark-1.3-20260902,9733008149,0
 2026-11-15,Meta,meta,meta/muse-spark-open-20261015,4877427210,0
 2026-11-15,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4326482535,0
 2026-11-15,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3846706798,0
-2026-11-15,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3238842327,0
 2026-11-15,Meta,meta,meta/muse-glimmer-30b-20260810,1998702304,0
 2026-11-15,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1569423252,0
 2026-11-15,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1049668717,0
@@ -22377,8 +22269,10 @@ date,company,author,model,tokens,partial
 2026-11-15,Meta,meta,meta/muse-image-1.0-eval-20260824,165679397,0
 2026-11-15,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,123299138,0
 2026-11-15,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,117788390,0
-2026-11-15,Meta,meta,Others,73865388,0
+2026-11-15,Meta,meta,meta/muse-spark-1.1-20260709,73860460,0
 2026-11-15,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,67490829,0
+2026-11-15,Meta,meta,meta/muse-glimmer-30b-20260810:batch,4928,0
+2026-11-15,Meta,meta,Others,0,0
 2026-11-15,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,15237728254,0
 2026-11-15,Microsoft,microsoft,microsoft/phi-4,241652158,0
 2026-11-15,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,4797479,0
@@ -22645,7 +22539,6 @@ date,company,author,model,tokens,partial
 2026-11-16,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,403000656,0
 2026-11-16,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,33224216,0
 2026-11-16,Meituan,meituan,meituan/longcat-2.0-20260720,1961509640,0
-2026-11-16,Meta,meta,meta/muse-spark-1.3-contributor-20260902,447953052220,0
 2026-11-16,Meta,meta,meta/muse-ember-20261109,146515416294,0
 2026-11-16,Meta,meta,meta/muse-wonder-20261012,14498902832,0
 2026-11-16,Meta,meta,meta/muse-spark-open-20261015,14400281711,0
@@ -22653,16 +22546,17 @@ date,company,author,model,tokens,partial
 2026-11-16,Meta,meta,meta/muse-glimmer-30b-20260810,7343795998,0
 2026-11-16,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,6905907100,0
 2026-11-16,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4024841637,0
-2026-11-16,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4004525707,0
 2026-11-16,Meta,meta,meta/muse-spark-1.1-20260709,1649817033,0
 2026-11-16,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1447149926,0
 2026-11-16,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1111378254,0
 2026-11-16,Meta,meta,meta/muse-spark-1.2-20260805,484929861,0
 2026-11-16,Meta,meta-llama,meta-llama/llama-guard-4-12b,314351420,0
-2026-11-16,Meta,meta,Others,254273628,0
+2026-11-16,Meta,meta,meta/muse-image-1.0-eval-20260824,254257256,0
 2026-11-16,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,146181070,0
 2026-11-16,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,82823738,0
 2026-11-16,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,33549857,0
+2026-11-16,Meta,meta,meta/muse-glimmer-30b-20260810:batch,16372,0
+2026-11-16,Meta,meta,Others,0,0
 2026-11-16,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,3049068860,0
 2026-11-16,Microsoft,microsoft,microsoft/phi-4,165543274,0
 2026-11-16,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,12710389,0
@@ -22929,24 +22823,24 @@ date,company,author,model,tokens,partial
 2026-11-17,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,153354019,0
 2026-11-17,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,19788475,0
 2026-11-17,Meituan,meituan,meituan/longcat-2.0-20260720,7216403153,0
-2026-11-17,Meta,meta,meta/muse-spark-1.3-contributor-20260902,425371968222,0
 2026-11-17,Meta,meta,meta/muse-ember-20261109,141423393573,0
 2026-11-17,Meta,meta,meta/muse-glimmer-30b-20260810,21048903806,0
 2026-11-17,Meta,meta,meta/muse-spark-open-20261015,16627779930,0
 2026-11-17,Meta,meta,meta/muse-spark-1.3-20260902,11871581140,0
 2026-11-17,Meta,meta,meta/muse-wonder-20261012,7481922443,0
 2026-11-17,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4529842769,0
-2026-11-17,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4301712025,0
 2026-11-17,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3753865445,0
 2026-11-17,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1227085881,0
 2026-11-17,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,928008636,0
 2026-11-17,Meta,meta-llama,meta-llama/llama-guard-4-12b,461204514,0
 2026-11-17,Meta,meta,meta/muse-spark-1.1-20260709,406725598,0
 2026-11-17,Meta,meta,meta/muse-spark-1.2-20260805,375346448,0
-2026-11-17,Meta,meta,Others,234495411,0
+2026-11-17,Meta,meta,meta/muse-image-1.0-eval-20260824,234491143,0
 2026-11-17,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,198383634,0
 2026-11-17,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,120214912,0
 2026-11-17,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,32667838,0
+2026-11-17,Meta,meta,meta/muse-glimmer-30b-20260810:batch,4268,0
+2026-11-17,Meta,meta,Others,0,0
 2026-11-17,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1150113376,0
 2026-11-17,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,443333031,0
 2026-11-17,Microsoft,microsoft,microsoft/phi-4,104940587,0
@@ -23214,24 +23108,23 @@ date,company,author,model,tokens,partial
 2026-11-18,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,212320344,0
 2026-11-18,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,103013028,0
 2026-11-18,Meituan,meituan,meituan/longcat-2.0-20260720,5580841462,0
-2026-11-18,Meta,meta,meta/muse-spark-1.3-contributor-20260902,418299314031,0
 2026-11-18,Meta,meta,meta/muse-ember-20261109,141851688171,0
 2026-11-18,Meta,meta,meta/muse-spark-1.3-20260902,10388645365,0
 2026-11-18,Meta,meta,meta/muse-glimmer-30b-20260810,8055456618,0
 2026-11-18,Meta,meta,meta/muse-wonder-20261012,7087161578,0
 2026-11-18,Meta,meta,meta/muse-spark-open-20261015,5797978461,0
 2026-11-18,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4949540360,0
-2026-11-18,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4718192768,0
 2026-11-18,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4259457603,0
 2026-11-18,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1657582685,0
 2026-11-18,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,882881213,0
 2026-11-18,Meta,meta-llama,meta-llama/llama-guard-4-12b,496582428,0
 2026-11-18,Meta,meta,meta/muse-spark-1.2-20260805,475412835,0
 2026-11-18,Meta,meta,meta/muse-spark-1.1-20260709,332948233,0
-2026-11-18,Meta,meta,Others,174153315,0
+2026-11-18,Meta,meta,meta/muse-image-1.0-eval-20260824,174153315,0
 2026-11-18,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,73406118,0
 2026-11-18,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,54269751,0
 2026-11-18,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,51096953,0
+2026-11-18,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-18,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,4508363838,0
 2026-11-18,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1242995767,0
 2026-11-18,Microsoft,microsoft,microsoft/phi-4,124830478,0
@@ -23498,12 +23391,10 @@ date,company,author,model,tokens,partial
 2026-11-19,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,318682708,0
 2026-11-19,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,290895150,0
 2026-11-19,Meituan,meituan,meituan/longcat-2.0-20260720,1297063876,0
-2026-11-19,Meta,meta,meta/muse-spark-1.3-contributor-20260902,435080572259,0
 2026-11-19,Meta,meta,meta/muse-ember-20261109,180002050013,0
 2026-11-19,Meta,meta,meta/muse-spark-1.3-20260902,31735369193,0
 2026-11-19,Meta,meta,meta/muse-spark-open-20261015,14649260613,0
 2026-11-19,Meta,meta,meta/muse-wonder-20261012,10093387980,0
-2026-11-19,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4608793162,0
 2026-11-19,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4369319141,0
 2026-11-19,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4086763881,0
 2026-11-19,Meta,meta,meta/muse-glimmer-30b-20260810,3772196098,0
@@ -23512,10 +23403,12 @@ date,company,author,model,tokens,partial
 2026-11-19,Meta,meta,meta/muse-spark-1.2-20260805,467053280,0
 2026-11-19,Meta,meta-llama,meta-llama/llama-guard-4-12b,443332245,0
 2026-11-19,Meta,meta,meta/muse-spark-1.1-20260709,237269861,0
-2026-11-19,Meta,meta,Others,185045751,0
+2026-11-19,Meta,meta,meta/muse-image-1.0-eval-20260824,185045671,0
 2026-11-19,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,78816232,0
 2026-11-19,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,70089327,0
 2026-11-19,Meta,meta-llama,meta-llama/llama-3.2-1b-instruct,9207967,0
+2026-11-19,Meta,meta,meta/muse-glimmer-30b-20260810:batch,80,0
+2026-11-19,Meta,meta,Others,0,0
 2026-11-19,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,4513864206,0
 2026-11-19,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,866076967,0
 2026-11-19,Microsoft,microsoft,microsoft/phi-4,123315877,0
@@ -23784,13 +23677,11 @@ date,company,author,model,tokens,partial
 2026-11-20,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,164658407,0
 2026-11-20,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,24061747,0
 2026-11-20,Meituan,meituan,meituan/longcat-2.0-20260720,834207647,0
-2026-11-20,Meta,meta,meta/muse-spark-1.3-contributor-20260902,448372861382,0
 2026-11-20,Meta,meta,meta/muse-ember-20261109,147421212465,0
 2026-11-20,Meta,meta,meta/muse-wonder-20261012,16105683226,0
 2026-11-20,Meta,meta,meta/muse-spark-1.3-20260902,7553590292,0
 2026-11-20,Meta,meta,meta/muse-glimmer-30b-20260810,6885660488,0
 2026-11-20,Meta,meta,meta/muse-spark-open-20261015,6302985791,0
-2026-11-20,Meta,meta,meta/muse-spark-1.2-contributor-20260805,5838195470,0
 2026-11-20,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4708270239,0
 2026-11-20,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4279496046,0
 2026-11-20,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1405878189,0
@@ -23798,9 +23689,10 @@ date,company,author,model,tokens,partial
 2026-11-20,Meta,meta,meta/muse-spark-1.2-20260805,489256257,0
 2026-11-20,Meta,meta-llama,meta-llama/llama-guard-4-12b,364452029,0
 2026-11-20,Meta,meta,meta/muse-spark-1.1-20260709,253812318,0
-2026-11-20,Meta,meta,Others,153105143,0
+2026-11-20,Meta,meta,meta/muse-image-1.0-eval-20260824,153105143,0
 2026-11-20,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,114891677,0
 2026-11-20,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,85717749,0
+2026-11-20,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-20,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3410921182,0
 2026-11-20,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1726450274,0
 2026-11-20,Microsoft,microsoft,microsoft/phi-4,74248967,0
@@ -24067,10 +23959,8 @@ date,company,author,model,tokens,partial
 2026-11-21,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,591363799,0
 2026-11-21,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,78886195,0
 2026-11-21,Meituan,meituan,meituan/longcat-2.0-20260720,95511149,0
-2026-11-21,Meta,meta,meta/muse-spark-1.3-contributor-20260902,486229128675,0
 2026-11-21,Meta,meta,meta/muse-ember-20261109,96893922366,0
 2026-11-21,Meta,meta,meta/muse-wonder-20261012,7620436542,0
-2026-11-21,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4761108108,0
 2026-11-21,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3869991959,0
 2026-11-21,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3850236837,0
 2026-11-21,Meta,meta,meta/muse-spark-1.3-20260902,3754214252,0
@@ -24081,9 +23971,10 @@ date,company,author,model,tokens,partial
 2026-11-21,Meta,meta,meta/muse-spark-1.2-20260805,674502311,0
 2026-11-21,Meta,meta-llama,meta-llama/llama-guard-4-12b,249583035,0
 2026-11-21,Meta,meta,meta/muse-image-1.0-eval-20260824,146339495,0
-2026-11-21,Meta,meta,Others,82074142,0
+2026-11-21,Meta,meta,meta/muse-spark-1.1-20260709,82074142,0
 2026-11-21,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,66398755,0
 2026-11-21,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,41481576,0
+2026-11-21,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-21,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3357081799,0
 2026-11-21,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,984951889,0
 2026-11-21,Microsoft,microsoft,microsoft/phi-4,53415548,0
@@ -24346,12 +24237,10 @@ date,company,author,model,tokens,partial
 2026-11-22,Liquid AI,liquid,liquid/d1.2-20261116,1530033830,0
 2026-11-22,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,693460318,0
 2026-11-22,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,29228018,0
-2026-11-22,Meta,meta,meta/muse-spark-1.3-contributor-20260902,463367170132,0
 2026-11-22,Meta,meta,meta/muse-ember-20261109,95802544393,0
 2026-11-22,Meta,meta,meta/muse-wonder-20261012,6372960142,0
 2026-11-22,Meta,meta,meta/muse-spark-1.3-20260902,4365066620,0
 2026-11-22,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4002375389,0
-2026-11-22,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3857620935,0
 2026-11-22,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,2896275205,0
 2026-11-22,Meta,meta,meta/muse-spark-open-20261015,2644877188,0
 2026-11-22,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1340672382,0
@@ -24361,8 +24250,9 @@ date,company,author,model,tokens,partial
 2026-11-22,Meta,meta-llama,meta-llama/llama-guard-4-12b,209183132,0
 2026-11-22,Meta,meta,meta/muse-image-1.0-eval-20260824,145259954,0
 2026-11-22,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,128430602,0
-2026-11-22,Meta,meta,Others,99640177,0
+2026-11-22,Meta,meta,meta/muse-spark-1.1-20260709,99640177,0
 2026-11-22,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,40381516,0
+2026-11-22,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-22,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,2988107049,0
 2026-11-22,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1771777305,0
 2026-11-22,Microsoft,microsoft,microsoft/phi-4,51140449,0
@@ -24626,12 +24516,10 @@ date,company,author,model,tokens,partial
 2026-11-23,Liquid AI,liquid,liquid/d1.2-20261116,3337075396,0
 2026-11-23,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,262863024,0
 2026-11-23,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,201129530,0
-2026-11-23,Meta,meta,meta/muse-spark-1.3-contributor-20260902,494457425264,0
 2026-11-23,Meta,meta,meta/muse-ember-20261109,142144020450,0
 2026-11-23,Meta,meta,meta/muse-wonder-20261012,16004363211,0
 2026-11-23,Meta,meta,meta/muse-spark-1.3-20260902,15171166667,0
 2026-11-23,Meta,meta,meta/muse-spark-open-20261015,6565164195,0
-2026-11-23,Meta,meta,meta/muse-spark-1.2-contributor-20260805,5424599331,0
 2026-11-23,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3955660070,0
 2026-11-23,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3533951142,0
 2026-11-23,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1408916731,0
@@ -24640,9 +24528,10 @@ date,company,author,model,tokens,partial
 2026-11-23,Meta,meta,meta/muse-spark-1.2-20260805,817859057,0
 2026-11-23,Meta,meta,meta/muse-spark-1.1-20260709,276885665,0
 2026-11-23,Meta,meta-llama,meta-llama/llama-guard-4-12b,255852745,0
-2026-11-23,Meta,meta,Others,195610830,0
+2026-11-23,Meta,meta,meta/muse-image-1.0-eval-20260824,195610830,0
 2026-11-23,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,164388845,0
 2026-11-23,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,61714339,0
+2026-11-23,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-23,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,10507380805,0
 2026-11-23,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3038454019,0
 2026-11-23,Microsoft,microsoft,microsoft/phi-4,170444480,0
@@ -24908,12 +24797,10 @@ date,company,author,model,tokens,partial
 2026-11-24,Liquid AI,liquid,liquid/d1.1-20261027,1849766330,0
 2026-11-24,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,223343962,0
 2026-11-24,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,66057260,0
-2026-11-24,Meta,meta,meta/muse-spark-1.3-contributor-20260902,492124959095,0
 2026-11-24,Meta,meta,meta/muse-ember-20261109,131831306254,0
 2026-11-24,Meta,meta,meta/muse-wonder-20261012,14502006724,0
 2026-11-24,Meta,meta,meta/muse-spark-1.3-20260902,13116277460,0
 2026-11-24,Meta,meta,meta/muse-spark-open-20261015,12923268979,0
-2026-11-24,Meta,meta,meta/muse-spark-1.2-contributor-20260805,5195714670,0
 2026-11-24,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4637930199,0
 2026-11-24,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4306065185,0
 2026-11-24,Meta,meta,meta/muse-glimmer-30b-20260810,1766978674,0
@@ -24921,10 +24808,11 @@ date,company,author,model,tokens,partial
 2026-11-24,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1084205600,0
 2026-11-24,Meta,meta,meta/muse-spark-1.2-20260805,831825497,0
 2026-11-24,Meta,meta,meta/muse-spark-1.1-20260709,258365881,0
-2026-11-24,Meta,meta,Others,189028627,0
+2026-11-24,Meta,meta,meta/muse-image-1.0-eval-20260824,189028627,0
 2026-11-24,Meta,meta-llama,meta-llama/llama-guard-4-12b,182625343,0
 2026-11-24,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,113031350,0
 2026-11-24,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,72579952,0
+2026-11-24,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-24,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,7330379022,0
 2026-11-24,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3015504881,0
 2026-11-24,Microsoft,microsoft,microsoft/phi-4,113101914,0
@@ -25190,12 +25078,10 @@ date,company,author,model,tokens,partial
 2026-11-25,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106:free,9546175792,0
 2026-11-25,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,292960866,0
 2026-11-25,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,133558719,0
-2026-11-25,Meta,meta,meta/muse-spark-1.3-contributor-20260902,496599682541,0
 2026-11-25,Meta,meta,meta/muse-ember-20261109,147775623548,0
 2026-11-25,Meta,meta,meta/muse-spark-1.3-20260902,15682450998,0
 2026-11-25,Meta,meta,meta/muse-wonder-20261012,14913609179,0
 2026-11-25,Meta,meta,meta/muse-spark-open-20261015,13073976558,0
-2026-11-25,Meta,meta,meta/muse-spark-1.2-contributor-20260805,5509816813,0
 2026-11-25,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4905444727,0
 2026-11-25,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4826072105,0
 2026-11-25,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1908723562,0
@@ -25205,8 +25091,9 @@ date,company,author,model,tokens,partial
 2026-11-25,Meta,meta-llama,meta-llama/llama-guard-4-12b,395999877,0
 2026-11-25,Meta,meta,meta/muse-spark-1.1-20260709,225612001,0
 2026-11-25,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,217158716,0
-2026-11-25,Meta,meta,Others,184323678,0
+2026-11-25,Meta,meta,meta/muse-image-1.0-eval-20260824,184323678,0
 2026-11-25,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,123356649,0
+2026-11-25,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-25,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,7937029227,0
 2026-11-25,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3834071785,0
 2026-11-25,Microsoft,microsoft,microsoft/phi-4,193321869,0
@@ -25470,13 +25357,11 @@ date,company,author,model,tokens,partial
 2026-11-26,Liquid AI,liquid,liquid/d1.2-ultra-20261116,4858486705,0
 2026-11-26,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,145223574,0
 2026-11-26,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,129033005,0
-2026-11-26,Meta,meta,meta/muse-spark-1.3-contributor-20260902,498108675352,0
 2026-11-26,Meta,meta,meta/muse-ember-20261109,166824518006,0
 2026-11-26,Meta,meta,meta/muse-wonder-20261012,21687417424,0
 2026-11-26,Meta,meta,meta/muse-spark-1.3-20260902,7588397727,0
 2026-11-26,Meta,meta,meta/muse-spark-open-20261015,5576057624,0
 2026-11-26,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4346695842,0
-2026-11-26,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3649954541,0
 2026-11-26,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3643296175,0
 2026-11-26,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1520488372,0
 2026-11-26,Meta,meta,meta/muse-glimmer-30b-20260810,1506078103,0
@@ -25485,8 +25370,9 @@ date,company,author,model,tokens,partial
 2026-11-26,Meta,meta-llama,meta-llama/llama-guard-4-12b,395006240,0
 2026-11-26,Meta,meta,meta/muse-spark-1.1-20260709,273494777,0
 2026-11-26,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,272536123,0
-2026-11-26,Meta,meta,Others,194208260,0
+2026-11-26,Meta,meta,meta/muse-image-1.0-eval-20260824,194208260,0
 2026-11-26,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,47663077,0
+2026-11-26,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-26,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,10658063159,0
 2026-11-26,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3509166140,0
 2026-11-26,Microsoft,microsoft,microsoft/phi-4,99612890,0
@@ -25748,11 +25634,9 @@ date,company,author,model,tokens,partial
 2026-11-27,Liquid AI,liquid,liquid/d1.2-ultra-20261116,8544839980,0
 2026-11-27,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,405117288,0
 2026-11-27,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,30600967,0
-2026-11-27,Meta,meta,meta/muse-spark-1.3-contributor-20260902,499606820793,0
 2026-11-27,Meta,meta,meta/muse-ember-20261109,185775987715,0
 2026-11-27,Meta,meta,meta/muse-wonder-20261012,13491543762,0
 2026-11-27,Meta,meta,meta/muse-spark-open-20261015,7414132559,0
-2026-11-27,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4801589115,0
 2026-11-27,Meta,meta,meta/muse-spark-1.3-20260902,4723655275,0
 2026-11-27,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4536653458,0
 2026-11-27,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3667114372,0
@@ -25762,9 +25646,11 @@ date,company,author,model,tokens,partial
 2026-11-27,Meta,meta,meta/muse-spark-1.2-20260805,459370674,0
 2026-11-27,Meta,meta,meta/muse-spark-1.1-20260709,350749673,0
 2026-11-27,Meta,meta-llama,meta-llama/llama-guard-4-12b,243115614,0
-2026-11-27,Meta,meta,Others,169796306,0
+2026-11-27,Meta,meta,meta/muse-image-1.0-eval-20260824,169795763,0
 2026-11-27,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,91292273,0
 2026-11-27,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,66977490,0
+2026-11-27,Meta,meta,meta/muse-glimmer-30b-20260810:batch,543,0
+2026-11-27,Meta,meta,Others,0,0
 2026-11-27,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,7931742528,0
 2026-11-27,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3016208507,0
 2026-11-27,Microsoft,microsoft,microsoft/phi-4,125938957,0
@@ -26025,11 +25911,9 @@ date,company,author,model,tokens,partial
 2026-11-28,Liquid AI,liquid,liquid/d1.2-20261116,7269196829,0
 2026-11-28,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,226987674,0
 2026-11-28,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,24449121,0
-2026-11-28,Meta,meta,meta/muse-spark-1.3-contributor-20260902,473960306949,0
 2026-11-28,Meta,meta,meta/muse-ember-20261109,136542235034,0
 2026-11-28,Meta,meta,meta/muse-wonder-20261012,19158140571,0
 2026-11-28,Meta,meta,meta/muse-spark-1.3-20260902,10705464171,0
-2026-11-28,Meta,meta,meta/muse-spark-1.2-contributor-20260805,6765447143,0
 2026-11-28,Meta,meta,meta/muse-spark-open-20261015,5537016097,0
 2026-11-28,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3865051933,0
 2026-11-28,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3540743212,0
@@ -26039,9 +25923,11 @@ date,company,author,model,tokens,partial
 2026-11-28,Meta,meta,meta/muse-spark-1.2-20260805,324463946,0
 2026-11-28,Meta,meta-llama,meta-llama/llama-guard-4-12b,303204207,0
 2026-11-28,Meta,meta,meta/muse-image-1.0-eval-20260824,138885686,0
-2026-11-28,Meta,meta,Others,80383299,0
+2026-11-28,Meta,meta,meta/muse-spark-1.1-20260709,80382386,0
 2026-11-28,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,55454723,0
 2026-11-28,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,48526823,0
+2026-11-28,Meta,meta,meta/muse-glimmer-30b-20260810:batch,913,0
+2026-11-28,Meta,meta,Others,0,0
 2026-11-28,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,6524462516,0
 2026-11-28,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3320399716,0
 2026-11-28,Microsoft,microsoft,microsoft/phi-4,146437324,0
@@ -26305,14 +26191,12 @@ date,company,author,model,tokens,partial
 2026-11-29,Liquid AI,liquid,liquid/d1.2-ultra-20261116,6925010782,0
 2026-11-29,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,209796478,0
 2026-11-29,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,23885601,0
-2026-11-29,Meta,meta,meta/muse-spark-1.3-contributor-20260902,495205287791,0
 2026-11-29,Meta,meta,meta/muse-ember-20261109,142289820032,0
 2026-11-29,Meta,meta,meta/muse-wonder-20261012,33587900619,0
 2026-11-29,Meta,meta,meta/muse-spark-1.3-20260902,28304475148,0
 2026-11-29,Meta,meta,meta/muse-spark-open-20261015,4037726966,0
 2026-11-29,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3856693419,0
 2026-11-29,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3436213910,0
-2026-11-29,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2595902470,0
 2026-11-29,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1309884596,0
 2026-11-29,Meta,meta,meta/muse-glimmer-30b-20260810,959071038,0
 2026-11-29,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,648171229,0
@@ -26320,8 +26204,9 @@ date,company,author,model,tokens,partial
 2026-11-29,Meta,meta,meta/muse-spark-1.1-20260709,253601498,0
 2026-11-29,Meta,meta-llama,meta-llama/llama-guard-4-12b,211915709,0
 2026-11-29,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,150701456,0
-2026-11-29,Meta,meta,Others,135661520,0
+2026-11-29,Meta,meta,meta/muse-image-1.0-eval-20260824,135661520,0
 2026-11-29,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,61459899,0
+2026-11-29,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-29,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,5915201672,0
 2026-11-29,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3590761208,0
 2026-11-29,Microsoft,microsoft,microsoft/phi-4,180919303,0
@@ -26583,11 +26468,9 @@ date,company,author,model,tokens,partial
 2026-11-30,Liquid AI,liquid,liquid/d1.2-20261116,8276662555,0
 2026-11-30,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,313255422,0
 2026-11-30,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,13387030,0
-2026-11-30,Meta,meta,meta/muse-spark-1.3-contributor-20260902,506933883631,0
 2026-11-30,Meta,meta,meta/muse-ember-20261109,153732049277,0
 2026-11-30,Meta,meta,meta/muse-spark-1.3-20260902,28531851496,0
 2026-11-30,Meta,meta,meta/muse-wonder-20261012,14833612321,0
-2026-11-30,Meta,meta,meta/muse-spark-1.2-contributor-20260805,5844818513,0
 2026-11-30,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4347198557,0
 2026-11-30,Meta,meta,meta/muse-spark-open-20261015,3936811077,0
 2026-11-30,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3530982452,0
@@ -26598,8 +26481,9 @@ date,company,author,model,tokens,partial
 2026-11-30,Meta,meta-llama,meta-llama/llama-guard-4-12b,250085719,0
 2026-11-30,Meta,meta,meta/muse-spark-1.1-20260709,236431786,0
 2026-11-30,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,200211730,0
-2026-11-30,Meta,meta,Others,161892881,0
+2026-11-30,Meta,meta,meta/muse-image-1.0-eval-20260824,161892881,0
 2026-11-30,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,95969912,0
+2026-11-30,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-11-30,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,6917658365,0
 2026-11-30,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3569673200,0
 2026-11-30,Microsoft,microsoft,microsoft/phi-4,199339353,0
@@ -26862,13 +26746,11 @@ date,company,author,model,tokens,partial
 2026-12-01,Liquid AI,liquid,liquid/d1.3-ultra-20261130,2471766511,0
 2026-12-01,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,348425177,0
 2026-12-01,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,53138953,0
-2026-12-01,Meta,meta,meta/muse-spark-1.3-contributor-20260902,478149296485,0
 2026-12-01,Meta,meta,meta/muse-ember-20261109,185909092168,0
 2026-12-01,Meta,meta,meta/muse-wonder-20261012,39648410350,0
 2026-12-01,Meta,meta,meta/muse-spark-open-20261015,17918674023,0
 2026-12-01,Meta,meta,meta/muse-spark-1.3-20260902,15043073716,0
 2026-12-01,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4889540677,0
-2026-12-01,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4825154303,0
 2026-12-01,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4130908611,0
 2026-12-01,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,2432055210,0
 2026-12-01,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1384731896,0
@@ -26876,9 +26758,10 @@ date,company,author,model,tokens,partial
 2026-12-01,Meta,meta,meta/muse-spark-1.2-20260805,517706397,0
 2026-12-01,Meta,meta,meta/muse-spark-1.1-20260709,346247645,0
 2026-12-01,Meta,meta-llama,meta-llama/llama-guard-4-12b,277860341,0
-2026-12-01,Meta,meta,Others,155274056,0
+2026-12-01,Meta,meta,meta/muse-image-1.0-eval-20260824,155274056,0
 2026-12-01,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,80284943,0
 2026-12-01,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,72116527,0
+2026-12-01,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-12-01,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,8117761180,0
 2026-12-01,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,3815831225,0
 2026-12-01,Microsoft,microsoft,microsoft/phi-4,214308187,0
@@ -27138,13 +27021,11 @@ date,company,author,model,tokens,partial
 2026-12-02,Liquid AI,liquid,liquid/d1.2-ultra-20261116,3588951268,0
 2026-12-02,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,924066835,0
 2026-12-02,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,107968718,0
-2026-12-02,Meta,meta,meta/muse-spark-1.3-contributor-20260902,478092448219,0
 2026-12-02,Meta,meta,meta/muse-ember-20261109,189035968024,0
 2026-12-02,Meta,meta,meta/muse-wonder-20261012,28306208108,0
 2026-12-02,Meta,meta,meta/muse-spark-open-20261015,18603839146,0
 2026-12-02,Meta,meta,meta/muse-spark-1.3-20260902,10824738576,0
 2026-12-02,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4999207358,0
-2026-12-02,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4563491476,0
 2026-12-02,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4135418253,0
 2026-12-02,Meta,meta,meta/muse-glimmer-30b-20260810,2932696748,0
 2026-12-02,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1587209590,0
@@ -27152,9 +27033,11 @@ date,company,author,model,tokens,partial
 2026-12-02,Meta,meta,meta/muse-spark-1.2-20260805,443978920,0
 2026-12-02,Meta,meta,meta/muse-spark-1.1-20260709,379498812,0
 2026-12-02,Meta,meta-llama,meta-llama/llama-guard-4-12b,308020255,0
-2026-12-02,Meta,meta,Others,198825064,0
+2026-12-02,Meta,meta,meta/muse-image-1.0-eval-20260824,198787876,0
 2026-12-02,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,137274281,0
 2026-12-02,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,78598158,0
+2026-12-02,Meta,meta,meta/muse-glimmer-30b-20260810:batch,37188,0
+2026-12-02,Meta,meta,Others,0,0
 2026-12-02,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,7989143966,0
 2026-12-02,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,5468981092,0
 2026-12-02,Microsoft,microsoft,microsoft/phi-4,226458732,0
@@ -27415,12 +27298,10 @@ date,company,author,model,tokens,partial
 2026-12-03,Liquid AI,liquid,liquid/d1.2-ultra-20261116,3686678340,0
 2026-12-03,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,351016092,0
 2026-12-03,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,141996188,0
-2026-12-03,Meta,meta,meta/muse-spark-1.3-contributor-20260902,473825451750,0
 2026-12-03,Meta,meta,meta/muse-ember-20261109,233728623508,0
 2026-12-03,Meta,meta,meta/muse-wonder-20261012,24732315841,0
 2026-12-03,Meta,meta,meta/muse-spark-1.3-20260902,17418573395,0
 2026-12-03,Meta,meta,meta/muse-spark-open-20261015,6981189309,0
-2026-12-03,Meta,meta,meta/muse-spark-1.2-contributor-20260805,5292100530,0
 2026-12-03,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4246657797,0
 2026-12-03,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3848143131,0
 2026-12-03,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1884945283,0
@@ -27429,9 +27310,10 @@ date,company,author,model,tokens,partial
 2026-12-03,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,716389406,0
 2026-12-03,Meta,meta-llama,meta-llama/llama-guard-4-12b,334828656,0
 2026-12-03,Meta,meta,meta/muse-spark-1.1-20260709,272203874,0
-2026-12-03,Meta,meta,Others,186265597,0
+2026-12-03,Meta,meta,meta/muse-image-1.0-eval-20260824,186265597,0
 2026-12-03,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,112035867,0
 2026-12-03,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,61871261,0
+2026-12-03,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-12-03,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,5668620889,0
 2026-12-03,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,4779766011,0
 2026-12-03,Microsoft,microsoft,microsoft/phi-4,122797809,0
@@ -27691,12 +27573,10 @@ date,company,author,model,tokens,partial
 2026-12-04,Liquid AI,liquid,liquid/d1.2-ultra-20261116,3917374477,0
 2026-12-04,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,552301614,0
 2026-12-04,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,283049229,0
-2026-12-04,Meta,meta,meta/muse-spark-1.3-contributor-20260902,478031262682,0
 2026-12-04,Meta,meta,meta/muse-ember-20261109,221461538170,0
 2026-12-04,Meta,meta,meta/muse-wonder-20261012,22025352688,0
 2026-12-04,Meta,meta,meta/muse-spark-1.3-20260902,8076153878,0
 2026-12-04,Meta,meta,meta/muse-spark-open-20261015,6084352735,0
-2026-12-04,Meta,meta,meta/muse-spark-1.2-contributor-20260805,5075423842,0
 2026-12-04,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4201708908,0
 2026-12-04,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3738582594,0
 2026-12-04,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1454267709,0
@@ -27705,9 +27585,11 @@ date,company,author,model,tokens,partial
 2026-12-04,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,782391053,0
 2026-12-04,Meta,meta,meta/muse-spark-1.1-20260709,298690509,0
 2026-12-04,Meta,meta-llama,meta-llama/llama-guard-4-12b,293690406,0
-2026-12-04,Meta,meta,Others,166253875,0
+2026-12-04,Meta,meta,meta/muse-image-1.0-eval-20260824,164965642,0
 2026-12-04,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,94361313,0
 2026-12-04,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,69083955,0
+2026-12-04,Meta,meta,meta/muse-glimmer-30b-20260810:batch,1288233,0
+2026-12-04,Meta,meta,Others,0,0
 2026-12-04,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,5891905567,0
 2026-12-04,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,4760918086,0
 2026-12-04,Microsoft,microsoft,microsoft/phi-4,170319601,0
@@ -27963,14 +27845,12 @@ date,company,author,model,tokens,partial
 2026-12-05,Liquid AI,liquid,liquid/d1.2-ultra-20261116,2105187689,0
 2026-12-05,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,1006648390,0
 2026-12-05,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,130577276,0
-2026-12-05,Meta,meta,meta/muse-spark-1.3-contributor-20260902,476612535678,0
 2026-12-05,Meta,meta,meta/muse-ember-20261109,201227280308,0
 2026-12-05,Meta,meta,meta/muse-wonder-20261012,11465542750,0
 2026-12-05,Meta,meta,meta/muse-spark-open-20261015,5578091007,0
 2026-12-05,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3578579845,0
 2026-12-05,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,3422255287,0
 2026-12-05,Meta,meta,meta/muse-glimmer-30b-20260810,3196276107,0
-2026-12-05,Meta,meta,meta/muse-spark-1.2-contributor-20260805,2843805767,0
 2026-12-05,Meta,meta,meta/muse-spark-1.3-20260902,2724115018,0
 2026-12-05,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1751970109,0
 2026-12-05,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,515549881,0
@@ -27979,7 +27859,8 @@ date,company,author,model,tokens,partial
 2026-12-05,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,144581359,0
 2026-12-05,Meta,meta,meta/muse-image-1.0-eval-20260824,134043194,0
 2026-12-05,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,62407533,0
-2026-12-05,Meta,meta,Others,60241506,0
+2026-12-05,Meta,meta,meta/muse-spark-1.1-20260709,60241506,0
+2026-12-05,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-12-05,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,4018246305,0
 2026-12-05,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,2152971701,0
 2026-12-05,Microsoft,microsoft,microsoft/phi-4,72459695,0
@@ -28236,12 +28117,10 @@ date,company,author,model,tokens,partial
 2026-12-06,Liquid AI,liquid,liquid/d1.2-ultra-20261116,1511433864,0
 2026-12-06,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,651858420,0
 2026-12-06,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,15288939,0
-2026-12-06,Meta,meta,meta/muse-spark-1.3-contributor-20260902,495142294304,0
 2026-12-06,Meta,meta,meta/muse-ember-20261109,198217679760,0
 2026-12-06,Meta,meta,meta/muse-wonder-20261012,11788538699,0
 2026-12-06,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4903402295,0
 2026-12-06,Meta,meta,meta/muse-spark-open-20261015,4318678459,0
-2026-12-06,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3479146168,0
 2026-12-06,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3311351506,0
 2026-12-06,Meta,meta,meta/muse-spark-1.3-20260902,2613982900,0
 2026-12-06,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1313279240,0
@@ -28251,8 +28130,9 @@ date,company,author,model,tokens,partial
 2026-12-06,Meta,meta,meta/muse-spark-1.2-20260805,209501135,0
 2026-12-06,Meta,meta,meta/muse-image-1.0-eval-20260824,157603626,0
 2026-12-06,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,103148103,0
-2026-12-06,Meta,meta,Others,65579964,0
+2026-12-06,Meta,meta,meta/muse-spark-1.1-20260709,65579964,0
 2026-12-06,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,54898960,0
+2026-12-06,Meta,meta,meta/muse-voice-transcribe-1.0-20260903,0,0
 2026-12-06,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,5617756961,0
 2026-12-06,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,4388869250,0
 2026-12-06,Microsoft,microsoft,microsoft/phi-4,67679674,0
@@ -28505,12 +28385,10 @@ date,company,author,model,tokens,partial
 2026-12-07,Liquid AI,liquid,liquid/d1.2-ultra-20261116,3918803647,0
 2026-12-07,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,1366600291,0
 2026-12-07,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,25249420,0
-2026-12-07,Meta,meta,meta/muse-spark-1.3-contributor-20260902,495622021198,0
 2026-12-07,Meta,meta,meta/muse-ember-20261109,290510010280,0
 2026-12-07,Meta,meta,meta/muse-wonder-20261012,15182058304,0
 2026-12-07,Meta,meta,meta/muse-spark-open-20261015,8024175677,0
 2026-12-07,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5514263003,0
-2026-12-07,Meta,meta,meta/muse-spark-1.2-contributor-20260805,5036946573,0
 2026-12-07,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4869577435,0
 2026-12-07,Meta,meta,meta/muse-spark-1.3-20260902,4779177473,0
 2026-12-07,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1407369909,0
@@ -28519,9 +28397,11 @@ date,company,author,model,tokens,partial
 2026-12-07,Meta,meta-llama,meta-llama/llama-guard-4-12b,512945604,0
 2026-12-07,Meta,meta,meta/muse-spark-1.1-20260709,334280851,0
 2026-12-07,Meta,meta,meta/muse-spark-1.2-20260805,303507743,0
-2026-12-07,Meta,meta,Others,169907385,0
+2026-12-07,Meta,meta,meta/muse-image-1.0-eval-20260824,163348567,0
 2026-12-07,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,128962643,0
 2026-12-07,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,83828202,0
+2026-12-07,Meta,meta,meta/muse-glimmer-30b-20260810:batch,6558818,0
+2026-12-07,Meta,meta,Others,0,0
 2026-12-07,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,5532669381,0
 2026-12-07,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,5403329022,0
 2026-12-07,Microsoft,microsoft,microsoft/phi-4,202044361,0
@@ -28780,7 +28660,6 @@ date,company,author,model,tokens,partial
 2026-12-08,Liquid AI,liquid,liquid/d1.2-ultra-20261116,3638528328,0
 2026-12-08,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,785448121,0
 2026-12-08,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,24083058,0
-2026-12-08,Meta,meta,meta/muse-spark-1.3-contributor-20260902,478964786298,0
 2026-12-08,Meta,meta,meta/muse-ember-20261109,265204452383,0
 2026-12-08,Meta,meta,meta/muse-ember-1.1-20261208:free,129068865873,0
 2026-12-08,Meta,meta,meta/muse-wonder-20261012,14360190385,0
@@ -28788,15 +28667,16 @@ date,company,author,model,tokens,partial
 2026-12-08,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,6425379456,0
 2026-12-08,Meta,meta,meta/muse-spark-1.3-20260902,6057507135,0
 2026-12-08,Meta,meta,meta/muse-glimmer-30b-20260810,5704817927,0
-2026-12-08,Meta,meta,meta/muse-spark-1.2-contributor-20260805,4987672521,0
 2026-12-08,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4459001488,0
 2026-12-08,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1525286087,0
 2026-12-08,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1140970018,0
-2026-12-08,Meta,meta,Others,580631506,0
 2026-12-08,Meta,meta-llama,meta-llama/llama-guard-4-12b,380913893,0
 2026-12-08,Meta,meta,meta/muse-spark-1.2-20260805,372094784,0
+2026-12-08,Meta,meta,meta/muse-spark-1.1-20260709,361664513,0
+2026-12-08,Meta,meta,meta/muse-image-1.0-eval-20260824,191279303,0
 2026-12-08,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,111637079,0
 2026-12-08,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,74685844,0
+2026-12-08,Meta,meta,Others,27687690,0
 2026-12-08,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,4668343530,0
 2026-12-08,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1131153842,0
 2026-12-08,Microsoft,microsoft,microsoft/phi-4,177633371,0
@@ -29053,21 +28933,21 @@ date,company,author,model,tokens,partial
 2026-12-09,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,167069058,0
 2026-12-09,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,42279165,0
 2026-12-09,Meta,meta,meta/muse-ember-1.1-20261208:free,1551675554198,0
-2026-12-09,Meta,meta,meta/muse-spark-1.3-contributor-20260902,454239290256,0
 2026-12-09,Meta,meta,meta/muse-ember-20261109,344021627402,0
 2026-12-09,Meta,meta,meta/muse-spark-open-20261015,11307890919,0
 2026-12-09,Meta,meta,meta/muse-wonder-20261012,8922343909,0
 2026-12-09,Meta,meta,meta/muse-spark-1.3-20260902,6944492660,0
 2026-12-09,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,5349277578,0
 2026-12-09,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,5080247998,0
-2026-12-09,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3841017307,0
 2026-12-09,Meta,meta,meta/muse-glimmer-30b-20260810,2030756374,0
 2026-12-09,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1491164245,0
 2026-12-09,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1041349806,0
-2026-12-09,Meta,meta,Others,569580851,0
 2026-12-09,Meta,meta,meta/muse-spark-1.2-20260805,416676491,0
+2026-12-09,Meta,meta,meta/muse-spark-1.1-20260709,317652791,0
 2026-12-09,Meta,meta-llama,meta-llama/llama-guard-4-12b,296098858,0
+2026-12-09,Meta,meta,meta/muse-image-1.0-eval-20260824,194513059,0
 2026-12-09,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,88704945,0
+2026-12-09,Meta,meta,Others,57415001,0
 2026-12-09,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,8986040,0
 2026-12-09,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,12036653587,0
 2026-12-09,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,2173220263,0
@@ -29327,20 +29207,20 @@ date,company,author,model,tokens,partial
 2026-12-10,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,193173692,0
 2026-12-10,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,152220786,0
 2026-12-10,Meta,meta,meta/muse-ember-1.1-20261208:free,2571662884814,0
-2026-12-10,Meta,meta,meta/muse-spark-1.3-contributor-20260902,453956410484,0
 2026-12-10,Meta,meta,meta/muse-ember-20261109,305527206018,0
 2026-12-10,Meta,meta,meta/muse-wonder-20261012,7297987740,0
 2026-12-10,Meta,meta,meta/muse-spark-open-20261015,5640269087,0
 2026-12-10,Meta,meta,meta/muse-spark-1.3-20260902,4896006287,0
 2026-12-10,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4821562279,0
 2026-12-10,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4735820539,0
-2026-12-10,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3612537625,0
 2026-12-10,Meta,meta,meta/muse-glimmer-30b-20260810,1211465976,0
 2026-12-10,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1156473208,0
-2026-12-10,Meta,meta,Others,836446692,0
 2026-12-10,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,822961858,0
 2026-12-10,Meta,meta,meta/muse-spark-1.2-20260805,498418263,0
 2026-12-10,Meta,meta-llama,meta-llama/llama-guard-4-12b,374356567,0
+2026-12-10,Meta,meta,meta/muse-spark-1.1-20260709,348096131,0
+2026-12-10,Meta,meta,meta/muse-ember-1.1-20261208,258971538,0
+2026-12-10,Meta,meta,Others,229379023,0
 2026-12-10,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,72509912,0
 2026-12-10,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,63464803,0
 2026-12-10,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,32272949018,0
@@ -29595,21 +29475,21 @@ date,company,author,model,tokens,partial
 2026-12-11,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,2903001,0
 2026-12-11,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,230130,0
 2026-12-11,Meta,meta,meta/muse-ember-1.1-20261208:free,3244092051487,0
-2026-12-11,Meta,meta,meta/muse-spark-1.3-contributor-20260902,461873339627,0
 2026-12-11,Meta,meta,meta/muse-ember-20261109,308376537316,0
 2026-12-11,Meta,meta,meta/muse-wonder-20261012,12564043651,0
 2026-12-11,Meta,meta,meta/muse-spark-open-20261015,7610732573,0
 2026-12-11,Meta,meta,meta/muse-spark-1.3-20260902,5954276392,0
 2026-12-11,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4461869380,0
 2026-12-11,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3939662385,0
-2026-12-11,Meta,meta,meta/muse-spark-1.2-contributor-20260805,3218781849,0
 2026-12-11,Meta,meta,meta/muse-glimmer-30b-20260810,2089097732,0
 2026-12-11,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1639304557,0
 2026-12-11,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1125002790,0
-2026-12-11,Meta,meta,Others,616287218,0
 2026-12-11,Meta,meta-llama,meta-llama/llama-guard-4-12b,436965133,0
 2026-12-11,Meta,meta,meta/muse-spark-1.2-20260805,399454496,0
+2026-12-11,Meta,meta,meta/muse-spark-1.1-20260709,332564641,0
+2026-12-11,Meta,meta,meta/muse-image-1.0-eval-20260824,177860180,0
 2026-12-11,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,127947521,0
+2026-12-11,Meta,meta,Others,105862397,0
 2026-12-11,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,10225909515,0
 2026-12-11,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,801342136,0
 2026-12-11,Microsoft,microsoft,microsoft/phi-4,157939405,0
@@ -29856,7 +29736,6 @@ date,company,author,model,tokens,partial
 2026-12-12,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,224441040,0
 2026-12-12,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,20441599,0
 2026-12-12,Meta,meta,meta/muse-ember-1.1-20261208:free,3531291812743,0
-2026-12-12,Meta,meta,meta/muse-spark-1.3-contributor-20260902,408754471903,0
 2026-12-12,Meta,meta,meta/muse-ember-20261109,274715634066,0
 2026-12-12,Meta,meta,meta/muse-wonder-20261012,5984689682,0
 2026-12-12,Meta,meta,meta/muse-spark-open-20261015,5250877630,0
@@ -29865,11 +29744,12 @@ date,company,author,model,tokens,partial
 2026-12-12,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,3458835387,0
 2026-12-12,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1510082713,0
 2026-12-12,Meta,meta,meta/muse-glimmer-30b-20260810,1247309913,0
-2026-12-12,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1135985062,0
 2026-12-12,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,654763463,0
-2026-12-12,Meta,meta,Others,395774322,0
 2026-12-12,Meta,meta-llama,meta-llama/llama-guard-4-12b,199442152,0
 2026-12-12,Meta,meta,meta/muse-image-1.0-eval-20260824,170239439,0
+2026-12-12,Meta,meta,meta/muse-spark-1.2-20260805,140746489,0
+2026-12-12,Meta,meta,Others,128244991,0
+2026-12-12,Meta,meta,meta/muse-ember-1.1-20261208,126782842,0
 2026-12-12,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,109504920,0
 2026-12-12,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,19444856,0
 2026-12-12,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,5560707407,0
@@ -30123,7 +30003,6 @@ date,company,author,model,tokens,partial
 2026-12-13,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,256685738,0
 2026-12-13,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,168705110,0
 2026-12-13,Meta,meta,meta/muse-ember-1.1-20261208:free,3454736656815,0
-2026-12-13,Meta,meta,meta/muse-spark-1.3-contributor-20260902,439419833109,0
 2026-12-13,Meta,meta,meta/muse-ember-20261109,203730660085,0
 2026-12-13,Meta,meta,meta/muse-wonder-20261012,10073601078,0
 2026-12-13,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4510322451,0
@@ -30133,10 +30012,11 @@ date,company,author,model,tokens,partial
 2026-12-13,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1516655641,0
 2026-12-13,Meta,meta,meta/muse-glimmer-30b-20260810,1163598526,0
 2026-12-13,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,805407722,0
-2026-12-13,Meta,meta,meta/muse-spark-1.2-contributor-20260805,748859356,0
-2026-12-13,Meta,meta,Others,456650853,0
 2026-12-13,Meta,meta-llama,meta-llama/llama-guard-4-12b,193424471,0
 2026-12-13,Meta,meta,meta/muse-ember-1.1-20261208,192444804,0
+2026-12-13,Meta,meta,meta/muse-image-1.0-eval-20260824,167753564,0
+2026-12-13,Meta,meta,meta/muse-spark-1.2-20260805,166066041,0
+2026-12-13,Meta,meta,Others,122831248,0
 2026-12-13,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,120619353,0
 2026-12-13,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,89346897,0
 2026-12-13,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,10497557797,0
@@ -30393,7 +30273,6 @@ date,company,author,model,tokens,partial
 2026-12-14,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,411984518,0
 2026-12-14,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,206866773,0
 2026-12-14,Meta,meta,meta/muse-ember-1.1-20261208:free,3746974862425,0
-2026-12-14,Meta,meta,meta/muse-spark-1.3-contributor-20260902,379577576392,0
 2026-12-14,Meta,meta,meta/muse-ember-20261109,273935524256,0
 2026-12-14,Meta,meta,meta/muse-spark-open-20261015,11317979117,0
 2026-12-14,Meta,meta,meta/muse-wonder-20261012,6914605873,0
@@ -30402,11 +30281,12 @@ date,company,author,model,tokens,partial
 2026-12-14,Meta,meta,meta/muse-spark-1.3-20260902,4425110629,0
 2026-12-14,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1612402759,0
 2026-12-14,Meta,meta,meta/muse-glimmer-30b-20260810,1120659269,0
-2026-12-14,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1077523813,0
 2026-12-14,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,694316940,0
-2026-12-14,Meta,meta,Others,574528666,0
 2026-12-14,Meta,meta,meta/muse-spark-1.1-20260709,376074394,0
 2026-12-14,Meta,meta-llama,meta-llama/llama-guard-4-12b,250594197,0
+2026-12-14,Meta,meta,meta/muse-image-1.0-eval-20260824,217632680,0
+2026-12-14,Meta,meta,meta/muse-spark-1.2-20260805,206023932,0
+2026-12-14,Meta,meta,Others,150872054,0
 2026-12-14,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,103621278,0
 2026-12-14,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,98209707,0
 2026-12-14,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,7838437473,0
@@ -30666,21 +30546,21 @@ date,company,author,model,tokens,partial
 2026-12-15,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,39562920,0
 2026-12-15,Meta,meta,meta/muse-ember-1.1-20261208:free,4482886827855,0
 2026-12-15,Meta,meta,meta/muse-ember-20261109,331916012509,0
-2026-12-15,Meta,meta,meta/muse-spark-1.3-contributor-20260902,211971466564,0
 2026-12-15,Meta,meta,meta/muse-spark-open-20261015,12586261943,0
 2026-12-15,Meta,meta,meta/muse-wonder-20261012,12376080357,0
 2026-12-15,Meta,meta,meta/muse-spark-1.3-20260902,5896807485,0
 2026-12-15,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4510212582,0
 2026-12-15,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,4502138016,0
 2026-12-15,Meta,meta,meta/muse-spark-1.1-20260709,1769101085,0
-2026-12-15,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1254762831,0
 2026-12-15,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1246465961,0
 2026-12-15,Meta,meta,meta/muse-glimmer-30b-20260810,1220981122,0
 2026-12-15,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,826232409,0
-2026-12-15,Meta,meta,Others,480616976,0
 2026-12-15,Meta,meta-llama,meta-llama/llama-guard-4-12b,307338308,0
+2026-12-15,Meta,meta,meta/muse-spark-1.2-20260805,198319451,0
+2026-12-15,Meta,meta,meta/muse-image-1.0-eval-20260824,194788198,0
 2026-12-15,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,153980301,0
 2026-12-15,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,127041030,0
+2026-12-15,Meta,meta,Others,87509327,0
 2026-12-15,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,7416147929,0
 2026-12-15,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,822370763,0
 2026-12-15,Microsoft,microsoft,microsoft/phi-4,64834989,0
@@ -30847,16 +30727,16 @@ date,company,author,model,tokens,partial
 2026-12-15,xAI,x-ai,x-ai/grok-voice-tts-1.0,1840613,0
 2026-12-15,xAI,x-ai,Others,1001709,0
 2026-12-16,Alibaba (Qwen),qwen,qwen/qwen4-35b-a3b-20261203,316613474984,0
-2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3.8-flash-20260826,94538522834,0
+2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3.8-flash-20260826,94539296235,0
 2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3.8-27b-20260814,94179394949,0
-2026-12-16,Alibaba (Qwen),qwen,Others,82508935088,0
-2026-12-16,Alibaba (Qwen),qwen,qwen/qwen4-max-20261115,64026116471,0
+2026-12-16,Alibaba (Qwen),qwen,Others,82516698813,0
+2026-12-16,Alibaba (Qwen),qwen,qwen/qwen4-max-20261115,64026806384,0
 2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3.7-flash-20260727,43903094979,0
-2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3.6-35b-a3b-20260415,31917940477,0
+2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3.6-35b-a3b-20260415,31920265372,0
 2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3-embedding-8b,30072156114,0
-2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3.5-9b-20260310,12806136991,0
+2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3.5-9b-20260310,12806205589,0
 2026-12-16,Alibaba (Qwen),qwen,qwen/qwen3.8-2.4t-a95b-20260812,6777029232,0
-2026-12-16,Amazon,amazon,amazon/ergo-1.0-20261201,105053963946,0
+2026-12-16,Amazon,amazon,amazon/ergo-1.0-20261201,105054230155,0
 2026-12-16,Amazon,amazon,amazon/nova-micro-v1,2450627644,0
 2026-12-16,Amazon,amazon,amazon/ergo-1.0-20261201:tee,1570259971,0
 2026-12-16,Amazon,amazon,amazon/nova-2-lite-v1,321284875,0
@@ -30866,21 +30746,21 @@ date,company,author,model,tokens,partial
 2026-12-16,Amazon,amazon,amazon/titan-embed-text-v1-20261026,520334,0
 2026-12-16,Amazon,amazon,amazon/titan-embed-image-v1-20261026,12249,0
 2026-12-16,Amazon,amazon,Others,0,0
-2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.0-flash-20260723,14580051635,0
-2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-flash-20261113,2365428211,0
-2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.1-flash-20261002,1806371354,0
-2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/lingsante-3.1-air-vl-20261126,191730646,0
-2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-air-20261125,174359643,0
-2026-12-16,Anthropic,anthropic,anthropic/claude-opus-5.5-20260921,1326572700916,0
-2026-12-16,Anthropic,anthropic,anthropic/claude-sonnet-5.5-20260928,540152235386,0
-2026-12-16,Anthropic,anthropic,anthropic/claude-haiku-5.5-20261007,515045480172,0
-2026-12-16,Anthropic,anthropic,anthropic/claude-fable-5.2-20261109,196057890671,0
-2026-12-16,Anthropic,anthropic,anthropic/claude-sonnet-5-20260630,64039154011,0
-2026-12-16,Anthropic,anthropic,Others,29980191056,0
-2026-12-16,Anthropic,anthropic,anthropic/claude-4.6-sonnet-20260217,22691405590,0
-2026-12-16,Anthropic,anthropic,anthropic/claude-4.5-haiku-20251001,18701476073,0
-2026-12-16,Anthropic,anthropic,anthropic/claude-opus-5-20260723,13864330538,0
-2026-12-16,Anthropic,anthropic,anthropic/claude-4.8-opus-20260528,11870176711,0
+2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.0-flash-20260723,14656333256,0
+2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-flash-20261113,2370578601,0
+2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.1-flash-20261002,1829977700,0
+2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/lingsante-3.1-air-vl-20261126,191771657,0
+2026-12-16,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-air-20261125,180329369,0
+2026-12-16,Anthropic,anthropic,anthropic/claude-opus-5.5-20260921,1333118287091,0
+2026-12-16,Anthropic,anthropic,anthropic/claude-sonnet-5.5-20260928,542568755543,0
+2026-12-16,Anthropic,anthropic,anthropic/claude-haiku-5.5-20261007,517411839039,0
+2026-12-16,Anthropic,anthropic,anthropic/claude-fable-5.2-20261109,196840938403,0
+2026-12-16,Anthropic,anthropic,anthropic/claude-sonnet-5-20260630,64352777692,0
+2026-12-16,Anthropic,anthropic,Others,30123671438,0
+2026-12-16,Anthropic,anthropic,anthropic/claude-4.6-sonnet-20260217,22771283595,0
+2026-12-16,Anthropic,anthropic,anthropic/claude-4.5-haiku-20251001,18751604037,0
+2026-12-16,Anthropic,anthropic,anthropic/claude-opus-5-20260723,13912546680,0
+2026-12-16,Anthropic,anthropic,anthropic/claude-4.8-opus-20260528,11887074264,0
 2026-12-16,Baidu,baidu,baidu/ernie-5.5-flash-preview-20261110,2586121696,0
 2026-12-16,Baidu,baidu,baidu/ernie-light-dt-1.0-intl-20261110,10165447,0
 2026-12-16,ByteDance,bytedance-seed,bytedance-seed/seed-2.0-mini-20260224,1013334240,0
@@ -30891,7 +30771,7 @@ date,company,author,model,tokens,partial
 2026-12-16,ByteDance,bytedance-seed,bytedance-seed/seed-2-1-turbo-20260810,107454553,0
 2026-12-16,ByteDance,bytedance-seed,bytedance-seed/seedream-5-0-pro-20260812,80924385,0
 2026-12-16,ByteDance,bytedance-seed,bytedance-seed/seedream-5-0-lite-20260812,57620940,0
-2026-12-16,ByteDance,bytedance,bytedance/ui-tars-1.5-7b,38103024,0
+2026-12-16,ByteDance,bytedance,bytedance/ui-tars-1.5-7b,38365588,0
 2026-12-16,ByteDance,bytedance-seed,bytedance-seed/seed-tts-3-0-20261125,1617964,0
 2026-12-16,ByteDance,bytedance-seed,Others,367848,0
 2026-12-16,ByteDance,bytedance,bytedance/seedance-2.0-20260414,0,0
@@ -30909,25 +30789,25 @@ date,company,author,model,tokens,partial
 2026-12-16,Cohere,cohere,cohere/embed-v4.0,11865816,0
 2026-12-16,Cohere,cohere,cohere/embed-multilingual-v3.0-20261203,9210672,0
 2026-12-16,Cohere,cohere,Others,7975865,0
-2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20261214,22457531123028,0
-2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20261017,7048287314626,0
+2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20261214,22457545585083,0
+2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20261017,7048288273475,0
 2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20260910,1777533893230,0
-2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260423,327931367559,0
+2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260423,327931470120,0
 2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260731,308500590794,0
 2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4-pro-20260813,96512612343,0
-2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4-pro-20260423,61546784361,0
+2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4-pro-20260423,61547055527,0
 2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v3.2-20251201,43845024359,0
-2026-12-16,DeepSeek,deepseek,Others,33367672780,0
-2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260731:batch,18798784262,0
+2026-12-16,DeepSeek,deepseek,Others,33470802778,0
+2026-12-16,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260731:batch,18798817196,0
 2026-12-16,Google,google,google/gemini-4-neon-20261118,576375703350,0
 2026-12-16,Google,google,Others,243227006622,0
 2026-12-16,Google,google,google/gemini-3.8-flash-20260902,240490998274,0
 2026-12-16,Google,google,google/gemini-4-hydrogen-20261112,118602006177,0
-2026-12-16,Google,google,google/gemma-4-31b-it-20260402,108054802015,0
+2026-12-16,Google,google,google/gemma-4-31b-it-20260402,108055032397,0
 2026-12-16,Google,google,google/gemini-3-flash-preview-20251217,96903146141,0
 2026-12-16,Google,google,google/gemini-3.1-flash-lite-20260507,88263391149,0
 2026-12-16,Google,google,google/gemma-4-26b-a4b-it-20260403,71028084904,0
-2026-12-16,Google,google,google/gemini-4-carbon-20261110,71015840764,0
+2026-12-16,Google,google,google/gemini-4-carbon-20261110,71015902014,0
 2026-12-16,Google,google,google/gemini-3.5-flash-lite-20260721,47832240217,0
 2026-12-16,IBM,ibm-granite,ibm-granite/granite-4.2-8b-20260831,306208490,0
 2026-12-16,Liquid AI,liquid,liquid/d1-ultra-20261015,95119337435,0
@@ -30938,20 +30818,20 @@ date,company,author,model,tokens,partial
 2026-12-16,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,318768305,0
 2026-12-16,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,28518776,0
 2026-12-16,Meta,meta,meta/muse-ember-1.1-20261208:free,1321280461432,0
-2026-12-16,Meta,meta,meta/muse-ember-1.1-20261208,409085796981,0
+2026-12-16,Meta,meta,meta/muse-ember-1.1-20261208,409087684712,0
 2026-12-16,Meta,meta,meta/muse-ember-20261109,181094957818,0
-2026-12-16,Meta,meta,meta/muse-spark-1.3-contributor-20260902,80327848972,0
 2026-12-16,Meta,meta,meta/muse-wonder-20261012,15344421080,0
 2026-12-16,Meta,meta,meta/muse-spark-open-20261015,9641725002,0
 2026-12-16,Meta,meta,meta/muse-spark-1.3-20260902,7133670437,0
 2026-12-16,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,5474031536,0
-2026-12-16,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4761669502,0
+2026-12-16,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4761705101,0
 2026-12-16,Meta,meta,meta/muse-glimmer-30b-20260810,1366162758,0
 2026-12-16,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,1268809978,0
-2026-12-16,Meta,meta,meta/muse-spark-1.2-contributor-20260805,1136538809,0
-2026-12-16,Meta,meta,Others,1069422515,0
 2026-12-16,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,988558173,0
+2026-12-16,Meta,meta,meta/muse-spark-1.1-20260709,623931495,0
 2026-12-16,Meta,meta-llama,meta-llama/llama-guard-4-12b,402610205,0
+2026-12-16,Meta,meta,meta/muse-image-1.0-eval-20260824,251325599,0
+2026-12-16,Meta,meta,Others,194165421,0
 2026-12-16,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,121871544,0
 2026-12-16,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,99608549,0
 2026-12-16,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,9143793121,0
@@ -30974,7 +30854,7 @@ date,company,author,model,tokens,partial
 2026-12-16,MiniMax,minimax,minimax/minimax-m3-20260531:batch,269512,0
 2026-12-16,MiniMax,minimax,minimax/speech-2.8-hd-20260716,98116,0
 2026-12-16,MiniMax,minimax,Others,34916,0
-2026-12-16,Mistral,mistralai,mistralai/mistral-nemo,60480050898,0
+2026-12-16,Mistral,mistralai,mistralai/mistral-nemo,60480103888,0
 2026-12-16,Mistral,mistralai,mistralai/mistral-large-4-0-20261006,23565911302,0
 2026-12-16,Mistral,mistralai,mistralai/mistral-small-3.2-24b-instruct-2506,2971939569,0
 2026-12-16,Mistral,mistralai,mistralai/mistral-small-2603,2776620092,0
@@ -30984,16 +30864,16 @@ date,company,author,model,tokens,partial
 2026-12-16,Mistral,mistralai,mistralai/codestral-2508,846400891,0
 2026-12-16,Mistral,mistralai,mistralai/mistral-medium-3.5-20260430,624389120,0
 2026-12-16,Mistral,mistralai,mistralai/ministral-8b-2512,571669782,0
-2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023,698335689750,0
+2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023,698336343126,0
 2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k3-20260715,70400742639,0
 2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k2.6-20260420,12384955359,0
-2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k2.7-code-20260612,7497634314,0
+2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k2.7-code-20260612,7497735428,0
 2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k2.5-0127,1677825895,0
 2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k3-20260715:batch,16354822,0
-2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023:batch,11016198,0
-2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3.5-super-vl-20261015:free,579501460097,0
-2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3-ultra-550b-a55b-20260604:free,495733113392,0
-2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3.5-lightning-20260807:free,69278402634,0
+2026-12-16,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023:batch,12204760,0
+2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3.5-super-vl-20261015:free,579503462868,0
+2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3-ultra-550b-a55b-20260604:free,495736527518,0
+2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3.5-lightning-20260807:free,69278471247,0
 2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428:free,39346775193,0
 2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3.5-super-vl-20261015,22627866303,0
 2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3.5-lightning-20260807,7451151019,0
@@ -31002,16 +30882,16 @@ date,company,author,model,tokens,partial
 2026-12-16,NVIDIA,nvidia,nvidia/nemotron-3-super-120b-a12b-20230311,1421717246,0
 2026-12-16,NVIDIA,nvidia,Others,1103448315,0
 2026-12-16,Nous Research,nousresearch,nousresearch/hermes-4-405b,240003428,0
-2026-12-16,OpenAI,openai,openai/gpt-6-luna-20260922,1429576307785,0
-2026-12-16,OpenAI,openai,openai/gpt-6.2-sol-20261117,556553333809,0
-2026-12-16,OpenAI,openai,openai/gpt-6.1-sol-20260929,477934768207,0
-2026-12-16,OpenAI,openai,Others,287009574225,0
+2026-12-16,OpenAI,openai,openai/gpt-6-luna-20260922,1429577246900,0
+2026-12-16,OpenAI,openai,openai/gpt-6.2-sol-20261117,556555062631,0
+2026-12-16,OpenAI,openai,openai/gpt-6.1-sol-20260929,477935236231,0
+2026-12-16,OpenAI,openai,Others,289762340310,0
 2026-12-16,OpenAI,openai,openai/gpt-6.1-terra-20261026,218644613136,0
 2026-12-16,OpenAI,openai,openai/gpt-6.3-astra-20261211,210129235475,0
 2026-12-16,OpenAI,openai,openai/gpt-5.6-luna-20260709,143263839524,0
 2026-12-16,OpenAI,openai,openai/gpt-6-luna-pro-20260922,82074971316,0
 2026-12-16,OpenAI,openai,openai/gpt-6.2-astra-20261117,63438289836,0
-2026-12-16,OpenAI,openai,openai/gpt-oss-120b,54007738877,0
+2026-12-16,OpenAI,openai,openai/gpt-oss-120b,54007855471,0
 2026-12-16,Perplexity,perplexity,perplexity/pplx-decider-v1.3-20261112:free,166697298266,0
 2026-12-16,Perplexity,perplexity,perplexity/pplx-decider-v1.2-20261016,88980238009,0
 2026-12-16,Perplexity,perplexity,perplexity/pplx-embed-v2-context-0.6b-20261120,3302025173,0
@@ -31025,10 +30905,10 @@ date,company,author,model,tokens,partial
 2026-12-16,Reflection AI,reflection,reflection/beam-1.0-501b-a23b-20261016,1664381048,0
 2026-12-16,Reka,rekaai,rekaai/reka-flash-3,18917900,0
 2026-12-16,Reka,rekaai,rekaai/reka-edge-2603,2878068,0
-2026-12-16,Sakana AI,sakana,sakana/fugu-max-20260911,113308315,0
-2026-12-16,Sakana AI,sakana,sakana/fugu-ultra-20260615,5464108,0
-2026-12-16,Sakana AI,sakana,sakana/fugu-ultra-v2-20260911,4993258,0
-2026-12-16,Sakana AI,sakana,sakana/namazu-20260811,534386,0
+2026-12-16,Sakana AI,sakana,sakana/fugu-max-20260911,113353945,0
+2026-12-16,Sakana AI,sakana,sakana/fugu-ultra-20260615,6034232,0
+2026-12-16,Sakana AI,sakana,sakana/fugu-ultra-v2-20260911,4995328,0
+2026-12-16,Sakana AI,sakana,sakana/namazu-20260811,548544,0
 2026-12-16,StepFun,stepfun,stepfun/step-5-20261130,3013114671,0
 2026-12-16,StepFun,stepfun,stepfun/step-3.7-flash-20260528,842536192,0
 2026-12-16,StepFun,stepfun,stepfun/stepaudio-3-tts-20261208,24773,0
@@ -31040,7 +30920,7 @@ date,company,author,model,tokens,partial
 2026-12-16,Tencent,tencent,tencent/hy-mt2-7b-20260521,19078504,0
 2026-12-16,Tencent,tencent,tencent/hy-world-2.1-panorama-20261112,7221518,0
 2026-12-16,Tencent,tencent,tencent/hy-mt2-1.8b-20260521,2018521,0
-2026-12-16,Thinking Machines,thinkingmachines,thinkingmachines/inkling-2-small-20261107,224744866130,0
+2026-12-16,Thinking Machines,thinkingmachines,thinkingmachines/inkling-2-small-20261107,224750872842,0
 2026-12-16,Thinking Machines,thinkingmachines,thinkingmachines/inkling-2-mini-20261120,85420051118,0
 2026-12-16,Thinking Machines,thinkingmachines,thinkingmachines/inkling-20260715,895537310,0
 2026-12-16,Thinking Machines,thinkingmachines,thinkingmachines/inkling-small-20260730,199268767,0
@@ -31052,33 +30932,33 @@ date,company,author,model,tokens,partial
 2026-12-16,Upstage,upstage,upstage/solar-pro-4-contributor-20261125,297892873,0
 2026-12-16,Upstage,upstage,upstage/solar-decide-flash-20261008,56833349,0
 2026-12-16,Writer,writer,writer/palmyra-x5-20250428,12476706,0
-2026-12-16,Xiaomi,xiaomi,xiaomi/mimo-v2.6-flash-20260921,274810779508,0
-2026-12-16,Xiaomi,xiaomi,xiaomi/mimo-v2.6-pro-20260921,128211204274,0
+2026-12-16,Xiaomi,xiaomi,xiaomi/mimo-v2.6-flash-20260921,274811087083,0
+2026-12-16,Xiaomi,xiaomi,xiaomi/mimo-v2.6-pro-20260921,128211916823,0
 2026-12-16,Xiaomi,xiaomi,xiaomi/mimo-v2.6-pro-ultraspeed-20260921,2027832934,0
 2026-12-16,Xiaomi,xiaomi,xiaomi/mimo-v2.6-flash-mopd-20260927,550028085,0
-2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-flash-20260826,1433056096084,0
-2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.4-20261202,966344603357,0
+2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-flash-20260826,1433081461923,0
+2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.4-20261202,966348781717,0
 2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-20260816,324943119200,0
-2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.2-20260616,77127051460,0
+2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.2-20260616,77127188366,0
 2026-12-16,Zhipu (Z.ai),z-ai,Others,10523940167,0
 2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-20260816:free,9040869286,0
 2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-flashx-20260918,6732218037,0
 2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-prime-20260921,6122565670,0
 2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-4.7-20251222,5210044376,0
 2026-12-16,Zhipu (Z.ai),z-ai,z-ai/glm-5-20260211,4319938873,0
-2026-12-16,aion-labs,aion-labs,aion-labs/aion-3.5-20260923,379070909,0
-2026-12-16,aion-labs,aion-labs,aion-labs/aion-3.5-mini-20260923,359302422,0
-2026-12-16,aion-labs,aion-labs,aion-labs/aion-2.0-20260223,132512606,0
-2026-12-16,aion-labs,aion-labs,aion-labs/aion-3.0-20260707,113404228,0
-2026-12-16,aion-labs,aion-labs,aion-labs/aion-3.0-mini-20260707,63630860,0
-2026-12-16,aion-labs,aion-labs,aion-labs/aion-rp-llama-3.1-8b,1462691,0
+2026-12-16,aion-labs,aion-labs,aion-labs/aion-3.5-20260923,379945789,0
+2026-12-16,aion-labs,aion-labs,aion-labs/aion-3.5-mini-20260923,361091089,0
+2026-12-16,aion-labs,aion-labs,aion-labs/aion-2.0-20260223,132875903,0
+2026-12-16,aion-labs,aion-labs,aion-labs/aion-3.0-20260707,113637826,0
+2026-12-16,aion-labs,aion-labs,aion-labs/aion-3.0-mini-20260707,63813286,0
+2026-12-16,aion-labs,aion-labs,aion-labs/aion-rp-llama-3.1-8b,1463728,0
 2026-12-16,elorian,elorian,elorian/glimpse-20261016,188183074,0
 2026-12-16,fireworks,fireworks,fireworks/ember-1-20260923,183338205,0
 2026-12-16,gryphe,gryphe,gryphe/mythomax-l2-13b,19068445,0
-2026-12-16,inference-net,inference-net,inference-net/schematron-v2-turbo-20260902,72604965,0
-2026-12-16,inference-net,inference-net,inference-net/schematron-v2-small-20260902,3861445,0
+2026-12-16,inference-net,inference-net,inference-net/schematron-v2-turbo-20260902,72605018,0
+2026-12-16,inference-net,inference-net,inference-net/schematron-v2-small-20260902,3861489,0
 2026-12-16,juice,juice,juice/juice-1-20261215,144308536,0
-2026-12-16,kt,kt,kt/midm-k-3.0-pro,149114956,0
+2026-12-16,kt,kt,kt/midm-k-3.0-pro,149136612,0
 2026-12-16,moondream,moondream,moondream/parakeet-ultra-20261102,0,0
 2026-12-16,morph,morph,morph/reflex-20261103,89283504,0
 2026-12-16,morph,morph,morph/prism-20261205,34526926,0
@@ -31086,14 +30966,14 @@ date,company,author,model,tokens,partial
 2026-12-16,morph,morph,morph/morph-v3-large,1204773,0
 2026-12-16,morph,morph,morph/morph-v3-fast:batch,16476,0
 2026-12-16,morph,morph,morph/morph-v3-large:batch,102,0
-2026-12-16,motif-technologies,motif-technologies,motif-technologies/motif-3,1026256931,0
+2026-12-16,motif-technologies,motif-technologies,motif-technologies/motif-3,1026349160,0
 2026-12-16,particle-ai,particle-ai,particle-ai/particle-1-20261027,7560680273,0
 2026-12-16,perceptron,perceptron,perceptron/perceptron-mk1.5-20260925,24347831,0
 2026-12-16,perceptron,perceptron,perceptron/perceptron-mk1-20260512,6481491,0
-2026-12-16,prism-ml,prism-ml,prism-ml/ternary-bonsai-2-9b-20261015,34354233,0
-2026-12-16,prism-ml,prism-ml,prism-ml/ternary-bonsai-2-27b-20260918,5282231,0
-2026-12-16,radixark,radixark,radixark/daisyrose-27b-20261120,85712980,0
-2026-12-16,recursive,recursive,recursive/flint-v1.1-20261202:free,44583383582,0
+2026-12-16,prism-ml,prism-ml,prism-ml/ternary-bonsai-2-9b-20261015,34354264,0
+2026-12-16,prism-ml,prism-ml,prism-ml/ternary-bonsai-2-27b-20260918,5282448,0
+2026-12-16,radixark,radixark,radixark/daisyrose-27b-20261120,85792244,0
+2026-12-16,recursive,recursive,recursive/flint-v1.1-20261202:free,44584644361,0
 2026-12-16,recursive,recursive,recursive/flint-v1.1-20261202,378693,0
 2026-12-16,relace,relace,relace/relace-search-20251208,2858990,0
 2026-12-16,relace,relace,relace/relace-apply-3,28796,0
@@ -31109,11 +30989,11 @@ date,company,author,model,tokens,partial
 2026-12-16,thedrummer,thedrummer,thedrummer/cydonia-24b-v4.1,162173800,0
 2026-12-16,thedrummer,thedrummer,thedrummer/skyfall-36b-v2,36175544,0
 2026-12-16,thedrummer,thedrummer,thedrummer/unslopnemo-12b,31605207,0
-2026-12-16,tngtech,tngtech,tngtech/deepseek-r1t2-chimera,27288097,0
+2026-12-16,tngtech,tngtech,tngtech/deepseek-r1t2-chimera,27301058,0
 2026-12-16,typesafe,typesafe,typesafe/jev-1.13-20260917,1099678858048,0
 2026-12-16,typesafe,typesafe,typesafe/jev-1.14-20261014,490096581283,0
 2026-12-16,typesafe,typesafe,typesafe/jev-1.16-20261216,1729997830,0
-2026-12-16,xAI,x-ai,x-ai/grok-4.7-20260916,22100190798,0
+2026-12-16,xAI,x-ai,x-ai/grok-4.7-20260916,22100329276,0
 2026-12-16,xAI,x-ai,x-ai/grok-4.5-20260708,8143759324,0
 2026-12-16,xAI,x-ai,x-ai/grok-4.3-20260430,4770490656,0
 2026-12-16,xAI,x-ai,x-ai/grok-4.6-20260810,3972662460,0
@@ -31122,231 +31002,279 @@ date,company,author,model,tokens,partial
 2026-12-16,xAI,x-ai,x-ai/grok-4.20-multi-agent-20260309,197561331,0
 2026-12-16,xAI,x-ai,x-ai/grok-4.7-20260916:batch,53108906,0
 2026-12-16,xAI,x-ai,x-ai/grok-voice-tts-1.0,1643459,0
-2026-12-16,xAI,x-ai,Others,726116,0
-2026-12-17,Alibaba (Qwen),qwen,qwen/qwen4-35b-a3b-20261203,2423016335,1
-2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.8-27b-20260814,695387748,1
-2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.8-flash-20260826,601772138,1
-2026-12-17,Alibaba (Qwen),qwen,Others,358433752,1
-2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.7-flash-20260727,252046243,1
-2026-12-17,Alibaba (Qwen),qwen,qwen/qwen4-max-20261115,180431054,1
-2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.6-35b-a3b-20260415,161420852,1
-2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3-embedding-8b,144323046,1
-2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.5-9b-20260310,98509703,1
-2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3-235b-a22b-07-25,44920044,1
-2026-12-17,Amazon,amazon,amazon/ergo-1.0-20261201,581767034,1
-2026-12-17,Amazon,amazon,amazon/nova-micro-v1,17473118,1
-2026-12-17,Amazon,amazon,amazon/nova-2-lite-v1,11921489,1
-2026-12-17,Amazon,amazon,amazon/ergo-1.0-20261201:tee,10142109,1
-2026-12-17,Amazon,amazon,amazon/nova-pro-v1,336739,1
-2026-12-17,Amazon,amazon,amazon/nova-lite-v1,317989,1
-2026-12-17,Amazon,amazon,amazon/titan-embed-text-v2-20261026,146200,1
-2026-12-17,Amazon,amazon,amazon/titan-embed-image-v1-20261026,39,1
-2026-12-17,Amazon,amazon,amazon/titan-embed-text-v1-20261026,13,1
-2026-12-17,Baidu,baidu,baidu/ernie-5.5-flash-preview-20261110,26742172,1
-2026-12-17,Baidu,baidu,baidu/ernie-light-dt-1.0-intl-20261110,1894,1
-2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seed-2.0-mini-20260224,11262117,1
-2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-5-5-20261112,2866802,1
-2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-5-0-flash-20261001,2213608,1
-2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seed-2.0-lite-20260309,1017704,1
-2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-4.5-20251203,705801,1
-2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seed-2-1-turbo-20260810,414401,1
-2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-5-0-lite-20260812,410501,1
-2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-5-0-pro-20260812,169288,1
-2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seed-tts-3-0-20261125,160,1
-2026-12-17,ByteDance,bytedance-seed,Others,10,1
-2026-12-17,Cohere,cohere,cohere/rerank-5-fast-20261028,27148372,1
-2026-12-17,Cohere,cohere,cohere/rerank-5-pro-20261028,24968662,1
-2026-12-17,Cohere,cohere,cohere/command-a-plus-05-2026,4898295,1
-2026-12-17,Cohere,cohere,cohere/embed-5-pro-20261029,2035744,1
-2026-12-17,Cohere,cohere,cohere/embed-v4.0,582676,1
-2026-12-17,Cohere,cohere,cohere/embed-5-fast-20261029,225436,1
-2026-12-17,Cohere,cohere,cohere/command-r-08-2024,132189,1
-2026-12-17,Cohere,cohere,Others,95207,1
-2026-12-17,Cohere,cohere,cohere/command-r7b-12-2024,90804,1
-2026-12-17,Cohere,cohere,cohere/embed-multilingual-v3.0-20261203,89316,1
-2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20261214,225101971893,1
-2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20261017,59653536925,1
-2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20260910,12504279554,1
-2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260423,2712102487,1
-2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260731,2435998270,1
-2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4-pro-20260813,788608427,1
-2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4-pro-20260423,426040127,1
-2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v3.2-20251201,400165358,1
-2026-12-17,DeepSeek,deepseek,Others,144591707,1
-2026-12-17,DeepSeek,deepseek,deepseek/deepseek-chat-v3.1,58575422,1
-2026-12-17,Google,google,google/gemini-4-neon-20261118,7538282078,1
-2026-12-17,Google,google,google/gemini-3.8-flash-20260902,1639414173,1
-2026-12-17,Google,google,Others,1515776473,1
-2026-12-17,Google,google,google/gemini-decision-1-20261111,926638469,1
-2026-12-17,Google,google,google/gemma-4-31b-it-20260402,670956893,1
-2026-12-17,Google,google,google/gemini-3-flash-preview-20251217,590762731,1
-2026-12-17,Google,google,google/gemini-3.1-flash-lite-20260507,573800082,1
-2026-12-17,Google,google,google/gemini-4-hydrogen-20261112,565787843,1
-2026-12-17,Google,google,google/gemini-4-carbon-20261110,521988028,1
-2026-12-17,Google,google,google/gemma-4-26b-a4b-it-20260403,381601401,1
-2026-12-17,IBM,ibm-granite,ibm-granite/granite-4.2-8b-20260831,135682,1
-2026-12-17,Liquid AI,liquid,liquid/d1-ultra-20261015,781259063,1
-2026-12-17,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106:free,83780549,1
-2026-12-17,Liquid AI,liquid,liquid/d1.3-ultra-20261130,52469357,1
-2026-12-17,Liquid AI,liquid,liquid/d1.2-20261116,38621519,1
-2026-12-17,Liquid AI,liquid,liquid/d1.3-20261210,24525452,1
-2026-12-17,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,1074124,1
-2026-12-17,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,189948,1
-2026-12-17,Meta,meta,meta/muse-ember-1.1-20261208,4825514200,1
-2026-12-17,Meta,meta,meta/muse-ember-20261109,1448847692,1
-2026-12-17,Meta,meta,meta/muse-spark-open-20261015,227723722,1
-2026-12-17,Meta,meta,meta/muse-spark-1.3-20260902,138697208,1
-2026-12-17,Meta,meta,meta/muse-wonder-20261012,55101976,1
-2026-12-17,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,35727679,1
-2026-12-17,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,29889374,1
-2026-12-17,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,9564816,1
-2026-12-17,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,6903645,1
-2026-12-17,Meta,meta-llama,meta-llama/llama-guard-4-12b,3545504,1
-2026-12-17,Meta,meta,meta/muse-glimmer-30b-20260810,2878568,1
-2026-12-17,Meta,meta,meta/muse-image-2-20261216,2769616,1
-2026-12-17,Meta,meta,meta/muse-spark-1.2-20260805,2054118,1
-2026-12-17,Meta,meta,meta/muse-image-1.0-eval-20260824,1718267,1
-2026-12-17,Meta,meta,Others,1529407,1
-2026-12-17,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,1300703,1
-2026-12-17,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,467094,1
-2026-12-17,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,34526930,1
-2026-12-17,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,2702317,1
-2026-12-17,Microsoft,microsoft,microsoft/mai-image-2.7-flash-20261117,504044,1
-2026-12-17,Microsoft,microsoft,microsoft/mai-image-2.7-20261117,162464,1
-2026-12-17,Microsoft,microsoft,microsoft/phi-4,162386,1
-2026-12-17,Microsoft,microsoft,microsoft/mai-voice-2.1-flash-20261001,28715,1
-2026-12-17,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,25494,1
-2026-12-17,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,4973,1
-2026-12-17,Microsoft,microsoft,microsoft/mai-voice-2,1135,1
-2026-12-17,Microsoft,microsoft,Others,590,1
-2026-12-17,MiniMax,minimax,minimax/minimax-m3.1-flash-20261019,2449812791,1
-2026-12-17,MiniMax,minimax,minimax/minimax-m3-20260531,495619812,1
-2026-12-17,MiniMax,minimax,minimax/minimax-m4-20261203,287783073,1
-2026-12-17,MiniMax,minimax,minimax/minimax-m2.5-20260211,13867462,1
-2026-12-17,MiniMax,minimax,minimax/minimax-m2.7-20260318,3455729,1
-2026-12-17,MiniMax,minimax,minimax/minimax-h3-image-20261110,474511,1
-2026-12-17,MiniMax,minimax,minimax/speech-2.8-hd-20260716,5,1
-2026-12-17,MiniMax,minimax,minimax/speech-2.8-turbo-20260716,5,1
-2026-12-17,MiniMax,minimax,minimax/hailuo-3-max-20260901,0,1
-2026-12-17,Mistral,mistralai,mistralai/mistral-nemo,485421774,1
-2026-12-17,Mistral,mistralai,mistralai/mistral-large-4-0-20261006,288843750,1
-2026-12-17,Mistral,mistralai,mistralai/mistral-small-3.2-24b-instruct-2506,24464852,1
-2026-12-17,Mistral,mistralai,mistralai/mistral-medium-3.5-20260430,11404293,1
-2026-12-17,Mistral,mistralai,mistralai/mistral-small-2603,10824010,1
-2026-12-17,Mistral,mistralai,mistralai/mistral-large-2512,4226678,1
-2026-12-17,Mistral,mistralai,mistralai/ministral-3b-2512,4216268,1
-2026-12-17,Mistral,mistralai,mistralai/mistral-small-24b-instruct-2501,2923072,1
-2026-12-17,Mistral,mistralai,Others,2291413,1
-2026-12-17,Mistral,mistralai,mistralai/ministral-8b-2512,1995512,1
-2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023,7885971523,1
-2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k3-20260715,726153405,1
-2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k2.6-20260420,99963728,1
-2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k2.7-code-20260612,76294665,1
-2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k2.5-0127,14902218,1
-2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023:batch,154074,1
-2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3-ultra-550b-a55b-20260604:free,5105314087,1
-2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-super-vl-20261015:free,4985754108,1
-2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-lightning-20260807:free,950176396,1
-2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428:free,421734092,1
-2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3-ultra-550b-a55b-20260604,352066833,1
-2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-super-vl-20261015,90406492,1
-2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3-super-120b-a12b-20230311,31578808,1
-2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-lightning-20260807,31142592,1
-2026-12-17,NVIDIA,nvidia,Others,8641629,1
-2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-decision-8b-20261208:free,3363816,1
-2026-12-17,Nous Research,nousresearch,nousresearch/hermes-4-405b,478525,1
-2026-12-17,OpenAI,openai,openai/gpt-6-luna-20260922,10515588272,1
-2026-12-17,OpenAI,openai,openai/gpt-6.2-sol-20261117,5000158009,1
-2026-12-17,OpenAI,openai,openai/gpt-6.1-sol-20260929,2912177409,1
-2026-12-17,OpenAI,openai,Others,2155230533,1
-2026-12-17,OpenAI,openai,openai/gpt-6.3-astra-20261211,1423754930,1
-2026-12-17,OpenAI,openai,openai/gpt-6.1-terra-20261026,1400905698,1
-2026-12-17,OpenAI,openai,openai/gpt-5.6-luna-20260709,902374166,1
-2026-12-17,OpenAI,openai,openai/gpt-6.2-astra-20261117,555952555,1
-2026-12-17,OpenAI,openai,openai/gpt-6-luna-pro-20260922,549000596,1
-2026-12-17,OpenAI,openai,openai/gpt-oss-120b,415058196,1
-2026-12-17,Perplexity,perplexity,perplexity/pplx-decider-v1.3-20261112:free,1689839694,1
-2026-12-17,Perplexity,perplexity,perplexity/pplx-decider-v1.2-20261016,470367979,1
-2026-12-17,Perplexity,perplexity,perplexity/pplx-decider-flash-v1.2-20261016,44601281,1
-2026-12-17,Perplexity,perplexity,perplexity/pplx-decider-flash-v1.3-20261112:free,16202685,1
-2026-12-17,Perplexity,perplexity,perplexity/pplx-embed-v1-0.6B,7829925,1
-2026-12-17,Perplexity,perplexity,perplexity/sonar,2532202,1
-2026-12-17,Perplexity,perplexity,perplexity/guardian-1-decider-20261216,2493983,1
-2026-12-17,Perplexity,perplexity,perplexity/pplx-embed-v1-4B,1965169,1
-2026-12-17,Perplexity,perplexity,Others,1295188,1
-2026-12-17,Perplexity,perplexity,perplexity/pplx-embed-v2-context-0.6b-20261120,1160517,1
-2026-12-17,Reflection AI,reflection,reflection/beam-1.0-501b-a23b-20261016,109078060,1
-2026-12-17,Reka,rekaai,rekaai/reka-flash-3,33927,1
-2026-12-17,Reka,rekaai,rekaai/reka-edge-2603,30443,1
-2026-12-17,StepFun,stepfun,stepfun/step-3.7-flash-20260528,4063636,1
-2026-12-17,StepFun,stepfun,stepfun/step-5-20261130,1039392,1
-2026-12-17,StepFun,stepfun,stepfun/stepaudio-3-tts-20261208,364,1
+2026-12-16,xAI,x-ai,Others,761931,0
+2026-12-17,Alibaba (Qwen),qwen,qwen/qwen4-35b-a3b-20261203,435141897885,1
+2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.8-flash-20260826,90411216638,1
+2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.8-27b-20260814,84885092606,1
+2026-12-17,Alibaba (Qwen),qwen,Others,82585564848,1
+2026-12-17,Alibaba (Qwen),qwen,qwen/qwen4-max-20261115,47365553904,1
+2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.7-flash-20260727,42845031691,1
+2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.6-35b-a3b-20260415,37503866338,1
+2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3-embedding-8b,21073174078,1
+2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3.8-2.4t-a95b-20260812,13883059260,1
+2026-12-17,Alibaba (Qwen),qwen,qwen/qwen3-vl-235b-a22b-instruct,7791389180,1
+2026-12-17,Amazon,amazon,amazon/ergo-1.0-20261201,72353400971,1
+2026-12-17,Amazon,amazon,amazon/nova-micro-v1,2046087987,1
+2026-12-17,Amazon,amazon,amazon/ergo-1.0-20261201:tee,682885299,1
+2026-12-17,Amazon,amazon,amazon/nova-2-lite-v1,338981055,1
+2026-12-17,Amazon,amazon,amazon/nova-lite-v1,197098488,1
+2026-12-17,Amazon,amazon,amazon/nova-pro-v1,100734968,1
+2026-12-17,Amazon,amazon,amazon/titan-embed-text-v2-20261026,54271051,1
+2026-12-17,Amazon,amazon,amazon/titan-embed-text-v1-20261026,961014,1
+2026-12-17,Amazon,amazon,amazon/titan-embed-image-v1-20261026,33146,1
+2026-12-17,Amazon,amazon,Others,0,1
+2026-12-17,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.0-flash-20260723,13200476207,1
+2026-12-17,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.1-flash-20261002,1109343151,1
+2026-12-17,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-air-20261125,523495891,1
+2026-12-17,Ant Group (inclusionAI),inclusionai,inclusionai/lingsante-3.1-air-vl-20261126,333662530,1
+2026-12-17,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-flash-20261113,327874779,1
+2026-12-17,Anthropic,anthropic,anthropic/claude-opus-5.5-20260921,1284439446288,1
+2026-12-17,Anthropic,anthropic,anthropic/claude-haiku-5.5-20261007,513179613136,1
+2026-12-17,Anthropic,anthropic,anthropic/claude-sonnet-5.5-20260928,509936951559,1
+2026-12-17,Anthropic,anthropic,anthropic/claude-fable-5.2-20261109,246944243535,1
+2026-12-17,Anthropic,anthropic,anthropic/claude-sonnet-5-20260630,55432309021,1
+2026-12-17,Anthropic,anthropic,Others,29850467036,1
+2026-12-17,Anthropic,anthropic,anthropic/claude-4.6-sonnet-20260217,24234636181,1
+2026-12-17,Anthropic,anthropic,anthropic/claude-4.5-haiku-20251001,13176022570,1
+2026-12-17,Anthropic,anthropic,anthropic/claude-opus-5-20260723,11393464310,1
+2026-12-17,Anthropic,anthropic,anthropic/claude-4.8-opus-20260528,9344501473,1
+2026-12-17,Baidu,baidu,baidu/ernie-5.5-flash-preview-20261110,1956036600,1
+2026-12-17,Baidu,baidu,baidu/ernie-light-dt-1.0-intl-20261110,4220461,1
+2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seed-2.0-mini-20260224,1250620195,1
+2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seed-2.0-lite-20260309,531814457,1
+2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-5-5-20261112,509739453,1
+2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-5-0-flash-20261001,500902473,1
+2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-4.5-20251203,179491257,1
+2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seed-2-1-turbo-20260810,121980079,1
+2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-5-0-pro-20260812,66924819,1
+2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seedream-5-0-lite-20260812,45280412,1
+2026-12-17,ByteDance,bytedance,bytedance/ui-tars-1.5-7b,33564602,1
+2026-12-17,ByteDance,bytedance-seed,bytedance-seed/seed-tts-3-0-20261125,389118,1
+2026-12-17,ByteDance,bytedance-seed,Others,299736,1
+2026-12-17,ByteDance,bytedance,bytedance/seedance-2.0-20260414,0,1
+2026-12-17,ByteDance,bytedance,bytedance/seedance-2.0-fast-20260414,0,1
+2026-12-17,ByteDance,bytedance,bytedance/seedance-2.0-mini-20260811,0,1
+2026-12-17,ByteDance,bytedance,bytedance/seedance-2.5-20260807,0,1
+2026-12-17,ByteDance,bytedance,bytedance/seedance-2.5-flash-20261115,0,1
+2026-12-17,Cohere,cohere,cohere/rerank-5-fast-20261028,2064255261,1
+2026-12-17,Cohere,cohere,cohere/rerank-5-pro-20261028,1803862870,1
+2026-12-17,Cohere,cohere,cohere/embed-5-pro-20261029,238268559,1
+2026-12-17,Cohere,cohere,cohere/command-a-plus-05-2026,193272841,1
+2026-12-17,Cohere,cohere,cohere/embed-5-fast-20261029,94878663,1
+2026-12-17,Cohere,cohere,cohere/embed-v4.0,43350684,1
+2026-12-17,Cohere,cohere,cohere/command-r7b-12-2024,17541426,1
+2026-12-17,Cohere,cohere,cohere/embed-multilingual-v3.0-20261203,17186302,1
+2026-12-17,Cohere,cohere,cohere/command-r-08-2024,11699253,1
+2026-12-17,Cohere,cohere,Others,4036607,1
+2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20261214,27949081947362,1
+2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20261017,7159048901192,1
+2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20260910,1655369705138,1
+2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260423,271959121675,1
+2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260731,269761445071,1
+2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4-pro-20260813,92489899091,1
+2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4-pro-20260423,58700189850,1
+2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v3.2-20251201,42878804160,1
+2026-12-17,DeepSeek,deepseek,Others,32658762164,1
+2026-12-17,DeepSeek,deepseek,deepseek/deepseek-v4-flash-20260731:batch,23027079699,1
+2026-12-17,Google,google,google/gemini-4-neon-20261118,510586141569,1
+2026-12-17,Google,google,google/gemini-3.8-flash-20260902,226385790918,1
+2026-12-17,Google,google,Others,214001136413,1
+2026-12-17,Google,google,google/gemini-4-hydrogen-20261112,103599903163,1
+2026-12-17,Google,google,google/gemma-4-31b-it-20260402,99388339993,1
+2026-12-17,Google,google,google/gemini-3-flash-preview-20251217,87706842956,1
+2026-12-17,Google,google,google/gemini-3.1-flash-lite-20260507,82510773929,1
+2026-12-17,Google,google,google/gemini-4-carbon-20261110,74230012046,1
+2026-12-17,Google,google,google/gemma-4-26b-a4b-it-20260403,60144659874,1
+2026-12-17,Google,google,google/gemini-3.5-flash-lite-20260721,43612807583,1
+2026-12-17,IBM,ibm-granite,ibm-granite/granite-4.2-8b-20260831,367637137,1
+2026-12-17,Liquid AI,liquid,liquid/d1-ultra-20261015,91892734730,1
+2026-12-17,Liquid AI,liquid,liquid/d1.3-ultra-20261130,11747293330,1
+2026-12-17,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106:free,10450187474,1
+2026-12-17,Liquid AI,liquid,liquid/d1.2-20261116,6781989198,1
+2026-12-17,Liquid AI,liquid,liquid/d1.3-20261210,2585537109,1
+2026-12-17,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106,194784491,1
+2026-12-17,Liquid AI,liquid,liquid/lfm-2.5-24b-a2b-20261012,34145384,1
+2026-12-17,Meta,meta,meta/muse-ember-1.1-20261208,729603122916,1
+2026-12-17,Meta,meta,meta/muse-ember-20261109,273155493779,1
+2026-12-17,Meta,meta,meta/muse-spark-1.3-20260902,8867799849,1
+2026-12-17,Meta,meta,meta/muse-wonder-20261012,8709271534,1
+2026-12-17,Meta,meta,meta/muse-spark-open-20261015,7279138669,1
+2026-12-17,Meta,meta-llama,meta-llama/llama-3.1-8b-instruct,5094408049,1
+2026-12-17,Meta,meta-llama,meta-llama/llama-3.3-70b-instruct,4840150824,1
+2026-12-17,Meta,meta,meta/muse-glimmer-30b-20260810,1524497700,1
+2026-12-17,Meta,meta-llama,meta-llama/llama-4-scout-17b-16e-instruct,1133672723,1
+2026-12-17,Meta,meta-llama,meta-llama/llama-4-maverick-17b-128e-instruct,922880486,1
+2026-12-17,Meta,meta,meta/muse-image-2-20261216,512999947,1
+2026-12-17,Meta,meta,meta/muse-spark-1.1-20260709,466025416,1
+2026-12-17,Meta,meta-llama,meta-llama/llama-guard-4-12b,304342534,1
+2026-12-17,Meta,meta,meta/muse-spark-1.2-20260805,282855560,1
+2026-12-17,Meta,meta,Others,209450659,1
+2026-12-17,Meta,meta-llama,meta-llama/llama-3.1-70b-instruct,152061614,1
+2026-12-17,Meta,meta-llama,meta-llama/llama-3.2-3b-instruct,129157203,1
+2026-12-17,Microsoft,microsoft,microsoft/microsoft-decision-1.1-20261117,7577928890,1
+2026-12-17,Microsoft,microsoft,microsoft/microsoft-decision-1-20261009,1754926424,1
+2026-12-17,Microsoft,microsoft,microsoft/phi-4,92385564,1
+2026-12-17,Microsoft,microsoft,microsoft/mai-image-2.7-flash-20261117,32675832,1
+2026-12-17,Microsoft,microsoft,microsoft/mai-image-2.7-20261117,15849665,1
+2026-12-17,Microsoft,microsoft,microsoft/mai-image-2.6-20260904,4485418,1
+2026-12-17,Microsoft,microsoft,microsoft/mai-voice-2.1-20261001,3262398,1
+2026-12-17,Microsoft,microsoft,microsoft/mai-image-2.6-flash-20260904,2370545,1
+2026-12-17,Microsoft,microsoft,microsoft/mai-voice-2.1-flash-20261001,968381,1
+2026-12-17,Microsoft,microsoft,Others,483694,1
+2026-12-17,MiniMax,minimax,minimax/minimax-m3.1-flash-20261019,471894572624,1
+2026-12-17,MiniMax,minimax,minimax/minimax-m3-20260531,84037088745,1
+2026-12-17,MiniMax,minimax,minimax/minimax-m4-20261203,43183230839,1
+2026-12-17,MiniMax,minimax,minimax/minimax-m2.5-20260211,694552451,1
+2026-12-17,MiniMax,minimax,minimax/minimax-m2.7-20260318,404383348,1
+2026-12-17,MiniMax,minimax,minimax/minimax-h3-image-20261110,71895706,1
+2026-12-17,MiniMax,minimax,minimax/minimax-h3-image-highspeed-20261110,822987,1
+2026-12-17,MiniMax,minimax,minimax/minimax-m3-20260531:batch,170913,1
+2026-12-17,MiniMax,minimax,minimax/speech-2.8-hd-20260716,44818,1
+2026-12-17,MiniMax,minimax,Others,15552,1
+2026-12-17,Mistral,mistralai,mistralai/mistral-5-flash-20261217,60602844322,1
+2026-12-17,Mistral,mistralai,mistralai/mistral-5-nano-20261217,59082757773,1
+2026-12-17,Mistral,mistralai,mistralai/mistral-nemo,46289595529,1
+2026-12-17,Mistral,mistralai,mistralai/mistral-large-4-0-20261006,15106525014,1
+2026-12-17,Mistral,mistralai,mistralai/mistral-small-2603,2772530755,1
+2026-12-17,Mistral,mistralai,mistralai/mistral-small-3.2-24b-instruct-2506,2696228850,1
+2026-12-17,Mistral,mistralai,Others,2041982982,1
+2026-12-17,Mistral,mistralai,mistralai/ministral-8b-2512,1086098143,1
+2026-12-17,Mistral,mistralai,mistralai/ministral-3b-2512,670692017,1
+2026-12-17,Mistral,mistralai,mistralai/mistral-large-2512,650632436,1
+2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023,681485209651,1
+2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k3-20260715,62604550844,1
+2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k2.6-20260420,11734004800,1
+2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k2.7-code-20260612,7843333551,1
+2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k2.5-0127,1957195761,1
+2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k3-20260715:batch,26215391,1
+2026-12-17,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023:batch,24097259,1
+2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-super-vl-20261015:free,576764511882,1
+2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3-ultra-550b-a55b-20260604:free,506376130217,1
+2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-lightning-20260807:free,69159513431,1
+2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3-ultra-550b-a55b-20260604,53753997431,1
+2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428:free,39945865443,1
+2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-super-vl-20261015,14905359834,1
+2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-lightning-20260807,6761593120,1
+2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3.5-decision-8b-20261208,3454571697,1
+2026-12-17,NVIDIA,nvidia,nvidia/nemotron-3-super-120b-a12b-20230311,1414391642,1
+2026-12-17,NVIDIA,nvidia,Others,1084423792,1
+2026-12-17,Nous Research,nousresearch,nousresearch/hermes-4-405b,227425864,1
+2026-12-17,OpenAI,openai,openai/gpt-6-luna-20260922,1239558635545,1
+2026-12-17,OpenAI,openai,openai/gpt-6.1-sol-20260929,424550649323,1
+2026-12-17,OpenAI,openai,openai/gpt-6.2-sol-20261117,391069570085,1
+2026-12-17,OpenAI,openai,Others,238928623567,1
+2026-12-17,OpenAI,openai,openai/gpt-6.1-terra-20261026,216108408400,1
+2026-12-17,OpenAI,openai,openai/gpt-6.3-astra-20261211,203724455795,1
+2026-12-17,OpenAI,openai,openai/gpt-5.6-luna-20260709,124061192220,1
+2026-12-17,OpenAI,openai,openai/gpt-6-luna-pro-20260922,85621968510,1
+2026-12-17,OpenAI,openai,openai/gpt-6.2-astra-20261117,58110302892,1
+2026-12-17,OpenAI,openai,openai/gpt-oss-120b,57760669200,1
+2026-12-17,Perplexity,perplexity,perplexity/pplx-decider-v1.3-20261112:free,158963174469,1
+2026-12-17,Perplexity,perplexity,perplexity/pplx-decider-v1.2-20261016,74871557013,1
+2026-12-17,Perplexity,perplexity,perplexity/pplx-decider-flash-v1.2-20261016,4850276195,1
+2026-12-17,Perplexity,perplexity,perplexity/guardian-1-decider-20261216,4118343143,1
+2026-12-17,Perplexity,perplexity,perplexity/pplx-decider-flash-v1.3-20261112:free,1934042863,1
+2026-12-17,Perplexity,perplexity,perplexity/pplx-embed-v1-0.6B,1330242252,1
+2026-12-17,Perplexity,perplexity,perplexity/pplx-embed-v1-4B,395883689,1
+2026-12-17,Perplexity,perplexity,perplexity/sonar,349074755,1
+2026-12-17,Perplexity,perplexity,Others,314794361,1
+2026-12-17,Perplexity,perplexity,perplexity/pplx-embed-v2-context-0.6b-20261120,234531593,1
+2026-12-17,Reflection AI,reflection,reflection/beam-1.0-501b-a23b-20261016,17957591819,1
+2026-12-17,Reka,rekaai,rekaai/reka-flash-3,2507899,1
+2026-12-17,Reka,rekaai,rekaai/reka-edge-2603,1685820,1
+2026-12-17,Sakana AI,sakana,sakana/fugu-max-20260911,227297067,1
+2026-12-17,Sakana AI,sakana,sakana/fugu-ultra-20260615,103402784,1
+2026-12-17,Sakana AI,sakana,sakana/namazu-20260811,73664386,1
+2026-12-17,Sakana AI,sakana,sakana/fugu-ultra-v2-20260911,14363517,1
+2026-12-17,StepFun,stepfun,stepfun/step-5-20261130,4108900129,1
+2026-12-17,StepFun,stepfun,stepfun/step-3.7-flash-20260528,700309447,1
+2026-12-17,StepFun,stepfun,stepfun/stepaudio-3-tts-20261208,55353,1
 2026-12-17,StepFun,stepfun,stepfun/stepaudio-3-asr-max-20261208,0,1
-2026-12-17,Tencent,tencent,tencent/hy4-flash-20261116,5460661951,1
-2026-12-17,Tencent,tencent,tencent/hy4-20261104,528237360,1
-2026-12-17,Tencent,tencent,tencent/hy-image-v3.5-preview-20260922,2501317,1
-2026-12-17,Tencent,tencent,tencent/hy-mt2-30b-a3b-20260521,264213,1
-2026-12-17,Tencent,tencent,tencent/hy-mt2-7b-20260521,230006,1
-2026-12-17,Tencent,tencent,tencent/hy-mt2-1.8b-20260521,21616,1
-2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-2-small-20261107,2011285621,1
-2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-2-mini-20261120,460575932,1
-2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-20260715,438805,1
-2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-small-20260730,117959,1
-2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-2-mini-20261120:tee,16042,1
-2026-12-17,Upstage,upstage,upstage/solar-mini-4-5-20261125,3393037376,1
-2026-12-17,Upstage,upstage,upstage/solar-pro4-20260810,93623183,1
-2026-12-17,Upstage,upstage,upstage/solar-pro-4-contributor-20261125,118854,1
-2026-12-17,Upstage,upstage,upstage/solar-decide-20260928,109079,1
-2026-12-17,Upstage,upstage,upstage/solar-decide-flash-20261008,396,1
-2026-12-17,Writer,writer,writer/palmyra-x5-20250428,37989,1
-2026-12-17,Xiaomi,xiaomi,xiaomi/mimo-v2.6-flash-20260921,1502650291,1
-2026-12-17,Xiaomi,xiaomi,xiaomi/mimo-v2.6-pro-20260921,833853220,1
-2026-12-17,Xiaomi,xiaomi,xiaomi/mimo-v2.6-pro-ultraspeed-20260921,4720297,1
-2026-12-17,Xiaomi,xiaomi,xiaomi/mimo-v2.6-flash-mopd-20260927,4305585,1
-2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-flash-20260826,15320201112,1
-2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.4-20261202,11166030864,1
-2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-20260816,2569697013,1
-2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.2-20260616,987484239,1
-2026-12-17,Zhipu (Z.ai),z-ai,Others,72595095,1
-2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-prime-20260921,62535889,1
-2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-4.7-20251222,53799497,1
-2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-20260816:free,40734921,1
-2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5-20260211,36552573,1
-2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-flashx-20260918,27179692,1
-2026-12-17,elorian,elorian,elorian/glimpse-20261016,454596,1
-2026-12-17,fireworks,fireworks,fireworks/ember-1-20260923,3067925,1
-2026-12-17,gryphe,gryphe,gryphe/mythomax-l2-13b,563535,1
-2026-12-17,juice,juice,juice/juice-1-20261215,412752,1
-2026-12-17,morph,morph,morph/reflex-20261103,613206,1
-2026-12-17,morph,morph,morph/prism-20261205,120007,1
-2026-12-17,morph,morph,morph/morph-v3-fast,33043,1
-2026-12-17,morph,morph,morph/morph-v3-large,402,1
-2026-12-17,particle-ai,particle-ai,particle-ai/particle-1-20261027,43010064,1
-2026-12-17,perceptron,perceptron,perceptron/perceptron-mk1.5-20260925,340241,1
-2026-12-17,perceptron,perceptron,perceptron/perceptron-mk1-20260512,8051,1
-2026-12-17,recursive,recursive,recursive/flint-v1.1-20261202:free,409621974,1
-2026-12-17,relace,relace,relace/relace-search-20251208,19534,1
-2026-12-17,ricursiveai,ricursiveai,ricursiveai/ripple-65b-preview-20261104,60342,1
-2026-12-17,sao10k,sao10k,sao10k/l3-lunaris-8b,1079141,1
-2026-12-17,scaledown,scaledown,scaledown/toolcall-20261201:free,605141621,1
-2026-12-17,scaledown,scaledown,scaledown/toolcall-fast-20261215:free,233731270,1
-2026-12-17,scaledown,scaledown,scaledown/summarize-20260928,11919236,1
-2026-12-17,scaledown,scaledown,scaledown/toolcall-fast-20261215,8917788,1
-2026-12-17,scaledown,scaledown,scaledown/extract-20260928,192469,1
-2026-12-17,scaledown,scaledown,scaledown/classify-1-20260928,65377,1
-2026-12-17,thedrummer,thedrummer,thedrummer/cydonia-24b-v4.1,2618688,1
-2026-12-17,thedrummer,thedrummer,thedrummer/skyfall-36b-v2,558197,1
-2026-12-17,thedrummer,thedrummer,thedrummer/unslopnemo-12b,338083,1
-2026-12-17,typesafe,typesafe,typesafe/jev-1.14-20261014,2768907371,1
-2026-12-17,typesafe,typesafe,typesafe/jev-1.13-20260917,2756039042,1
-2026-12-17,typesafe,typesafe,typesafe/jev-1.16-20261216,44475658,1
-2026-12-17,xAI,x-ai,x-ai/grok-4.7-20260916,422182441,1
-2026-12-17,xAI,x-ai,x-ai/grok-4.5-20260708,74339087,1
-2026-12-17,xAI,x-ai,x-ai/grok-4.3-20260430,55328878,1
-2026-12-17,xAI,x-ai,x-ai/grok-4.20-20260309,21123709,1
-2026-12-17,xAI,x-ai,x-ai/grok-4.6-20260810,17266873,1
-2026-12-17,xAI,x-ai,x-ai/grok-imagine-image-2.0-20260811,2565729,1
-2026-12-17,xAI,x-ai,x-ai/grok-4.20-multi-agent-20260309,1948853,1
-2026-12-17,xAI,x-ai,x-ai/grok-voice-tts-1.0,9318,1
-2026-12-17,xAI,x-ai,x-ai/grok-imagine-video-1.5-20260719,0,1
-2026-12-17,xAI,x-ai,Others,0,1
+2026-12-17,Tencent,tencent,tencent/hy4-flash-20261116,899753011237,1
+2026-12-17,Tencent,tencent,tencent/hy4-20261104,53933816946,1
+2026-12-17,Tencent,tencent,tencent/hy-image-v3.5-preview-20260922,212808471,1
+2026-12-17,Tencent,tencent,tencent/hy-mt2-30b-a3b-20260521,36252521,1
+2026-12-17,Tencent,tencent,tencent/hy-mt2-7b-20260521,19231987,1
+2026-12-17,Tencent,tencent,tencent/hy-world-2.1-panorama-20261112,7221930,1
+2026-12-17,Tencent,tencent,tencent/hy-mt2-1.8b-20260521,1828583,1
+2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-2-small-20261107,155451660546,1
+2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-2-mini-20261120,93043653811,1
+2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-20260715,1344702462,1
+2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-small-20260730,113024839,1
+2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-2-mini-20261120:tee,83923112,1
+2026-12-17,Thinking Machines,thinkingmachines,thinkingmachines/inkling-small-20260730:batch,50,1
+2026-12-17,Upstage,upstage,upstage/solar-mini-4-5-20261125,641167098840,1
+2026-12-17,Upstage,upstage,upstage/solar-pro4-20260810,30645143954,1
+2026-12-17,Upstage,upstage,upstage/solar-decide-20260928,121710426,1
+2026-12-17,Upstage,upstage,upstage/solar-pro-4-contributor-20261125,65329976,1
+2026-12-17,Upstage,upstage,upstage/solar-decide-flash-20261008,47719334,1
+2026-12-17,Writer,writer,writer/palmyra-x5-20250428,3284781,1
+2026-12-17,Xiaomi,xiaomi,xiaomi/mimo-v2.6-flash-20260921,257968010163,1
+2026-12-17,Xiaomi,xiaomi,xiaomi/mimo-v2.6-pro-20260921,126083213300,1
+2026-12-17,Xiaomi,xiaomi,xiaomi/mimo-v2.6-flash-mopd-20260927,1484808915,1
+2026-12-17,Xiaomi,xiaomi,xiaomi/mimo-v2.6-pro-ultraspeed-20260921,1130001854,1
+2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-flash-20260826,1349477423239,1
+2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.4-20261202,1021034239063,1
+2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-20260816,357343506470,1
+2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.2-20260616,71905182699,1
+2026-12-17,Zhipu (Z.ai),z-ai,Others,14420109982,1
+2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-20260816:free,9774245748,1
+2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-flashx-20260918,5245613085,1
+2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-4.7-20251222,5021717093,1
+2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5.3-prime-20260921,4692895654,1
+2026-12-17,Zhipu (Z.ai),z-ai,z-ai/glm-5-20260211,3922040580,1
+2026-12-17,aion-labs,aion-labs,aion-labs/aion-3.5-20260923,395947504,1
+2026-12-17,aion-labs,aion-labs,aion-labs/aion-3.5-mini-20260923,377399210,1
+2026-12-17,aion-labs,aion-labs,aion-labs/aion-2.0-20260223,120370875,1
+2026-12-17,aion-labs,aion-labs,aion-labs/aion-3.0-20260707,113190605,1
+2026-12-17,aion-labs,aion-labs,aion-labs/aion-3.0-mini-20260707,55078446,1
+2026-12-17,aion-labs,aion-labs,aion-labs/aion-rp-llama-3.1-8b,2162625,1
+2026-12-17,elorian,elorian,elorian/glimpse-20261016,33122515,1
+2026-12-17,fireworks,fireworks,fireworks/ember-1-20260923,204796594,1
+2026-12-17,gryphe,gryphe,gryphe/mythomax-l2-13b,24250239,1
+2026-12-17,inference-net,inference-net,inference-net/schematron-v2-turbo-20260902,29363511,1
+2026-12-17,inference-net,inference-net,inference-net/schematron-v2-small-20260902,5901567,1
+2026-12-17,juice,juice,juice/juice-1-20261215,53829480,1
+2026-12-17,kt,kt,kt/midm-k-3.0-pro,26824133,1
+2026-12-17,moondream,moondream,moondream/parakeet-ultra-20261102,0,1
+2026-12-17,morph,morph,morph/reflex-20261103,61674369,1
+2026-12-17,morph,morph,morph/morph-v3-fast,6601184,1
+2026-12-17,morph,morph,morph/prism-20261205,3816974,1
+2026-12-17,morph,morph,morph/morph-v3-large,2885161,1
+2026-12-17,motif-technologies,motif-technologies,motif-technologies/motif-3,76837575,1
+2026-12-17,particle-ai,particle-ai,particle-ai/particle-1-20261027,7498218942,1
+2026-12-17,perceptron,perceptron,perceptron/perceptron-mk1.5-20260925,12564318,1
+2026-12-17,perceptron,perceptron,perceptron/perceptron-mk1-20260512,7195870,1
+2026-12-17,prism-ml,prism-ml,prism-ml/ternary-bonsai-2-9b-20261015,11681180,1
+2026-12-17,prism-ml,prism-ml,prism-ml/ternary-bonsai-2-27b-20260918,9778204,1
+2026-12-17,radixark,radixark,radixark/daisyrose-27b-20261120,94230075,1
+2026-12-17,recursive,recursive,recursive/flint-v1.1-20261202:free,55337205779,1
+2026-12-17,recursive,recursive,recursive/flint-v1.1-20261202,736462,1
+2026-12-17,relace,relace,relace/relace-search-20251208,680323,1
+2026-12-17,relace,relace,relace/relace-apply-3,16050,1
+2026-12-17,ricursiveai,ricursiveai,ricursiveai/ripple-65b-preview-20261104,17559481,1
+2026-12-17,sao10k,sao10k,sao10k/l3-lunaris-8b,241203533,1
+2026-12-17,scaledown,scaledown,scaledown/toolcall-20261201:free,82882029330,1
+2026-12-17,scaledown,scaledown,scaledown/toolcall-fast-20261215:free,25809334938,1
+2026-12-17,scaledown,scaledown,scaledown/summarize-20260928,1641161593,1
+2026-12-17,scaledown,scaledown,scaledown/toolcall-fast-20261215,641181490,1
+2026-12-17,scaledown,scaledown,scaledown/classify-1-20260928,124979417,1
+2026-12-17,scaledown,scaledown,scaledown/extract-20260928,54874533,1
+2026-12-17,scaledown,scaledown,scaledown/toolcall-20261201,53345,1
+2026-12-17,thedrummer,thedrummer,thedrummer/cydonia-24b-v4.1,152920918,1
+2026-12-17,thedrummer,thedrummer,thedrummer/skyfall-36b-v2,39429102,1
+2026-12-17,thedrummer,thedrummer,thedrummer/unslopnemo-12b,25276813,1
+2026-12-17,tngtech,tngtech,tngtech/deepseek-r1t2-chimera,32730926,1
+2026-12-17,typesafe,typesafe,typesafe/jev-1.13-20260917,461875697650,1
+2026-12-17,typesafe,typesafe,typesafe/jev-1.14-20261014,359346383552,1
+2026-12-17,typesafe,typesafe,typesafe/jev-1.16-20261216,143358086977,1
+2026-12-17,xAI,x-ai,x-ai/grok-4.7-20260916,25119797053,1
+2026-12-17,xAI,x-ai,x-ai/grok-4.5-20260708,8567713567,1
+2026-12-17,xAI,x-ai,x-ai/grok-4.3-20260430,5223219286,1
+2026-12-17,xAI,x-ai,x-ai/grok-4.6-20260810,3380705389,1
+2026-12-17,xAI,x-ai,x-ai/grok-4.20-20260309,2434825820,1
+2026-12-17,xAI,x-ai,x-ai/grok-imagine-image-2.0-20260811,247343227,1
+2026-12-17,xAI,x-ai,x-ai/grok-4.20-multi-agent-20260309,145730135,1
+2026-12-17,xAI,x-ai,x-ai/grok-4.7-20260916:batch,66529534,1
+2026-12-17,xAI,x-ai,x-ai/grok-voice-tts-1.0,1492221,1
+2026-12-17,xAI,x-ai,Others,743934,1
