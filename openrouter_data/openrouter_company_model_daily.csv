@@ -34689,10 +34689,10 @@ date,company,author,model,tokens,partial
 2026-12-30,Amazon,amazon,amazon/ergo-1.0-20261201:batch,977174,1
 2026-12-30,Amazon,amazon,amazon/titan-embed-text-v1-20261026,38675,1
 2026-12-30,Amazon,amazon,Others,129,1
-2026-12-30,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.1-flash-20261002,83377815,1
-2026-12-30,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-flash-20261113,30253152,1
-2026-12-30,Ant Group (inclusionAI),inclusionai,inclusionai/lingsante-3.1-air-vl-20261126,4504619,1
-2026-12-30,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-air-20261125,4274048,1
+2026-12-30,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.1-flash-20261002,95919797,1
+2026-12-30,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-flash-20261113,39198043,1
+2026-12-30,Ant Group (inclusionAI),inclusionai,inclusionai/lingsante-3.1-air-vl-20261126,5554392,1
+2026-12-30,Ant Group (inclusionAI),inclusionai,inclusionai/ling-3.2-air-20261125,4277477,1
 2026-12-30,Anthropic,anthropic,anthropic/claude-opus-5.5-20260921,128144613873,1
 2026-12-30,Anthropic,anthropic,anthropic/claude-haiku-5.5-20261007,88141405114,1
 2026-12-30,Anthropic,anthropic,anthropic/claude-opus-5.6-20261221,53003435621,1
@@ -34753,7 +34753,7 @@ date,company,author,model,tokens,partial
 2026-12-30,Google,google,google/gemini-4-hydrogen-20261112,15061002914,1
 2026-12-30,Google,google,google/gemini-4-carbon-20261110,14414740168,1
 2026-12-30,Google,google,google/gemini-3.1-flash-lite-20260507,12345827366,1
-2026-12-30,IBM,ibm-granite,ibm-granite/granite-4.2-8b-20260831,635581552,1
+2026-12-30,IBM,ibm-granite,ibm-granite/granite-4.2-8b-20260831,749540622,1
 2026-12-30,Liquid AI,liquid,liquid/d1.3-ultra-20261130,2403080496,1
 2026-12-30,Liquid AI,liquid,liquid/lfm-3-1.7b-20261106:free,2329731994,1
 2026-12-30,Liquid AI,liquid,liquid/d1.3-20261210,1890415555,1
@@ -34798,16 +34798,16 @@ date,company,author,model,tokens,partial
 2026-12-30,MiniMax,minimax,minimax/speech-2.8-turbo-20260716,9850,1
 2026-12-30,MiniMax,minimax,minimax/speech-2.8-hd-20260716,9280,1
 2026-12-30,MiniMax,minimax,Others,0,1
-2026-12-30,Mistral,mistralai,mistralai/mistral-5-flash-20261217,109607965944,1
-2026-12-30,Mistral,mistralai,mistralai/mistral-5-nano-20261217,32081435316,1
-2026-12-30,Mistral,mistralai,mistralai/mistral-nemo,12341900855,1
-2026-12-30,Mistral,mistralai,mistralai/mistral-large-4-0-20261006,1209849392,1
-2026-12-30,Mistral,mistralai,mistralai/mistral-small-2603,468833519,1
-2026-12-30,Mistral,mistralai,mistralai/mistral-small-3.2-24b-instruct-2506,335736381,1
-2026-12-30,Mistral,mistralai,Others,197473752,1
-2026-12-30,Mistral,mistralai,mistralai/mistral-embed-2312,143486175,1
-2026-12-30,Mistral,mistralai,mistralai/mistral-large-2512,125287783,1
-2026-12-30,Mistral,mistralai,mistralai/ministral-14b-2512,98285789,1
+2026-12-30,Mistral,mistralai,mistralai/mistral-5-flash-20261217,120847866233,1
+2026-12-30,Mistral,mistralai,mistralai/mistral-5-nano-20261217,35376157034,1
+2026-12-30,Mistral,mistralai,mistralai/mistral-nemo,13107718524,1
+2026-12-30,Mistral,mistralai,mistralai/mistral-large-4-0-20261006,1287471926,1
+2026-12-30,Mistral,mistralai,mistralai/mistral-small-2603,500101239,1
+2026-12-30,Mistral,mistralai,mistralai/mistral-small-3.2-24b-instruct-2506,383063453,1
+2026-12-30,Mistral,mistralai,Others,220538705,1
+2026-12-30,Mistral,mistralai,mistralai/mistral-embed-2312,145707104,1
+2026-12-30,Mistral,mistralai,mistralai/mistral-large-2512,136412039,1
+2026-12-30,Mistral,mistralai,mistralai/ministral-14b-2512,125154591,1
 2026-12-30,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023,125538941706,1
 2026-12-30,Moonshot AI,moonshotai,moonshotai/kimi-k3.2-flash-20261221,99662319809,1
 2026-12-30,Moonshot AI,moonshotai,moonshotai/kimi-k3-20260715,14318870426,1
@@ -34909,10 +34909,10 @@ date,company,author,model,tokens,partial
 2026-12-30,morph,morph,morph/prism-20261205,4147486,1
 2026-12-30,morph,morph,morph/morph-v3-fast,1270096,1
 2026-12-30,morph,morph,morph/morph-v3-large,243256,1
-2026-12-30,motif-technologies,motif-technologies,motif-technologies/motif-3,1961063,1
+2026-12-30,motif-technologies,motif-technologies,motif-technologies/motif-3,1983976,1
 2026-12-30,nex-agi,nex-agi,nex-agi/nex-ic-20261217,153836,1
-2026-12-30,particle-ai,particle-ai,particle-ai/particle-1-20261027:free,27067567754,1
-2026-12-30,particle-ai,particle-ai,particle-ai/particle-1-20261027,364333407,1
+2026-12-30,particle-ai,particle-ai,particle-ai/particle-1-20261027:free,29949675778,1
+2026-12-30,particle-ai,particle-ai,particle-ai/particle-1-20261027,382606259,1
 2026-12-30,perceptron,perceptron,perceptron/perceptron-mk1.5-20260925,379667,1
 2026-12-30,perceptron,perceptron,perceptron/perceptron-mk1-20260512,41963,1
 2026-12-30,prime-intellect,prime-intellect,prime-intellect/intellect-4-20261218,1120064324,1

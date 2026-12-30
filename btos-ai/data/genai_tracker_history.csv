@@ -8,6 +8,7 @@ GenAI_All,National,All adults - Any,Share Used GenAI Every Day Last Week,2025-11
 GenAI_All,National,All adults - Any,Share Used GenAI Every Day Last Week,2026-02-01,0.1389233863,0.007261356322,
 GenAI_All,National,All adults - Any,Share Used GenAI Every Day Last Week,2026-05-01,0.1543863183,0.007086381719,
 GenAI_All,National,All adults - Any,Share Used GenAI Every Day Last Week,2026-08-01,0.1438059076,0.006974995397,
+GenAI_All,National,All adults - Any,Share Used GenAI Every Day Last Week,2026-11-01,0.13099012,0.006519144117,
 GenAI_All,National,All adults - Any,Share Used GenAI Last Week,2024-08-01,0.36058636200000005,0.01048698732,
 GenAI_All,National,All adults - Any,Share Used GenAI Last Week,2024-11-01,0.3819923669,0.009775946771,
 GenAI_All,National,All adults - Any,Share Used GenAI Last Week,2025-02-01,0.4037903823,0.01093369571,
@@ -17,6 +18,7 @@ GenAI_All,National,All adults - Any,Share Used GenAI Last Week,2025-11-01,0.4780
 GenAI_All,National,All adults - Any,Share Used GenAI Last Week,2026-02-01,0.5043329872000001,0.01114742404,
 GenAI_All,National,All adults - Any,Share Used GenAI Last Week,2026-05-01,0.5420874249,0.01088208016,
 GenAI_All,National,All adults - Any,Share Used GenAI Last Week,2026-08-01,0.5384342236999999,0.01030019708,
+GenAI_All,National,All adults - Any,Share Used GenAI Last Week,2026-11-01,0.5386728496,0.009969560621,
 GenAI_All,National,All adults - Any,Share Using GenAI,2024-08-01,0.4461920346,0.01081540279,
 GenAI_All,National,All adults - Any,Share Using GenAI,2024-11-01,0.46336949070000005,0.009851901516,
 GenAI_All,National,All adults - Any,Share Using GenAI,2025-02-01,0.4797555285,0.01102918204,
@@ -26,6 +28,7 @@ GenAI_All,National,All adults - Any,Share Using GenAI,2025-11-01,0.560070905,0.0
 GenAI_All,National,All adults - Any,Share Using GenAI,2026-02-01,0.575648163,0.011123707830000001,
 GenAI_All,National,All adults - Any,Share Using GenAI,2026-05-01,0.617802431,0.01071449051,
 GenAI_All,National,All adults - Any,Share Using GenAI,2026-08-01,0.6080648495,0.010171202939999999,
+GenAI_All,National,All adults - Any,Share Using GenAI,2026-11-01,0.6103830423000001,0.009810880864,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Every Day Last Week,2024-08-01,0.06884756094,0.00568153012,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Every Day Last Week,2024-11-01,0.044217380320000006,0.0042116221059999995,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Every Day Last Week,2025-02-01,0.0575622554,0.005730040332,
@@ -35,6 +38,7 @@ GenAI_All,National,All adults - Non-Work,Share Used GenAI Every Day Last Week,20
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Every Day Last Week,2026-02-01,0.08329857545,0.00579186982,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Every Day Last Week,2026-05-01,0.09659274391,0.0059050816539999995,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Every Day Last Week,2026-08-01,0.09105409831,0.005944674221,
+GenAI_All,National,All adults - Non-Work,Share Used GenAI Every Day Last Week,2026-11-01,0.08181909918000001,0.0056190525189999995,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Last Week,2024-08-01,0.2865203499,0.009957863394,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Last Week,2024-11-01,0.3204731987,0.009478724659,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Last Week,2025-02-01,0.34420178020000003,0.010682462509999999,
@@ -44,6 +48,7 @@ GenAI_All,National,All adults - Non-Work,Share Used GenAI Last Week,2025-11-01,0
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Last Week,2026-02-01,0.44188127790000004,0.01095774668,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Last Week,2026-05-01,0.47919544090000005,0.01081676319,
 GenAI_All,National,All adults - Non-Work,Share Used GenAI Last Week,2026-08-01,0.4867727582,0.01028920142,
+GenAI_All,National,All adults - Non-Work,Share Used GenAI Last Week,2026-11-01,0.4797432975,0.009943014165,
 GenAI_All,National,All adults - Non-Work,Share Using GenAI,2024-08-01,0.36029872570000004,0.01056744135,
 GenAI_All,National,All adults - Non-Work,Share Using GenAI,2024-11-01,0.3928059115,0.009778827434,
 GenAI_All,National,All adults - Non-Work,Share Using GenAI,2025-02-01,0.4193577638,0.01098243881,
@@ -53,6 +58,7 @@ GenAI_All,National,All adults - Non-Work,Share Using GenAI,2025-11-01,0.49813116
 GenAI_All,National,All adults - Non-Work,Share Using GenAI,2026-02-01,0.5097827088,0.01114905703,
 GenAI_All,National,All adults - Non-Work,Share Using GenAI,2026-05-01,0.5480779605,0.01084108684,
 GenAI_All,National,All adults - Non-Work,Share Using GenAI,2026-08-01,0.5510671365,0.01026823529,
+GenAI_All,National,All adults - Non-Work,Share Using GenAI,2026-11-01,0.5465021824,0.0099296261,
 GenAI_All,National,Employed - For Work,Share Used GenAI Every Day Last Week,2024-08-01,0.1210226107,0.008433290257,
 GenAI_All,National,Employed - For Work,Share Used GenAI Every Day Last Week,2024-11-01,0.09090076442999999,0.006417751344,
 GenAI_All,National,Employed - For Work,Share Used GenAI Every Day Last Week,2025-02-01,0.10698748,0.008712141526,
@@ -62,6 +68,7 @@ GenAI_All,National,Employed - For Work,Share Used GenAI Every Day Last Week,2025
 GenAI_All,National,Employed - For Work,Share Used GenAI Every Day Last Week,2026-02-01,0.1223905785,0.0075949548079999995,
 GenAI_All,National,Employed - For Work,Share Used GenAI Every Day Last Week,2026-05-01,0.1369335283,0.00720456911,
 GenAI_All,National,Employed - For Work,Share Used GenAI Every Day Last Week,2026-08-01,0.1146918344,0.006647291894,
+GenAI_All,National,Employed - For Work,Share Used GenAI Every Day Last Week,2026-11-01,0.09689374574000001,0.005702347706000001,
 GenAI_All,National,Employed - For Work,Share Used GenAI Last Week,2024-08-01,0.2819400297,0.01096958196,
 GenAI_All,National,Employed - For Work,Share Used GenAI Last Week,2024-11-01,0.2636424676,0.010095437249999999,
 GenAI_All,National,Employed - For Work,Share Used GenAI Last Week,2025-02-01,0.2927846031,0.011569065569999998,
@@ -71,6 +78,7 @@ GenAI_All,National,Employed - For Work,Share Used GenAI Last Week,2025-11-01,0.3
 GenAI_All,National,Employed - For Work,Share Used GenAI Last Week,2026-02-01,0.3730026433,0.01150365064,
 GenAI_All,National,Employed - For Work,Share Used GenAI Last Week,2026-05-01,0.3923369721,0.01120886926,
 GenAI_All,National,Employed - For Work,Share Used GenAI Last Week,2026-08-01,0.3484420568,0.01022002579,
+GenAI_All,National,Employed - For Work,Share Used GenAI Last Week,2026-11-01,0.3236423742,0.009699596051,
 GenAI_All,National,Employed - For Work,Share Using GenAI,2024-08-01,0.3327128314,0.01161414639,
 GenAI_All,National,Employed - For Work,Share Using GenAI,2024-11-01,0.3100843899,0.01060268124,
 GenAI_All,National,Employed - For Work,Share Using GenAI,2025-02-01,0.32746580039999995,0.01193110694,
@@ -80,6 +88,7 @@ GenAI_All,National,Employed - For Work,Share Using GenAI,2025-11-01,0.4064851305
 GenAI_All,National,Employed - For Work,Share Using GenAI,2026-02-01,0.4284055037,0.01194270084,
 GenAI_All,National,Employed - For Work,Share Using GenAI,2026-05-01,0.4519931812,0.011661962029999999,
 GenAI_All,National,Employed - For Work,Share Using GenAI,2026-08-01,0.40545500250000005,0.01061180451,
+GenAI_All,National,Employed - For Work,Share Using GenAI,2026-11-01,0.38222434380000003,0.01020578905,
 GenAI_HoursShare_All,National,Employed,Share of work hours using genAI,2024-11-01,0.04104594455,0.0032146355700000003,
 GenAI_HoursShare_All,National,Employed,Share of work hours using genAI,2025-02-01,0.04680211954,0.004251440473,
 GenAI_HoursShare_All,National,Employed,Share of work hours using genAI,2025-05-01,0.04912260557,0.003853854672,
@@ -88,6 +97,7 @@ GenAI_HoursShare_All,National,Employed,Share of work hours using genAI,2025-11-0
 GenAI_HoursShare_All,National,Employed,Share of work hours using genAI,2026-02-01,0.059681858930000005,0.003593816012,
 GenAI_HoursShare_All,National,Employed,Share of work hours using genAI,2026-05-01,0.06271653677,0.003279145029,
 GenAI_HoursShare_All,National,Employed,Share of work hours using genAI,2026-08-01,0.053125175000000004,0.003123720936,
+GenAI_HoursShare_All,National,Employed,Share of work hours using genAI,2026-11-01,0.04707078005,0.002605861946,
 GenAI_HoursShare_Ind,Industry,Accommodation and Food Services,Share of work hours using genAI,2024-11-01,0.0149563875,0.005097707037,72
 GenAI_HoursShare_Ind,Industry,Accommodation and Food Services,Share of work hours using genAI,2025-02-01,0.01788368819,0.006202756411,72
 GenAI_HoursShare_Ind,Industry,Accommodation and Food Services,Share of work hours using genAI,2025-05-01,0.02010806292,0.0062401018939999995,72
@@ -96,6 +106,7 @@ GenAI_HoursShare_Ind,Industry,Accommodation and Food Services,Share of work hour
 GenAI_HoursShare_Ind,Industry,Accommodation and Food Services,Share of work hours using genAI,2026-02-01,0.03489976633,0.009634137566,72
 GenAI_HoursShare_Ind,Industry,Accommodation and Food Services,Share of work hours using genAI,2026-05-01,0.026135350289999998,0.007677737792,72
 GenAI_HoursShare_Ind,Industry,Accommodation and Food Services,Share of work hours using genAI,2026-08-01,0.027921725510000002,0.007420729563,72
+GenAI_HoursShare_Ind,Industry,Accommodation and Food Services,Share of work hours using genAI,2026-11-01,0.01695866285,0.0049877919720000006,72
 GenAI_HoursShare_Ind,Industry,Administrative and support and waste management services,Share of work hours using genAI,2024-11-01,0.019492078779999998,0.007123644805,56
 GenAI_HoursShare_Ind,Industry,Administrative and support and waste management services,Share of work hours using genAI,2025-02-01,0.041368964200000004,0.03021836377,56
 GenAI_HoursShare_Ind,Industry,Administrative and support and waste management services,Share of work hours using genAI,2025-05-01,0.026921727899999998,0.009221865472,56
@@ -104,6 +115,7 @@ GenAI_HoursShare_Ind,Industry,Administrative and support and waste management se
 GenAI_HoursShare_Ind,Industry,Administrative and support and waste management services,Share of work hours using genAI,2026-02-01,0.05319093072,0.03266842333,56
 GenAI_HoursShare_Ind,Industry,Administrative and support and waste management services,Share of work hours using genAI,2026-05-01,0.08179451146,0.02997530285,56
 GenAI_HoursShare_Ind,Industry,Administrative and support and waste management services,Share of work hours using genAI,2026-08-01,0.06965967588,0.01938855912,56
+GenAI_HoursShare_Ind,Industry,Administrative and support and waste management services,Share of work hours using genAI,2026-11-01,0.05464904039,0.01583805285,56
 GenAI_HoursShare_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of work hours using genAI,2024-11-01,0.043302489910000005,0.01578511523,11
 GenAI_HoursShare_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of work hours using genAI,2025-02-01,0.06419406336,0.03874865333,11
 GenAI_HoursShare_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of work hours using genAI,2025-05-01,0.02935795685,0.00875738697,11
@@ -112,6 +124,7 @@ GenAI_HoursShare_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Shar
 GenAI_HoursShare_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of work hours using genAI,2026-02-01,0.05524647033,0.03233495592,11
 GenAI_HoursShare_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of work hours using genAI,2026-05-01,0.05863539804,0.027439213549999997,11
 GenAI_HoursShare_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of work hours using genAI,2026-08-01,0.04575701218,0.02452098427,11
+GenAI_HoursShare_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of work hours using genAI,2026-11-01,0.01743220442,0.008689422367,11
 GenAI_HoursShare_Ind,Industry,"Arts, Entertainment, and Recreation",Share of work hours using genAI,2024-11-01,0.04516025722,0.0315682958,71
 GenAI_HoursShare_Ind,Industry,"Arts, Entertainment, and Recreation",Share of work hours using genAI,2025-02-01,0.04564571,0.01891346961,71
 GenAI_HoursShare_Ind,Industry,"Arts, Entertainment, and Recreation",Share of work hours using genAI,2025-05-01,0.07329428511,0.028864106770000002,71
@@ -120,6 +133,7 @@ GenAI_HoursShare_Ind,Industry,"Arts, Entertainment, and Recreation",Share of wor
 GenAI_HoursShare_Ind,Industry,"Arts, Entertainment, and Recreation",Share of work hours using genAI,2026-02-01,0.06829324271,0.02604720683,71
 GenAI_HoursShare_Ind,Industry,"Arts, Entertainment, and Recreation",Share of work hours using genAI,2026-05-01,0.05433280045,0.0222435049,71
 GenAI_HoursShare_Ind,Industry,"Arts, Entertainment, and Recreation",Share of work hours using genAI,2026-08-01,0.0301311609,0.01113649913,71
+GenAI_HoursShare_Ind,Industry,"Arts, Entertainment, and Recreation",Share of work hours using genAI,2026-11-01,0.0453085767,0.01639994782,71
 GenAI_HoursShare_Ind,Industry,Construction,Share of work hours using genAI,2024-11-01,0.03383071008,0.0066719842340000005,23
 GenAI_HoursShare_Ind,Industry,Construction,Share of work hours using genAI,2025-02-01,0.05893618777,0.021028671409999998,23
 GenAI_HoursShare_Ind,Industry,Construction,Share of work hours using genAI,2025-05-01,0.04451418073,0.009506813006,23
@@ -128,6 +142,7 @@ GenAI_HoursShare_Ind,Industry,Construction,Share of work hours using genAI,2025-
 GenAI_HoursShare_Ind,Industry,Construction,Share of work hours using genAI,2026-02-01,0.056958163959999995,0.010784828790000001,23
 GenAI_HoursShare_Ind,Industry,Construction,Share of work hours using genAI,2026-05-01,0.05468693575,0.009469648973,23
 GenAI_HoursShare_Ind,Industry,Construction,Share of work hours using genAI,2026-08-01,0.0425117527,0.01249801814,23
+GenAI_HoursShare_Ind,Industry,Construction,Share of work hours using genAI,2026-11-01,0.03035021617,0.005946511087000001,23
 GenAI_HoursShare_Ind,Industry,Educational Services,Share of work hours using genAI,2024-11-01,0.02295121579,0.008918291443,61
 GenAI_HoursShare_Ind,Industry,Educational Services,Share of work hours using genAI,2025-02-01,0.05742017701,0.01959405839,61
 GenAI_HoursShare_Ind,Industry,Educational Services,Share of work hours using genAI,2025-05-01,0.02571823726,0.007150705645,61
@@ -136,6 +151,7 @@ GenAI_HoursShare_Ind,Industry,Educational Services,Share of work hours using gen
 GenAI_HoursShare_Ind,Industry,Educational Services,Share of work hours using genAI,2026-02-01,0.0541886498,0.010522865349999999,61
 GenAI_HoursShare_Ind,Industry,Educational Services,Share of work hours using genAI,2026-05-01,0.04442903994,0.011719413940000001,61
 GenAI_HoursShare_Ind,Industry,Educational Services,Share of work hours using genAI,2026-08-01,0.03265374681,0.007220376781,61
+GenAI_HoursShare_Ind,Industry,Educational Services,Share of work hours using genAI,2026-11-01,0.026095988129999997,0.0050857373039999995,61
 GenAI_HoursShare_Ind,Industry,Finance and Insurance,Share of work hours using genAI,2024-11-01,0.09578301518,0.02088794634,52
 GenAI_HoursShare_Ind,Industry,Finance and Insurance,Share of work hours using genAI,2025-02-01,0.047566365480000004,0.008748471614,52
 GenAI_HoursShare_Ind,Industry,Finance and Insurance,Share of work hours using genAI,2025-05-01,0.07034220651,0.020317359939999998,52
@@ -144,6 +160,7 @@ GenAI_HoursShare_Ind,Industry,Finance and Insurance,Share of work hours using ge
 GenAI_HoursShare_Ind,Industry,Finance and Insurance,Share of work hours using genAI,2026-02-01,0.1210672058,0.023376110840000002,52
 GenAI_HoursShare_Ind,Industry,Finance and Insurance,Share of work hours using genAI,2026-05-01,0.09669450915000001,0.01350567513,52
 GenAI_HoursShare_Ind,Industry,Finance and Insurance,Share of work hours using genAI,2026-08-01,0.1091836083,0.015301654549999998,52
+GenAI_HoursShare_Ind,Industry,Finance and Insurance,Share of work hours using genAI,2026-11-01,0.09100317415999999,0.013217869319999999,52
 GenAI_HoursShare_Ind,Industry,Health Care and Social Assistance,Share of work hours using genAI,2024-11-01,0.05036055625,0.01376208208,62
 GenAI_HoursShare_Ind,Industry,Health Care and Social Assistance,Share of work hours using genAI,2025-02-01,0.03366114598,0.011135212050000001,62
 GenAI_HoursShare_Ind,Industry,Health Care and Social Assistance,Share of work hours using genAI,2025-05-01,0.02993427335,0.007500789844,62
@@ -152,6 +169,7 @@ GenAI_HoursShare_Ind,Industry,Health Care and Social Assistance,Share of work ho
 GenAI_HoursShare_Ind,Industry,Health Care and Social Assistance,Share of work hours using genAI,2026-02-01,0.051656366089999996,0.01112312544,62
 GenAI_HoursShare_Ind,Industry,Health Care and Social Assistance,Share of work hours using genAI,2026-05-01,0.036104213669999996,0.006593213075999999,62
 GenAI_HoursShare_Ind,Industry,Health Care and Social Assistance,Share of work hours using genAI,2026-08-01,0.045660100769999996,0.009252106073,62
+GenAI_HoursShare_Ind,Industry,Health Care and Social Assistance,Share of work hours using genAI,2026-11-01,0.02824756415,0.004420070947,62
 GenAI_HoursShare_Ind,Industry,Information,Share of work hours using genAI,2024-11-01,0.09339054955,0.01655290227,51
 GenAI_HoursShare_Ind,Industry,Information,Share of work hours using genAI,2025-02-01,0.11702801060000001,0.02146222793,51
 GenAI_HoursShare_Ind,Industry,Information,Share of work hours using genAI,2025-05-01,0.1049282754,0.015436794060000002,51
@@ -160,6 +178,7 @@ GenAI_HoursShare_Ind,Industry,Information,Share of work hours using genAI,2025-1
 GenAI_HoursShare_Ind,Industry,Information,Share of work hours using genAI,2026-02-01,0.1275694583,0.01782011802,51
 GenAI_HoursShare_Ind,Industry,Information,Share of work hours using genAI,2026-05-01,0.1603216592,0.01895459147,51
 GenAI_HoursShare_Ind,Industry,Information,Share of work hours using genAI,2026-08-01,0.1496207594,0.02318025515,51
+GenAI_HoursShare_Ind,Industry,Information,Share of work hours using genAI,2026-11-01,0.1251333557,0.022331719570000002,51
 GenAI_HoursShare_Ind,Industry,Management of companies and enterprises,Share of work hours using genAI,2024-11-01,0.05378040512,0.01488940606,55
 GenAI_HoursShare_Ind,Industry,Management of companies and enterprises,Share of work hours using genAI,2025-02-01,0.06520997928,0.02397931715,55
 GenAI_HoursShare_Ind,Industry,Management of companies and enterprises,Share of work hours using genAI,2025-05-01,0.06469965869,0.01838576775,55
@@ -168,6 +187,7 @@ GenAI_HoursShare_Ind,Industry,Management of companies and enterprises,Share of w
 GenAI_HoursShare_Ind,Industry,Management of companies and enterprises,Share of work hours using genAI,2026-02-01,0.09389353368,0.022550953859999997,55
 GenAI_HoursShare_Ind,Industry,Management of companies and enterprises,Share of work hours using genAI,2026-05-01,0.1573184341,0.038276081249999996,55
 GenAI_HoursShare_Ind,Industry,Management of companies and enterprises,Share of work hours using genAI,2026-08-01,0.1151679528,0.0339395389,55
+GenAI_HoursShare_Ind,Industry,Management of companies and enterprises,Share of work hours using genAI,2026-11-01,0.10670543560000001,0.03316889754,55
 GenAI_HoursShare_Ind,Industry,Manufacturing,Share of work hours using genAI,2024-11-01,0.03124931875,0.007526253521,31
 GenAI_HoursShare_Ind,Industry,Manufacturing,Share of work hours using genAI,2025-02-01,0.03490689658,0.006596219431,31
 GenAI_HoursShare_Ind,Industry,Manufacturing,Share of work hours using genAI,2025-05-01,0.0621520455,0.01294167546,31
@@ -176,6 +196,7 @@ GenAI_HoursShare_Ind,Industry,Manufacturing,Share of work hours using genAI,2025
 GenAI_HoursShare_Ind,Industry,Manufacturing,Share of work hours using genAI,2026-02-01,0.044550840650000006,0.008003514169,31
 GenAI_HoursShare_Ind,Industry,Manufacturing,Share of work hours using genAI,2026-05-01,0.06734302041000001,0.010209741299999998,31
 GenAI_HoursShare_Ind,Industry,Manufacturing,Share of work hours using genAI,2026-08-01,0.0439337959,0.007547635142,31
+GenAI_HoursShare_Ind,Industry,Manufacturing,Share of work hours using genAI,2026-11-01,0.05963284937,0.012041438339999998,31
 GenAI_HoursShare_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of work hours using genAI,2024-11-01,0.021520984950000002,0.008427685022,21
 GenAI_HoursShare_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of work hours using genAI,2025-02-01,0.027406487410000003,0.02605366907,21
 GenAI_HoursShare_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of work hours using genAI,2025-05-01,0.03150704931,0.02155451897,21
@@ -184,6 +205,7 @@ GenAI_HoursShare_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Sh
 GenAI_HoursShare_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of work hours using genAI,2026-02-01,0.008314029729,0.004799931522,21
 GenAI_HoursShare_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of work hours using genAI,2026-05-01,0.03807384911,0.02410381105,21
 GenAI_HoursShare_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of work hours using genAI,2026-08-01,0.0354843247,0.01875108951,21
+GenAI_HoursShare_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of work hours using genAI,2026-11-01,0.02506603333,0.01300853966,21
 GenAI_HoursShare_Ind,Industry,"Other Services, Except Public Administration",Share of work hours using genAI,2024-11-01,0.01546614205,0.003704048289,81
 GenAI_HoursShare_Ind,Industry,"Other Services, Except Public Administration",Share of work hours using genAI,2025-02-01,0.044842890510000004,0.019691116289999998,81
 GenAI_HoursShare_Ind,Industry,"Other Services, Except Public Administration",Share of work hours using genAI,2025-05-01,0.05604274999,0.02064326001,81
@@ -192,6 +214,7 @@ GenAI_HoursShare_Ind,Industry,"Other Services, Except Public Administration",Sha
 GenAI_HoursShare_Ind,Industry,"Other Services, Except Public Administration",Share of work hours using genAI,2026-02-01,0.03787529728,0.0102656567,81
 GenAI_HoursShare_Ind,Industry,"Other Services, Except Public Administration",Share of work hours using genAI,2026-05-01,0.03850321032,0.010627732059999999,81
 GenAI_HoursShare_Ind,Industry,"Other Services, Except Public Administration",Share of work hours using genAI,2026-08-01,0.03593217965,0.007397717757,81
+GenAI_HoursShare_Ind,Industry,"Other Services, Except Public Administration",Share of work hours using genAI,2026-11-01,0.05666851247,0.01430641585,81
 GenAI_HoursShare_Ind,Industry,"Professional, Scientific, and Technical Services",Share of work hours using genAI,2024-11-01,0.06706105798,0.01524174159,54
 GenAI_HoursShare_Ind,Industry,"Professional, Scientific, and Technical Services",Share of work hours using genAI,2025-02-01,0.06698462578,0.014047798359999999,54
 GenAI_HoursShare_Ind,Industry,"Professional, Scientific, and Technical Services",Share of work hours using genAI,2025-05-01,0.1096992959,0.02656287386,54
@@ -200,6 +223,7 @@ GenAI_HoursShare_Ind,Industry,"Professional, Scientific, and Technical Services"
 GenAI_HoursShare_Ind,Industry,"Professional, Scientific, and Technical Services",Share of work hours using genAI,2026-02-01,0.1023277452,0.01144104048,54
 GenAI_HoursShare_Ind,Industry,"Professional, Scientific, and Technical Services",Share of work hours using genAI,2026-05-01,0.11359728150000001,0.01356185995,54
 GenAI_HoursShare_Ind,Industry,"Professional, Scientific, and Technical Services",Share of work hours using genAI,2026-08-01,0.10234188,0.01373260489,54
+GenAI_HoursShare_Ind,Industry,"Professional, Scientific, and Technical Services",Share of work hours using genAI,2026-11-01,0.09717814145,0.01392714305,54
 GenAI_HoursShare_Ind,Industry,Public Administration,Share of work hours using genAI,2024-11-01,0.01369545979,0.006372286169,92
 GenAI_HoursShare_Ind,Industry,Public Administration,Share of work hours using genAI,2025-02-01,0.009662126907000001,0.0051817042479999995,92
 GenAI_HoursShare_Ind,Industry,Public Administration,Share of work hours using genAI,2025-05-01,0.006093892615999999,0.003223809151,92
@@ -208,6 +232,7 @@ GenAI_HoursShare_Ind,Industry,Public Administration,Share of work hours using ge
 GenAI_HoursShare_Ind,Industry,Public Administration,Share of work hours using genAI,2026-02-01,0.03935915474,0.023519348739999998,92
 GenAI_HoursShare_Ind,Industry,Public Administration,Share of work hours using genAI,2026-05-01,0.01458685495,0.007053807832,92
 GenAI_HoursShare_Ind,Industry,Public Administration,Share of work hours using genAI,2026-08-01,0.035782832550000004,0.02243630616,92
+GenAI_HoursShare_Ind,Industry,Public Administration,Share of work hours using genAI,2026-11-01,0.04664120245,0.01374379256,92
 GenAI_HoursShare_Ind,Industry,Real Estate and Rental and Leasing,Share of work hours using genAI,2024-11-01,0.032085665470000004,0.013561033259999999,53
 GenAI_HoursShare_Ind,Industry,Real Estate and Rental and Leasing,Share of work hours using genAI,2025-02-01,0.049019106289999996,0.01705201613,53
 GenAI_HoursShare_Ind,Industry,Real Estate and Rental and Leasing,Share of work hours using genAI,2025-05-01,0.03334126725,0.01076415545,53
@@ -216,6 +241,7 @@ GenAI_HoursShare_Ind,Industry,Real Estate and Rental and Leasing,Share of work h
 GenAI_HoursShare_Ind,Industry,Real Estate and Rental and Leasing,Share of work hours using genAI,2026-02-01,0.07153010166,0.0260150266,53
 GenAI_HoursShare_Ind,Industry,Real Estate and Rental and Leasing,Share of work hours using genAI,2026-05-01,0.1177753984,0.04629362994,53
 GenAI_HoursShare_Ind,Industry,Real Estate and Rental and Leasing,Share of work hours using genAI,2026-08-01,0.06020694669,0.02231246372,53
+GenAI_HoursShare_Ind,Industry,Real Estate and Rental and Leasing,Share of work hours using genAI,2026-11-01,0.03162931225,0.0101435723,53
 GenAI_HoursShare_Ind,Industry,Retail Trade,Share of work hours using genAI,2024-11-01,0.03986747496,0.010116699819999998,44
 GenAI_HoursShare_Ind,Industry,Retail Trade,Share of work hours using genAI,2025-02-01,0.05998000922,0.01614413981,44
 GenAI_HoursShare_Ind,Industry,Retail Trade,Share of work hours using genAI,2025-05-01,0.04820743318,0.01690624916,44
@@ -224,6 +250,7 @@ GenAI_HoursShare_Ind,Industry,Retail Trade,Share of work hours using genAI,2025-
 GenAI_HoursShare_Ind,Industry,Retail Trade,Share of work hours using genAI,2026-02-01,0.04490775759,0.009600542705,44
 GenAI_HoursShare_Ind,Industry,Retail Trade,Share of work hours using genAI,2026-05-01,0.05843523098,0.010622100910000001,44
 GenAI_HoursShare_Ind,Industry,Retail Trade,Share of work hours using genAI,2026-08-01,0.03950727293,0.009299532463,44
+GenAI_HoursShare_Ind,Industry,Retail Trade,Share of work hours using genAI,2026-11-01,0.045113694210000006,0.009050737276,44
 GenAI_HoursShare_Ind,Industry,Transportation and Warehousing,Share of work hours using genAI,2024-11-01,0.02319458965,0.007879337359,48
 GenAI_HoursShare_Ind,Industry,Transportation and Warehousing,Share of work hours using genAI,2025-02-01,0.01666504978,0.007274767889,48
 GenAI_HoursShare_Ind,Industry,Transportation and Warehousing,Share of work hours using genAI,2025-05-01,0.01753355215,0.006109627355,48
@@ -232,6 +259,7 @@ GenAI_HoursShare_Ind,Industry,Transportation and Warehousing,Share of work hours
 GenAI_HoursShare_Ind,Industry,Transportation and Warehousing,Share of work hours using genAI,2026-02-01,0.03611670008,0.01611830474,48
 GenAI_HoursShare_Ind,Industry,Transportation and Warehousing,Share of work hours using genAI,2026-05-01,0.03141244355,0.01016526971,48
 GenAI_HoursShare_Ind,Industry,Transportation and Warehousing,Share of work hours using genAI,2026-08-01,0.03532664109,0.01073083375,48
+GenAI_HoursShare_Ind,Industry,Transportation and Warehousing,Share of work hours using genAI,2026-11-01,0.039195968739999996,0.009743607292999999,48
 GenAI_HoursShare_Ind,Industry,Utilities,Share of work hours using genAI,2024-11-01,0.04005563584,0.02301698332,22
 GenAI_HoursShare_Ind,Industry,Utilities,Share of work hours using genAI,2025-02-01,0.008673668609,0.002140889552,22
 GenAI_HoursShare_Ind,Industry,Utilities,Share of work hours using genAI,2025-05-01,0.05244200621,0.02693287858,22
@@ -240,6 +268,7 @@ GenAI_HoursShare_Ind,Industry,Utilities,Share of work hours using genAI,2025-11-
 GenAI_HoursShare_Ind,Industry,Utilities,Share of work hours using genAI,2026-02-01,0.02037105173,0.006436000648,22
 GenAI_HoursShare_Ind,Industry,Utilities,Share of work hours using genAI,2026-05-01,0.01760201553,0.005766971931,22
 GenAI_HoursShare_Ind,Industry,Utilities,Share of work hours using genAI,2026-08-01,0.054339562529999996,0.02064023489,22
+GenAI_HoursShare_Ind,Industry,Utilities,Share of work hours using genAI,2026-11-01,0.02482292397,0.01179247848,22
 GenAI_HoursShare_Ind,Industry,Wholesale Trade,Share of work hours using genAI,2024-11-01,0.05997792933999999,0.04153722522,42
 GenAI_HoursShare_Ind,Industry,Wholesale Trade,Share of work hours using genAI,2025-02-01,0.048252169250000004,0.02185902704,42
 GenAI_HoursShare_Ind,Industry,Wholesale Trade,Share of work hours using genAI,2025-05-01,0.01940914267,0.008591332985,42
@@ -248,6 +277,7 @@ GenAI_HoursShare_Ind,Industry,Wholesale Trade,Share of work hours using genAI,20
 GenAI_HoursShare_Ind,Industry,Wholesale Trade,Share of work hours using genAI,2026-02-01,0.017984298279999998,0.007411154523,42
 GenAI_HoursShare_Ind,Industry,Wholesale Trade,Share of work hours using genAI,2026-05-01,0.05590165732,0.01749153107,42
 GenAI_HoursShare_Ind,Industry,Wholesale Trade,Share of work hours using genAI,2026-08-01,0.04743185645,0.02097554439,42
+GenAI_HoursShare_Ind,Industry,Wholesale Trade,Share of work hours using genAI,2026-11-01,0.0297147574,0.009778310077,42
 GenAI_HoursShare_Occ,Occupation,Architecture and Engineering Occupations,Share of work hours using genAI,2024-11-01,0.04118305479,0.01651969881,
 GenAI_HoursShare_Occ,Occupation,Architecture and Engineering Occupations,Share of work hours using genAI,2025-02-01,0.0314120002,0.0112113634,
 GenAI_HoursShare_Occ,Occupation,Architecture and Engineering Occupations,Share of work hours using genAI,2025-05-01,0.03723017558,0.011784236640000001,
@@ -256,6 +286,7 @@ GenAI_HoursShare_Occ,Occupation,Architecture and Engineering Occupations,Share o
 GenAI_HoursShare_Occ,Occupation,Architecture and Engineering Occupations,Share of work hours using genAI,2026-02-01,0.07245920683,0.022016044090000002,
 GenAI_HoursShare_Occ,Occupation,Architecture and Engineering Occupations,Share of work hours using genAI,2026-05-01,0.05634866261,0.01322681203,
 GenAI_HoursShare_Occ,Occupation,Architecture and Engineering Occupations,Share of work hours using genAI,2026-08-01,0.07736921083000001,0.025495749449999997,
+GenAI_HoursShare_Occ,Occupation,Architecture and Engineering Occupations,Share of work hours using genAI,2026-11-01,0.060171135710000004,0.01614058907,
 GenAI_HoursShare_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of work hours using genAI,2024-11-01,0.08480163298000001,0.039254747810000004,
 GenAI_HoursShare_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of work hours using genAI,2025-02-01,0.07068495483000001,0.01559603699,
 GenAI_HoursShare_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of work hours using genAI,2025-05-01,0.1047400691,0.02324165201,
@@ -264,6 +295,7 @@ GenAI_HoursShare_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media 
 GenAI_HoursShare_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of work hours using genAI,2026-02-01,0.08813710387000001,0.022302307730000002,
 GenAI_HoursShare_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of work hours using genAI,2026-05-01,0.06644294378,0.01458341427,
 GenAI_HoursShare_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of work hours using genAI,2026-08-01,0.0482001209,0.012608983629999999,
+GenAI_HoursShare_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of work hours using genAI,2026-11-01,0.08347213216,0.0184463526,
 GenAI_HoursShare_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of work hours using genAI,2024-11-01,0.009452433002,0.004258839728,
 GenAI_HoursShare_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of work hours using genAI,2025-02-01,0.05209939006,0.04905109787,
 GenAI_HoursShare_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of work hours using genAI,2025-05-01,0.0077312437590000005,0.005044377639999999,
@@ -272,6 +304,7 @@ GenAI_HoursShare_Occ,Occupation,Building and Grounds Cleaning and Maintenance Oc
 GenAI_HoursShare_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of work hours using genAI,2026-02-01,0.0120421484,0.008050058361,
 GenAI_HoursShare_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of work hours using genAI,2026-05-01,0.007684950116,0.003512172342,
 GenAI_HoursShare_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of work hours using genAI,2026-08-01,0.005871177761000001,0.003323263394,
+GenAI_HoursShare_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of work hours using genAI,2026-11-01,0.006877143996,0.002641577906,
 GenAI_HoursShare_Occ,Occupation,Business and Financial Operations Occupations,Share of work hours using genAI,2024-11-01,0.04740681383,0.01485895777,
 GenAI_HoursShare_Occ,Occupation,Business and Financial Operations Occupations,Share of work hours using genAI,2025-02-01,0.0242411149,0.005082939400000001,
 GenAI_HoursShare_Occ,Occupation,Business and Financial Operations Occupations,Share of work hours using genAI,2025-05-01,0.052454296500000004,0.013925350270000001,
@@ -280,6 +313,7 @@ GenAI_HoursShare_Occ,Occupation,Business and Financial Operations Occupations,Sh
 GenAI_HoursShare_Occ,Occupation,Business and Financial Operations Occupations,Share of work hours using genAI,2026-02-01,0.09207179707,0.014143561039999999,
 GenAI_HoursShare_Occ,Occupation,Business and Financial Operations Occupations,Share of work hours using genAI,2026-05-01,0.08400262936000001,0.01274595047,
 GenAI_HoursShare_Occ,Occupation,Business and Financial Operations Occupations,Share of work hours using genAI,2026-08-01,0.08191588873000001,0.01180427088,
+GenAI_HoursShare_Occ,Occupation,Business and Financial Operations Occupations,Share of work hours using genAI,2026-11-01,0.08062768711,0.0121681147,
 GenAI_HoursShare_Occ,Occupation,Community and Social Service Occupations,Share of work hours using genAI,2024-11-01,0.023560838020000002,0.006538425887,
 GenAI_HoursShare_Occ,Occupation,Community and Social Service Occupations,Share of work hours using genAI,2025-02-01,0.02281754779,0.009375418559,
 GenAI_HoursShare_Occ,Occupation,Community and Social Service Occupations,Share of work hours using genAI,2025-05-01,0.06878519511999999,0.04286376064,
@@ -288,6 +322,7 @@ GenAI_HoursShare_Occ,Occupation,Community and Social Service Occupations,Share o
 GenAI_HoursShare_Occ,Occupation,Community and Social Service Occupations,Share of work hours using genAI,2026-02-01,0.110521452,0.03684515392,
 GenAI_HoursShare_Occ,Occupation,Community and Social Service Occupations,Share of work hours using genAI,2026-05-01,0.045537524749999995,0.013309076230000001,
 GenAI_HoursShare_Occ,Occupation,Community and Social Service Occupations,Share of work hours using genAI,2026-08-01,0.03644468561,0.012881767209999999,
+GenAI_HoursShare_Occ,Occupation,Community and Social Service Occupations,Share of work hours using genAI,2026-11-01,0.0638727774,0.02124616598,
 GenAI_HoursShare_Occ,Occupation,Computer and mathematical occupations,Share of work hours using genAI,2024-11-01,0.09178342067,0.01548720849,
 GenAI_HoursShare_Occ,Occupation,Computer and mathematical occupations,Share of work hours using genAI,2025-02-01,0.09633714658,0.01964928784,
 GenAI_HoursShare_Occ,Occupation,Computer and mathematical occupations,Share of work hours using genAI,2025-05-01,0.1191512478,0.02040057108,
@@ -296,6 +331,7 @@ GenAI_HoursShare_Occ,Occupation,Computer and mathematical occupations,Share of w
 GenAI_HoursShare_Occ,Occupation,Computer and mathematical occupations,Share of work hours using genAI,2026-02-01,0.1117295915,0.01413707536,
 GenAI_HoursShare_Occ,Occupation,Computer and mathematical occupations,Share of work hours using genAI,2026-05-01,0.1513627052,0.01531862437,
 GenAI_HoursShare_Occ,Occupation,Computer and mathematical occupations,Share of work hours using genAI,2026-08-01,0.11568178180000001,0.0151218896,
+GenAI_HoursShare_Occ,Occupation,Computer and mathematical occupations,Share of work hours using genAI,2026-11-01,0.15070438590000002,0.0195553913,
 GenAI_HoursShare_Occ,Occupation,Construction and Extraction Occupations,Share of work hours using genAI,2024-11-01,0.02531729409,0.009936660779,
 GenAI_HoursShare_Occ,Occupation,Construction and Extraction Occupations,Share of work hours using genAI,2025-02-01,0.04617584967,0.026369014979999997,
 GenAI_HoursShare_Occ,Occupation,Construction and Extraction Occupations,Share of work hours using genAI,2025-05-01,0.03328491964,0.012548099640000001,
@@ -304,6 +340,7 @@ GenAI_HoursShare_Occ,Occupation,Construction and Extraction Occupations,Share of
 GenAI_HoursShare_Occ,Occupation,Construction and Extraction Occupations,Share of work hours using genAI,2026-02-01,0.02294704561,0.008486352814,
 GenAI_HoursShare_Occ,Occupation,Construction and Extraction Occupations,Share of work hours using genAI,2026-05-01,0.03560686196,0.01094149815,
 GenAI_HoursShare_Occ,Occupation,Construction and Extraction Occupations,Share of work hours using genAI,2026-08-01,0.04011215618,0.021715605149999997,
+GenAI_HoursShare_Occ,Occupation,Construction and Extraction Occupations,Share of work hours using genAI,2026-11-01,0.029652476,0.009338389637999999,
 GenAI_HoursShare_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of work hours using genAI,2024-11-01,0.03812891488,0.01305255461,
 GenAI_HoursShare_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of work hours using genAI,2025-02-01,0.06517359938,0.02600601808,
 GenAI_HoursShare_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of work hours using genAI,2025-05-01,0.02848564379,0.006441523922,
@@ -312,6 +349,7 @@ GenAI_HoursShare_Occ,Occupation,"Educational Instruction, and Library Occupation
 GenAI_HoursShare_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of work hours using genAI,2026-02-01,0.05242716131,0.009613990291,
 GenAI_HoursShare_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of work hours using genAI,2026-05-01,0.05149775373,0.01383219418,
 GenAI_HoursShare_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of work hours using genAI,2026-08-01,0.043177623379999995,0.0104156158,
+GenAI_HoursShare_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of work hours using genAI,2026-11-01,0.024891155180000003,0.0040717657870000005,
 GenAI_HoursShare_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of work hours using genAI,2024-11-01,0.01950796737,0.008017616317000001,
 GenAI_HoursShare_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of work hours using genAI,2025-02-01,0.01059856838,0.004803531049,
 GenAI_HoursShare_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of work hours using genAI,2025-05-01,0.1290718551,0.1046076012,
@@ -320,6 +358,7 @@ GenAI_HoursShare_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Sha
 GenAI_HoursShare_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of work hours using genAI,2026-02-01,0.013731164890000001,0.008052388762,
 GenAI_HoursShare_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of work hours using genAI,2026-05-01,0.04854237565,0.040580566869999994,
 GenAI_HoursShare_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of work hours using genAI,2026-08-01,0.05215527453,0.03503293682,
+GenAI_HoursShare_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of work hours using genAI,2026-11-01,0.02010945384,0.013255651989999999,
 GenAI_HoursShare_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of work hours using genAI,2024-11-01,0.01261458406,0.008419527385999999,
 GenAI_HoursShare_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of work hours using genAI,2025-02-01,0.012737853649999999,0.005707432602,
 GenAI_HoursShare_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of work hours using genAI,2025-05-01,0.01674261982,0.0066580226360000005,
@@ -328,6 +367,7 @@ GenAI_HoursShare_Occ,Occupation,Food Preparation and Serving Related Occupations
 GenAI_HoursShare_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of work hours using genAI,2026-02-01,0.03994807912,0.01553667318,
 GenAI_HoursShare_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of work hours using genAI,2026-05-01,0.03200021976,0.0138411076,
 GenAI_HoursShare_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of work hours using genAI,2026-08-01,0.022651813559999998,0.009437643717999999,
+GenAI_HoursShare_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of work hours using genAI,2026-11-01,0.01010760616,0.0034420184380000002,
 GenAI_HoursShare_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of work hours using genAI,2024-11-01,0.08835246059999999,0.02453562669,
 GenAI_HoursShare_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of work hours using genAI,2025-02-01,0.03726925858,0.01346461788,
 GenAI_HoursShare_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of work hours using genAI,2025-05-01,0.03401283302,0.01125761396,
@@ -336,6 +376,7 @@ GenAI_HoursShare_Occ,Occupation,Healthcare Practitioners and Technical Occupatio
 GenAI_HoursShare_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of work hours using genAI,2026-02-01,0.08289843658000001,0.025028485,
 GenAI_HoursShare_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of work hours using genAI,2026-05-01,0.03839569968,0.009982456088,
 GenAI_HoursShare_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of work hours using genAI,2026-08-01,0.03633357595,0.009858228589,
+GenAI_HoursShare_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of work hours using genAI,2026-11-01,0.02707458258,0.006619228304,
 GenAI_HoursShare_Occ,Occupation,Healthcare Support Occupations,Share of work hours using genAI,2024-11-01,0.009953920269,0.004705186159,
 GenAI_HoursShare_Occ,Occupation,Healthcare Support Occupations,Share of work hours using genAI,2025-02-01,0.04828953513,0.02894132704,
 GenAI_HoursShare_Occ,Occupation,Healthcare Support Occupations,Share of work hours using genAI,2025-05-01,0.032341965880000004,0.012772645650000001,
@@ -344,6 +385,7 @@ GenAI_HoursShare_Occ,Occupation,Healthcare Support Occupations,Share of work hou
 GenAI_HoursShare_Occ,Occupation,Healthcare Support Occupations,Share of work hours using genAI,2026-02-01,0.01729994647,0.0061420161120000006,
 GenAI_HoursShare_Occ,Occupation,Healthcare Support Occupations,Share of work hours using genAI,2026-05-01,0.03933589828,0.01380480651,
 GenAI_HoursShare_Occ,Occupation,Healthcare Support Occupations,Share of work hours using genAI,2026-08-01,0.06005204879,0.025183774859999997,
+GenAI_HoursShare_Occ,Occupation,Healthcare Support Occupations,Share of work hours using genAI,2026-11-01,0.01534214168,0.006419064417,
 GenAI_HoursShare_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of work hours using genAI,2024-11-01,0.05430529426,0.02097960837,
 GenAI_HoursShare_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of work hours using genAI,2025-02-01,0.03161391744,0.013232233840000001,
 GenAI_HoursShare_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of work hours using genAI,2025-05-01,0.043398252490000004,0.01957970493,
@@ -352,6 +394,7 @@ GenAI_HoursShare_Occ,Occupation,"Installation, Maintenance, and Repair Occupatio
 GenAI_HoursShare_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of work hours using genAI,2026-02-01,0.04733503909,0.01789281374,
 GenAI_HoursShare_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of work hours using genAI,2026-05-01,0.04169984913,0.016829078,
 GenAI_HoursShare_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of work hours using genAI,2026-08-01,0.01387573684,0.004928614248,
+GenAI_HoursShare_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of work hours using genAI,2026-11-01,0.05444827948,0.023499015220000002,
 GenAI_HoursShare_Occ,Occupation,Legal Occupations,Share of work hours using genAI,2024-11-01,0.005627307605,0.002973398676,
 GenAI_HoursShare_Occ,Occupation,Legal Occupations,Share of work hours using genAI,2025-02-01,0.07216600069,0.029524953,
 GenAI_HoursShare_Occ,Occupation,Legal Occupations,Share of work hours using genAI,2025-05-01,0.1232934636,0.06166335267,
@@ -360,6 +403,7 @@ GenAI_HoursShare_Occ,Occupation,Legal Occupations,Share of work hours using genA
 GenAI_HoursShare_Occ,Occupation,Legal Occupations,Share of work hours using genAI,2026-02-01,0.04549686881000001,0.02144304921,
 GenAI_HoursShare_Occ,Occupation,Legal Occupations,Share of work hours using genAI,2026-05-01,0.05147264892,0.017403327570000002,
 GenAI_HoursShare_Occ,Occupation,Legal Occupations,Share of work hours using genAI,2026-08-01,0.04611483843,0.02521097465,
+GenAI_HoursShare_Occ,Occupation,Legal Occupations,Share of work hours using genAI,2026-11-01,0.025225629129999996,0.0110074373,
 GenAI_HoursShare_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of work hours using genAI,2024-11-01,0.03140532419,0.01658184887,
 GenAI_HoursShare_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of work hours using genAI,2025-02-01,0.01341989616,0.004570295221,
 GenAI_HoursShare_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of work hours using genAI,2025-05-01,0.03866514774,0.01575503354,
@@ -368,6 +412,7 @@ GenAI_HoursShare_Occ,Occupation,"Life, Physical, and Social Science Occupations"
 GenAI_HoursShare_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of work hours using genAI,2026-02-01,0.1070150205,0.0516688775,
 GenAI_HoursShare_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of work hours using genAI,2026-05-01,0.10093145140000001,0.040450464869999994,
 GenAI_HoursShare_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of work hours using genAI,2026-08-01,0.0883932545,0.03500190017,
+GenAI_HoursShare_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of work hours using genAI,2026-11-01,0.09300085123,0.03650855277,
 GenAI_HoursShare_Occ,Occupation,Management Occupations,Share of work hours using genAI,2024-11-01,0.06994677842,0.00806446893,
 GenAI_HoursShare_Occ,Occupation,Management Occupations,Share of work hours using genAI,2025-02-01,0.08301639006,0.009433161366,
 GenAI_HoursShare_Occ,Occupation,Management Occupations,Share of work hours using genAI,2025-05-01,0.07687253967,0.008146256466,
@@ -376,6 +421,7 @@ GenAI_HoursShare_Occ,Occupation,Management Occupations,Share of work hours using
 GenAI_HoursShare_Occ,Occupation,Management Occupations,Share of work hours using genAI,2026-02-01,0.10521965679999999,0.008932728449,
 GenAI_HoursShare_Occ,Occupation,Management Occupations,Share of work hours using genAI,2026-05-01,0.12522956300000002,0.01088928377,
 GenAI_HoursShare_Occ,Occupation,Management Occupations,Share of work hours using genAI,2026-08-01,0.09637970311,0.008417764559,
+GenAI_HoursShare_Occ,Occupation,Management Occupations,Share of work hours using genAI,2026-11-01,0.06810271875,0.007034131319,
 GenAI_HoursShare_Occ,Occupation,Office and Administrative Support Occupations,Share of work hours using genAI,2024-11-01,0.02797779502,0.00714132166,
 GenAI_HoursShare_Occ,Occupation,Office and Administrative Support Occupations,Share of work hours using genAI,2025-02-01,0.02195169656,0.005195259444,
 GenAI_HoursShare_Occ,Occupation,Office and Administrative Support Occupations,Share of work hours using genAI,2025-05-01,0.0673970686,0.021374975520000002,
@@ -384,6 +430,7 @@ GenAI_HoursShare_Occ,Occupation,Office and Administrative Support Occupations,Sh
 GenAI_HoursShare_Occ,Occupation,Office and Administrative Support Occupations,Share of work hours using genAI,2026-02-01,0.03704436626,0.008320210411,
 GenAI_HoursShare_Occ,Occupation,Office and Administrative Support Occupations,Share of work hours using genAI,2026-05-01,0.05232127174,0.011238015779999999,
 GenAI_HoursShare_Occ,Occupation,Office and Administrative Support Occupations,Share of work hours using genAI,2026-08-01,0.049224878890000004,0.009380969225,
+GenAI_HoursShare_Occ,Occupation,Office and Administrative Support Occupations,Share of work hours using genAI,2026-11-01,0.040020559059999995,0.008231585973,
 GenAI_HoursShare_Occ,Occupation,Personal Care and Service Occupations,Share of work hours using genAI,2024-11-01,0.005734407824999999,0.002362981369,
 GenAI_HoursShare_Occ,Occupation,Personal Care and Service Occupations,Share of work hours using genAI,2025-02-01,0.10588185470000001,0.06271412104,
 GenAI_HoursShare_Occ,Occupation,Personal Care and Service Occupations,Share of work hours using genAI,2025-05-01,0.004902593017,0.0029383635819999997,
@@ -392,6 +439,7 @@ GenAI_HoursShare_Occ,Occupation,Personal Care and Service Occupations,Share of w
 GenAI_HoursShare_Occ,Occupation,Personal Care and Service Occupations,Share of work hours using genAI,2026-02-01,0.03096141116,0.01230682754,
 GenAI_HoursShare_Occ,Occupation,Personal Care and Service Occupations,Share of work hours using genAI,2026-05-01,0.01902689779,0.01448416046,
 GenAI_HoursShare_Occ,Occupation,Personal Care and Service Occupations,Share of work hours using genAI,2026-08-01,0.01621395905,0.006534982517,
+GenAI_HoursShare_Occ,Occupation,Personal Care and Service Occupations,Share of work hours using genAI,2026-11-01,0.023353172199999998,0.01131689977,
 GenAI_HoursShare_Occ,Occupation,Production Occupations,Share of work hours using genAI,2024-11-01,0.01925769683,0.006003601799,
 GenAI_HoursShare_Occ,Occupation,Production Occupations,Share of work hours using genAI,2025-02-01,0.03046788823,0.01102204054,
 GenAI_HoursShare_Occ,Occupation,Production Occupations,Share of work hours using genAI,2025-05-01,0.03208543588,0.01089256963,
@@ -400,6 +448,7 @@ GenAI_HoursShare_Occ,Occupation,Production Occupations,Share of work hours using
 GenAI_HoursShare_Occ,Occupation,Production Occupations,Share of work hours using genAI,2026-02-01,0.03920141355,0.010288863740000001,
 GenAI_HoursShare_Occ,Occupation,Production Occupations,Share of work hours using genAI,2026-05-01,0.04550941925,0.011574543610000002,
 GenAI_HoursShare_Occ,Occupation,Production Occupations,Share of work hours using genAI,2026-08-01,0.02819902367,0.008413716581,
+GenAI_HoursShare_Occ,Occupation,Production Occupations,Share of work hours using genAI,2026-11-01,0.02929184466,0.013312055540000001,
 GenAI_HoursShare_Occ,Occupation,Protective Service Occupations,Share of work hours using genAI,2024-11-01,0.007856834563,0.006537708143999999,
 GenAI_HoursShare_Occ,Occupation,Protective Service Occupations,Share of work hours using genAI,2025-02-01,0.001484386067,0.0010778450909999999,
 GenAI_HoursShare_Occ,Occupation,Protective Service Occupations,Share of work hours using genAI,2025-05-01,0.0059208288440000005,0.0053076373070000005,
@@ -408,6 +457,7 @@ GenAI_HoursShare_Occ,Occupation,Protective Service Occupations,Share of work hou
 GenAI_HoursShare_Occ,Occupation,Protective Service Occupations,Share of work hours using genAI,2026-02-01,0.0100434123,0.008259072708,
 GenAI_HoursShare_Occ,Occupation,Protective Service Occupations,Share of work hours using genAI,2026-05-01,0.012475822210000001,0.009306176733,
 GenAI_HoursShare_Occ,Occupation,Protective Service Occupations,Share of work hours using genAI,2026-08-01,0.0031681778820000003,0.0018208189150000001,
+GenAI_HoursShare_Occ,Occupation,Protective Service Occupations,Share of work hours using genAI,2026-11-01,0.003327125682,0.002014281535,
 GenAI_HoursShare_Occ,Occupation,Sales and Related Occupations,Share of work hours using genAI,2024-11-01,0.03596604085,0.012513517750000001,
 GenAI_HoursShare_Occ,Occupation,Sales and Related Occupations,Share of work hours using genAI,2025-02-01,0.05182179227,0.01928108776,
 GenAI_HoursShare_Occ,Occupation,Sales and Related Occupations,Share of work hours using genAI,2025-05-01,0.049575750599999996,0.01900243125,
@@ -416,6 +466,7 @@ GenAI_HoursShare_Occ,Occupation,Sales and Related Occupations,Share of work hour
 GenAI_HoursShare_Occ,Occupation,Sales and Related Occupations,Share of work hours using genAI,2026-02-01,0.05085174398,0.013991729310000001,
 GenAI_HoursShare_Occ,Occupation,Sales and Related Occupations,Share of work hours using genAI,2026-05-01,0.07195111866000001,0.0158949695,
 GenAI_HoursShare_Occ,Occupation,Sales and Related Occupations,Share of work hours using genAI,2026-08-01,0.04334583775,0.011000322810000001,
+GenAI_HoursShare_Occ,Occupation,Sales and Related Occupations,Share of work hours using genAI,2026-11-01,0.03726073863,0.006917694332,
 GenAI_HoursShare_Occ,Occupation,Transportation and Material Moving Occupations,Share of work hours using genAI,2024-11-01,0.01071059123,0.004240408064,
 GenAI_HoursShare_Occ,Occupation,Transportation and Material Moving Occupations,Share of work hours using genAI,2025-02-01,0.021409068759999997,0.010418305249999999,
 GenAI_HoursShare_Occ,Occupation,Transportation and Material Moving Occupations,Share of work hours using genAI,2025-05-01,0.01453255295,0.004752354771,
@@ -424,6 +475,7 @@ GenAI_HoursShare_Occ,Occupation,Transportation and Material Moving Occupations,S
 GenAI_HoursShare_Occ,Occupation,Transportation and Material Moving Occupations,Share of work hours using genAI,2026-02-01,0.02576189722,0.013463496210000002,
 GenAI_HoursShare_Occ,Occupation,Transportation and Material Moving Occupations,Share of work hours using genAI,2026-05-01,0.03091678741,0.008448072837,
 GenAI_HoursShare_Occ,Occupation,Transportation and Material Moving Occupations,Share of work hours using genAI,2026-08-01,0.03372074307,0.01179938321,
+GenAI_HoursShare_Occ,Occupation,Transportation and Material Moving Occupations,Share of work hours using genAI,2026-11-01,0.029398841670000002,0.007988683055,
 GenAI_Ind,Industry,Accommodation and Food Services,Share of workers using genAI at work,2024-08-01,0.1458695242,0.0353241679,72
 GenAI_Ind,Industry,Accommodation and Food Services,Share of workers using genAI at work,2024-11-01,0.13611890799999998,0.031059439119999997,72
 GenAI_Ind,Industry,Accommodation and Food Services,Share of workers using genAI at work,2025-02-01,0.1936692055,0.04691147553,72
@@ -433,6 +485,7 @@ GenAI_Ind,Industry,Accommodation and Food Services,Share of workers using genAI 
 GenAI_Ind,Industry,Accommodation and Food Services,Share of workers using genAI at work,2026-02-01,0.2821987756,0.04238152415,72
 GenAI_Ind,Industry,Accommodation and Food Services,Share of workers using genAI at work,2026-05-01,0.3052520052,0.04334025779,72
 GenAI_Ind,Industry,Accommodation and Food Services,Share of workers using genAI at work,2026-08-01,0.30158538020000003,0.03925770872,72
+GenAI_Ind,Industry,Accommodation and Food Services,Share of workers using genAI at work,2026-11-01,0.22438561,0.03591010545,72
 GenAI_Ind,Industry,Administrative and support and waste management services,Share of workers using genAI at work,2024-08-01,0.2103854007,0.06469836138,56
 GenAI_Ind,Industry,Administrative and support and waste management services,Share of workers using genAI at work,2024-11-01,0.1932683273,0.049016145680000005,56
 GenAI_Ind,Industry,Administrative and support and waste management services,Share of workers using genAI at work,2025-02-01,0.20748470609999997,0.06820561324,56
@@ -442,6 +495,7 @@ GenAI_Ind,Industry,Administrative and support and waste management services,Shar
 GenAI_Ind,Industry,Administrative and support and waste management services,Share of workers using genAI at work,2026-02-01,0.2959974514,0.06527709347,56
 GenAI_Ind,Industry,Administrative and support and waste management services,Share of workers using genAI at work,2026-05-01,0.40460115729999996,0.06975617502,56
 GenAI_Ind,Industry,Administrative and support and waste management services,Share of workers using genAI at work,2026-08-01,0.40995329869999997,0.06913871232,56
+GenAI_Ind,Industry,Administrative and support and waste management services,Share of workers using genAI at work,2026-11-01,0.424197779,0.06014584116,56
 GenAI_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of workers using genAI at work,2024-08-01,0.381192949,0.08078407821000001,11
 GenAI_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of workers using genAI at work,2024-11-01,0.3759196686,0.06762329194,11
 GenAI_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of workers using genAI at work,2025-02-01,0.2715303396,0.09573801474,11
@@ -451,6 +505,7 @@ GenAI_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of worker
 GenAI_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of workers using genAI at work,2026-02-01,0.33643323410000003,0.09336749342999999,11
 GenAI_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of workers using genAI at work,2026-05-01,0.3477067699,0.08603151800999999,11
 GenAI_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of workers using genAI at work,2026-08-01,0.397587955,0.100740678,11
+GenAI_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Share of workers using genAI at work,2026-11-01,0.1835930359,0.053422280110000005,11
 GenAI_Ind,Industry,"Arts, Entertainment, and Recreation",Share of workers using genAI at work,2024-08-01,0.226317678,0.05726301302,71
 GenAI_Ind,Industry,"Arts, Entertainment, and Recreation",Share of workers using genAI at work,2024-11-01,0.2881129428,0.07247376015000001,71
 GenAI_Ind,Industry,"Arts, Entertainment, and Recreation",Share of workers using genAI at work,2025-02-01,0.3005803525,0.07316280437,71
@@ -460,6 +515,7 @@ GenAI_Ind,Industry,"Arts, Entertainment, and Recreation",Share of workers using 
 GenAI_Ind,Industry,"Arts, Entertainment, and Recreation",Share of workers using genAI at work,2026-02-01,0.286921115,0.06956499171,71
 GenAI_Ind,Industry,"Arts, Entertainment, and Recreation",Share of workers using genAI at work,2026-05-01,0.31999208079999997,0.06212477871,71
 GenAI_Ind,Industry,"Arts, Entertainment, and Recreation",Share of workers using genAI at work,2026-08-01,0.35632504410000004,0.056448508659999994,71
+GenAI_Ind,Industry,"Arts, Entertainment, and Recreation",Share of workers using genAI at work,2026-11-01,0.3211920999,0.05874717547,71
 GenAI_Ind,Industry,Construction,Share of workers using genAI at work,2024-08-01,0.37775806289999997,0.040408191489999995,23
 GenAI_Ind,Industry,Construction,Share of workers using genAI at work,2024-11-01,0.3394365683,0.03684947031,23
 GenAI_Ind,Industry,Construction,Share of workers using genAI at work,2025-02-01,0.3089267405,0.03901886945,23
@@ -469,6 +525,7 @@ GenAI_Ind,Industry,Construction,Share of workers using genAI at work,2025-11-01,
 GenAI_Ind,Industry,Construction,Share of workers using genAI at work,2026-02-01,0.4807921255,0.041750748709999994,23
 GenAI_Ind,Industry,Construction,Share of workers using genAI at work,2026-05-01,0.4354248334,0.03870957595,23
 GenAI_Ind,Industry,Construction,Share of workers using genAI at work,2026-08-01,0.43666747499999997,0.03789603942,23
+GenAI_Ind,Industry,Construction,Share of workers using genAI at work,2026-11-01,0.3054027843,0.03339838204,23
 GenAI_Ind,Industry,Educational Services,Share of workers using genAI at work,2024-08-01,0.40793926810000003,0.041037397889999994,61
 GenAI_Ind,Industry,Educational Services,Share of workers using genAI at work,2024-11-01,0.3162665901,0.03830499821,61
 GenAI_Ind,Industry,Educational Services,Share of workers using genAI at work,2025-02-01,0.3789387199,0.039284522690000004,61
@@ -478,6 +535,7 @@ GenAI_Ind,Industry,Educational Services,Share of workers using genAI at work,202
 GenAI_Ind,Industry,Educational Services,Share of workers using genAI at work,2026-02-01,0.5088838738,0.0413653596,61
 GenAI_Ind,Industry,Educational Services,Share of workers using genAI at work,2026-05-01,0.5258518629000001,0.04166160578999999,61
 GenAI_Ind,Industry,Educational Services,Share of workers using genAI at work,2026-08-01,0.4520204637,0.03542172239,61
+GenAI_Ind,Industry,Educational Services,Share of workers using genAI at work,2026-11-01,0.44122293630000003,0.028640162070000003,61
 GenAI_Ind,Industry,Finance and Insurance,Share of workers using genAI at work,2024-08-01,0.5187336083,0.04450649303,52
 GenAI_Ind,Industry,Finance and Insurance,Share of workers using genAI at work,2024-11-01,0.4845279615,0.04752055769,52
 GenAI_Ind,Industry,Finance and Insurance,Share of workers using genAI at work,2025-02-01,0.3786030406,0.04321365061,52
@@ -487,6 +545,7 @@ GenAI_Ind,Industry,Finance and Insurance,Share of workers using genAI at work,20
 GenAI_Ind,Industry,Finance and Insurance,Share of workers using genAI at work,2026-02-01,0.663334662,0.043825947860000006,52
 GenAI_Ind,Industry,Finance and Insurance,Share of workers using genAI at work,2026-05-01,0.6733240401,0.043433561159999995,52
 GenAI_Ind,Industry,Finance and Insurance,Share of workers using genAI at work,2026-08-01,0.6391135343,0.04423646816,52
+GenAI_Ind,Industry,Finance and Insurance,Share of workers using genAI at work,2026-11-01,0.6043710385,0.040000574579999996,52
 GenAI_Ind,Industry,Health Care and Social Assistance,Share of workers using genAI at work,2024-08-01,0.23442599860000002,0.03197860602,62
 GenAI_Ind,Industry,Health Care and Social Assistance,Share of workers using genAI at work,2024-11-01,0.29628209250000004,0.03182522476,62
 GenAI_Ind,Industry,Health Care and Social Assistance,Share of workers using genAI at work,2025-02-01,0.3105881499,0.03463303221,62
@@ -496,6 +555,7 @@ GenAI_Ind,Industry,Health Care and Social Assistance,Share of workers using genA
 GenAI_Ind,Industry,Health Care and Social Assistance,Share of workers using genAI at work,2026-02-01,0.3584863827,0.03360556612,62
 GenAI_Ind,Industry,Health Care and Social Assistance,Share of workers using genAI at work,2026-05-01,0.3716530346,0.029769226670000003,62
 GenAI_Ind,Industry,Health Care and Social Assistance,Share of workers using genAI at work,2026-08-01,0.3532659714,0.02782743787,62
+GenAI_Ind,Industry,Health Care and Social Assistance,Share of workers using genAI at work,2026-11-01,0.30369783040000004,0.023367110649999998,62
 GenAI_Ind,Industry,Information,Share of workers using genAI at work,2024-08-01,0.6470635838,0.04904549647,51
 GenAI_Ind,Industry,Information,Share of workers using genAI at work,2024-11-01,0.5655108441,0.041048818279999996,51
 GenAI_Ind,Industry,Information,Share of workers using genAI at work,2025-02-01,0.5971484726,0.05230740506,51
@@ -505,6 +565,7 @@ GenAI_Ind,Industry,Information,Share of workers using genAI at work,2025-11-01,0
 GenAI_Ind,Industry,Information,Share of workers using genAI at work,2026-02-01,0.6953201887999999,0.049833735399999995,51
 GenAI_Ind,Industry,Information,Share of workers using genAI at work,2026-05-01,0.8219260365,0.030277040300000002,51
 GenAI_Ind,Industry,Information,Share of workers using genAI at work,2026-08-01,0.7704369316999999,0.03938648069,51
+GenAI_Ind,Industry,Information,Share of workers using genAI at work,2026-11-01,0.6612021884000001,0.06277042034,51
 GenAI_Ind,Industry,Management of companies and enterprises,Share of workers using genAI at work,2024-08-01,0.5824390021,0.0941740253,55
 GenAI_Ind,Industry,Management of companies and enterprises,Share of workers using genAI at work,2024-11-01,0.6846525853,0.07999523214,55
 GenAI_Ind,Industry,Management of companies and enterprises,Share of workers using genAI at work,2025-02-01,0.7261125948,0.08352990926000001,55
@@ -514,6 +575,7 @@ GenAI_Ind,Industry,Management of companies and enterprises,Share of workers usin
 GenAI_Ind,Industry,Management of companies and enterprises,Share of workers using genAI at work,2026-02-01,0.6443074570999999,0.08265449123,55
 GenAI_Ind,Industry,Management of companies and enterprises,Share of workers using genAI at work,2026-05-01,0.644594344,0.08142731162,55
 GenAI_Ind,Industry,Management of companies and enterprises,Share of workers using genAI at work,2026-08-01,0.6929473824,0.07998207236,55
+GenAI_Ind,Industry,Management of companies and enterprises,Share of workers using genAI at work,2026-11-01,0.6955629952,0.08434561324,55
 GenAI_Ind,Industry,Manufacturing,Share of workers using genAI at work,2024-08-01,0.3519984547,0.040386029690000005,31
 GenAI_Ind,Industry,Manufacturing,Share of workers using genAI at work,2024-11-01,0.25022781110000003,0.034530182310000004,31
 GenAI_Ind,Industry,Manufacturing,Share of workers using genAI at work,2025-02-01,0.3152580943,0.03957241668,31
@@ -523,6 +585,7 @@ GenAI_Ind,Industry,Manufacturing,Share of workers using genAI at work,2025-11-01
 GenAI_Ind,Industry,Manufacturing,Share of workers using genAI at work,2026-02-01,0.463227363,0.045424406120000003,31
 GenAI_Ind,Industry,Manufacturing,Share of workers using genAI at work,2026-05-01,0.476586711,0.044520941519999996,31
 GenAI_Ind,Industry,Manufacturing,Share of workers using genAI at work,2026-08-01,0.3217748512,0.03366600978,31
+GenAI_Ind,Industry,Manufacturing,Share of workers using genAI at work,2026-11-01,0.4102696432,0.03948519546,31
 GenAI_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of workers using genAI at work,2024-08-01,0.5056737987000001,0.18291884079999998,21
 GenAI_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of workers using genAI at work,2024-11-01,0.53347347,0.11386854539999999,21
 GenAI_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of workers using genAI at work,2025-02-01,0.5891864799,0.16555448770000003,21
@@ -532,6 +595,7 @@ GenAI_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of work
 GenAI_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of workers using genAI at work,2026-02-01,0.4648266974,0.1876770137,21
 GenAI_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of workers using genAI at work,2026-05-01,0.2609945654,0.10835293829999999,21
 GenAI_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of workers using genAI at work,2026-08-01,0.2840811885,0.1048764732,21
+GenAI_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Share of workers using genAI at work,2026-11-01,0.5635678701,0.1278564446,21
 GenAI_Ind,Industry,"Other Services, Except Public Administration",Share of workers using genAI at work,2024-08-01,0.1879049931,0.04049166937,81
 GenAI_Ind,Industry,"Other Services, Except Public Administration",Share of workers using genAI at work,2024-11-01,0.2114962286,0.03326177584,81
 GenAI_Ind,Industry,"Other Services, Except Public Administration",Share of workers using genAI at work,2025-02-01,0.2650820508,0.044188037470000004,81
@@ -541,6 +605,7 @@ GenAI_Ind,Industry,"Other Services, Except Public Administration",Share of worke
 GenAI_Ind,Industry,"Other Services, Except Public Administration",Share of workers using genAI at work,2026-02-01,0.2901114143,0.043277813629999995,81
 GenAI_Ind,Industry,"Other Services, Except Public Administration",Share of workers using genAI at work,2026-05-01,0.2467841347,0.03713392418,81
 GenAI_Ind,Industry,"Other Services, Except Public Administration",Share of workers using genAI at work,2026-08-01,0.2915906686,0.03552399344,81
+GenAI_Ind,Industry,"Other Services, Except Public Administration",Share of workers using genAI at work,2026-11-01,0.32815086,0.03882265788,81
 GenAI_Ind,Industry,"Professional, Scientific, and Technical Services",Share of workers using genAI at work,2024-08-01,0.4510432975,0.043448085580000004,54
 GenAI_Ind,Industry,"Professional, Scientific, and Technical Services",Share of workers using genAI at work,2024-11-01,0.46655501520000003,0.04327910019,54
 GenAI_Ind,Industry,"Professional, Scientific, and Technical Services",Share of workers using genAI at work,2025-02-01,0.4726509438,0.043070160790000006,54
@@ -550,6 +615,7 @@ GenAI_Ind,Industry,"Professional, Scientific, and Technical Services",Share of w
 GenAI_Ind,Industry,"Professional, Scientific, and Technical Services",Share of workers using genAI at work,2026-02-01,0.6455199814,0.035850355949999996,54
 GenAI_Ind,Industry,"Professional, Scientific, and Technical Services",Share of workers using genAI at work,2026-05-01,0.6954294433,0.03416261932,54
 GenAI_Ind,Industry,"Professional, Scientific, and Technical Services",Share of workers using genAI at work,2026-08-01,0.6141553483,0.03801144231,54
+GenAI_Ind,Industry,"Professional, Scientific, and Technical Services",Share of workers using genAI at work,2026-11-01,0.5883159507,0.03854933568,54
 GenAI_Ind,Industry,Public Administration,Share of workers using genAI at work,2024-08-01,0.2309523013,0.07211208643,92
 GenAI_Ind,Industry,Public Administration,Share of workers using genAI at work,2024-11-01,0.2284437243,0.06658525204,92
 GenAI_Ind,Industry,Public Administration,Share of workers using genAI at work,2025-02-01,0.132330269,0.04828651128,92
@@ -559,6 +625,7 @@ GenAI_Ind,Industry,Public Administration,Share of workers using genAI at work,20
 GenAI_Ind,Industry,Public Administration,Share of workers using genAI at work,2026-02-01,0.19664060809999998,0.05367771182,92
 GenAI_Ind,Industry,Public Administration,Share of workers using genAI at work,2026-05-01,0.2335467104,0.06746164748,92
 GenAI_Ind,Industry,Public Administration,Share of workers using genAI at work,2026-08-01,0.3265392121,0.06013998753,92
+GenAI_Ind,Industry,Public Administration,Share of workers using genAI at work,2026-11-01,0.39366485900000003,0.06747435241,92
 GenAI_Ind,Industry,Real Estate and Rental and Leasing,Share of workers using genAI at work,2024-08-01,0.45611974359999996,0.08428273494,53
 GenAI_Ind,Industry,Real Estate and Rental and Leasing,Share of workers using genAI at work,2024-11-01,0.23536502850000002,0.05367849919,53
 GenAI_Ind,Industry,Real Estate and Rental and Leasing,Share of workers using genAI at work,2025-02-01,0.2860589839,0.06510083256,53
@@ -568,6 +635,7 @@ GenAI_Ind,Industry,Real Estate and Rental and Leasing,Share of workers using gen
 GenAI_Ind,Industry,Real Estate and Rental and Leasing,Share of workers using genAI at work,2026-02-01,0.5429492054,0.08164941797999999,53
 GenAI_Ind,Industry,Real Estate and Rental and Leasing,Share of workers using genAI at work,2026-05-01,0.5649283584,0.07549219826,53
 GenAI_Ind,Industry,Real Estate and Rental and Leasing,Share of workers using genAI at work,2026-08-01,0.3900670988,0.07360071808,53
+GenAI_Ind,Industry,Real Estate and Rental and Leasing,Share of workers using genAI at work,2026-11-01,0.4626084424,0.08485447674999999,53
 GenAI_Ind,Industry,Retail Trade,Share of workers using genAI at work,2024-08-01,0.3477354903,0.03382863125,44
 GenAI_Ind,Industry,Retail Trade,Share of workers using genAI at work,2024-11-01,0.27914346290000003,0.03394915342,44
 GenAI_Ind,Industry,Retail Trade,Share of workers using genAI at work,2025-02-01,0.27156965159999996,0.0365889167,44
@@ -577,6 +645,7 @@ GenAI_Ind,Industry,Retail Trade,Share of workers using genAI at work,2025-11-01,
 GenAI_Ind,Industry,Retail Trade,Share of workers using genAI at work,2026-02-01,0.3355025946,0.03782286848,44
 GenAI_Ind,Industry,Retail Trade,Share of workers using genAI at work,2026-05-01,0.3945122656,0.03738902368,44
 GenAI_Ind,Industry,Retail Trade,Share of workers using genAI at work,2026-08-01,0.3621201329,0.03391158733,44
+GenAI_Ind,Industry,Retail Trade,Share of workers using genAI at work,2026-11-01,0.3459914828,0.0346273016,44
 GenAI_Ind,Industry,Transportation and Warehousing,Share of workers using genAI at work,2024-08-01,0.17769577949999998,0.052881389519999995,48
 GenAI_Ind,Industry,Transportation and Warehousing,Share of workers using genAI at work,2024-11-01,0.1986761232,0.03543222907,48
 GenAI_Ind,Industry,Transportation and Warehousing,Share of workers using genAI at work,2025-02-01,0.2315400276,0.05569264071,48
@@ -586,6 +655,7 @@ GenAI_Ind,Industry,Transportation and Warehousing,Share of workers using genAI a
 GenAI_Ind,Industry,Transportation and Warehousing,Share of workers using genAI at work,2026-02-01,0.3000844498,0.05036577795,48
 GenAI_Ind,Industry,Transportation and Warehousing,Share of workers using genAI at work,2026-05-01,0.2510418456,0.050089395220000006,48
 GenAI_Ind,Industry,Transportation and Warehousing,Share of workers using genAI at work,2026-08-01,0.26108628570000003,0.04069307212,48
+GenAI_Ind,Industry,Transportation and Warehousing,Share of workers using genAI at work,2026-11-01,0.3033856085,0.04454406449000001,48
 GenAI_Ind,Industry,Utilities,Share of workers using genAI at work,2024-08-01,0.3324384567,0.09770481706,22
 GenAI_Ind,Industry,Utilities,Share of workers using genAI at work,2024-11-01,0.3103317081,0.06913708389,22
 GenAI_Ind,Industry,Utilities,Share of workers using genAI at work,2025-02-01,0.40740152780000005,0.08842677715000001,22
@@ -595,6 +665,7 @@ GenAI_Ind,Industry,Utilities,Share of workers using genAI at work,2025-11-01,0.5
 GenAI_Ind,Industry,Utilities,Share of workers using genAI at work,2026-02-01,0.4523262869,0.09156941454,22
 GenAI_Ind,Industry,Utilities,Share of workers using genAI at work,2026-05-01,0.5642715402999999,0.09573739746,22
 GenAI_Ind,Industry,Utilities,Share of workers using genAI at work,2026-08-01,0.49606269830000005,0.08891573461,22
+GenAI_Ind,Industry,Utilities,Share of workers using genAI at work,2026-11-01,0.42219676,0.07824358617999999,22
 GenAI_Ind,Industry,Wholesale Trade,Share of workers using genAI at work,2024-08-01,0.40106423309999994,0.08253109758,42
 GenAI_Ind,Industry,Wholesale Trade,Share of workers using genAI at work,2024-11-01,0.3768888555,0.08049826490999999,42
 GenAI_Ind,Industry,Wholesale Trade,Share of workers using genAI at work,2025-02-01,0.33145019130000003,0.08315485434999999,42
@@ -604,6 +675,7 @@ GenAI_Ind,Industry,Wholesale Trade,Share of workers using genAI at work,2025-11-
 GenAI_Ind,Industry,Wholesale Trade,Share of workers using genAI at work,2026-02-01,0.3319169732,0.08305205838999999,42
 GenAI_Ind,Industry,Wholesale Trade,Share of workers using genAI at work,2026-05-01,0.6211654594,0.08813289713,42
 GenAI_Ind,Industry,Wholesale Trade,Share of workers using genAI at work,2026-08-01,0.4070000443,0.08583259191999999,42
+GenAI_Ind,Industry,Wholesale Trade,Share of workers using genAI at work,2026-11-01,0.3464359134,0.07610071394000001,42
 GenAI_Occ,Occupation,Architecture and Engineering Occupations,Share of workers using genAI at work,2024-08-01,0.29766723689999997,0.07033350365,
 GenAI_Occ,Occupation,Architecture and Engineering Occupations,Share of workers using genAI at work,2024-11-01,0.3570392689,0.07369244093999999,
 GenAI_Occ,Occupation,Architecture and Engineering Occupations,Share of workers using genAI at work,2025-02-01,0.2669207251,0.06643506947,
@@ -613,6 +685,7 @@ GenAI_Occ,Occupation,Architecture and Engineering Occupations,Share of workers u
 GenAI_Occ,Occupation,Architecture and Engineering Occupations,Share of workers using genAI at work,2026-02-01,0.6050370641,0.08728793872000001,
 GenAI_Occ,Occupation,Architecture and Engineering Occupations,Share of workers using genAI at work,2026-05-01,0.49862227670000003,0.07250040751,
 GenAI_Occ,Occupation,Architecture and Engineering Occupations,Share of workers using genAI at work,2026-08-01,0.608710964,0.07384868432,
+GenAI_Occ,Occupation,Architecture and Engineering Occupations,Share of workers using genAI at work,2026-11-01,0.5010404446,0.07615798340999999,
 GenAI_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of workers using genAI at work,2024-08-01,0.32661470319999997,0.05951926827,
 GenAI_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of workers using genAI at work,2024-11-01,0.3442972485,0.04988753202,
 GenAI_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of workers using genAI at work,2025-02-01,0.5267292108,0.056943520879999994,
@@ -622,6 +695,7 @@ GenAI_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations
 GenAI_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of workers using genAI at work,2026-02-01,0.45260039310000005,0.06910282448,
 GenAI_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of workers using genAI at work,2026-05-01,0.5108079822,0.06141797211,
 GenAI_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of workers using genAI at work,2026-08-01,0.40544556890000005,0.05422235214,
+GenAI_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Share of workers using genAI at work,2026-11-01,0.5312983643,0.06058904663,
 GenAI_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of workers using genAI at work,2024-08-01,0.18774492410000002,0.06220154752,
 GenAI_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of workers using genAI at work,2024-11-01,0.2438229501,0.06744029484,
 GenAI_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of workers using genAI at work,2025-02-01,0.092180483,0.04380119073,
@@ -631,6 +705,7 @@ GenAI_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,S
 GenAI_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of workers using genAI at work,2026-02-01,0.1356741167,0.044302343669999994,
 GenAI_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of workers using genAI at work,2026-05-01,0.2163341351,0.05863195673,
 GenAI_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of workers using genAI at work,2026-08-01,0.135378168,0.05234026076,
+GenAI_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Share of workers using genAI at work,2026-11-01,0.11834799780000001,0.03638025559,
 GenAI_Occ,Occupation,Business and Financial Operations Occupations,Share of workers using genAI at work,2024-08-01,0.4798511479,0.04407266052,
 GenAI_Occ,Occupation,Business and Financial Operations Occupations,Share of workers using genAI at work,2024-11-01,0.4840028851,0.046486887340000005,
 GenAI_Occ,Occupation,Business and Financial Operations Occupations,Share of workers using genAI at work,2025-02-01,0.31189611899999997,0.04426603583,
@@ -640,6 +715,7 @@ GenAI_Occ,Occupation,Business and Financial Operations Occupations,Share of work
 GenAI_Occ,Occupation,Business and Financial Operations Occupations,Share of workers using genAI at work,2026-02-01,0.6003316415,0.04330525456,
 GenAI_Occ,Occupation,Business and Financial Operations Occupations,Share of workers using genAI at work,2026-05-01,0.6032603182999999,0.04577429712,
 GenAI_Occ,Occupation,Business and Financial Operations Occupations,Share of workers using genAI at work,2026-08-01,0.6072623101,0.03901985183,
+GenAI_Occ,Occupation,Business and Financial Operations Occupations,Share of workers using genAI at work,2026-11-01,0.5753131064,0.03863085227,
 GenAI_Occ,Occupation,Community and Social Service Occupations,Share of workers using genAI at work,2024-08-01,0.2528329789,0.06989967556,
 GenAI_Occ,Occupation,Community and Social Service Occupations,Share of workers using genAI at work,2024-11-01,0.3451627785,0.06165154675,
 GenAI_Occ,Occupation,Community and Social Service Occupations,Share of workers using genAI at work,2025-02-01,0.3263895643,0.06677978182000001,
@@ -649,6 +725,7 @@ GenAI_Occ,Occupation,Community and Social Service Occupations,Share of workers u
 GenAI_Occ,Occupation,Community and Social Service Occupations,Share of workers using genAI at work,2026-02-01,0.4838525686,0.07785051591,
 GenAI_Occ,Occupation,Community and Social Service Occupations,Share of workers using genAI at work,2026-05-01,0.538323244,0.08032040851,
 GenAI_Occ,Occupation,Community and Social Service Occupations,Share of workers using genAI at work,2026-08-01,0.4623808759,0.06102538077,
+GenAI_Occ,Occupation,Community and Social Service Occupations,Share of workers using genAI at work,2026-11-01,0.4804251097,0.05900214108,
 GenAI_Occ,Occupation,Computer and mathematical occupations,Share of workers using genAI at work,2024-08-01,0.5427690955,0.04448586258,
 GenAI_Occ,Occupation,Computer and mathematical occupations,Share of workers using genAI at work,2024-11-01,0.5299804529,0.03448875345,
 GenAI_Occ,Occupation,Computer and mathematical occupations,Share of workers using genAI at work,2025-02-01,0.5467099779,0.04710724805,
@@ -658,6 +735,7 @@ GenAI_Occ,Occupation,Computer and mathematical occupations,Share of workers usin
 GenAI_Occ,Occupation,Computer and mathematical occupations,Share of workers using genAI at work,2026-02-01,0.7103432363000001,0.03783418057,
 GenAI_Occ,Occupation,Computer and mathematical occupations,Share of workers using genAI at work,2026-05-01,0.7761525129,0.03700919223,
 GenAI_Occ,Occupation,Computer and mathematical occupations,Share of workers using genAI at work,2026-08-01,0.6878690188000001,0.03753233631,
+GenAI_Occ,Occupation,Computer and mathematical occupations,Share of workers using genAI at work,2026-11-01,0.6878231604,0.04154821535,
 GenAI_Occ,Occupation,Construction and Extraction Occupations,Share of workers using genAI at work,2024-08-01,0.4335521218,0.05730291415,
 GenAI_Occ,Occupation,Construction and Extraction Occupations,Share of workers using genAI at work,2024-11-01,0.2728860828,0.04864659504,
 GenAI_Occ,Occupation,Construction and Extraction Occupations,Share of workers using genAI at work,2025-02-01,0.3105052789,0.06061766087,
@@ -667,6 +745,7 @@ GenAI_Occ,Occupation,Construction and Extraction Occupations,Share of workers us
 GenAI_Occ,Occupation,Construction and Extraction Occupations,Share of workers using genAI at work,2026-02-01,0.35535773239999996,0.05861412943,
 GenAI_Occ,Occupation,Construction and Extraction Occupations,Share of workers using genAI at work,2026-05-01,0.339348922,0.052604939030000006,
 GenAI_Occ,Occupation,Construction and Extraction Occupations,Share of workers using genAI at work,2026-08-01,0.3614861683,0.051880557429999995,
+GenAI_Occ,Occupation,Construction and Extraction Occupations,Share of workers using genAI at work,2026-11-01,0.250832992,0.0450480666,
 GenAI_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of workers using genAI at work,2024-08-01,0.45971972440000003,0.04286738918,
 GenAI_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of workers using genAI at work,2024-11-01,0.3469912859,0.043131247420000005,
 GenAI_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of workers using genAI at work,2025-02-01,0.3953680251,0.04547408210000001,
@@ -676,6 +755,7 @@ GenAI_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of
 GenAI_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of workers using genAI at work,2026-02-01,0.5293397541,0.04319605821,
 GenAI_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of workers using genAI at work,2026-05-01,0.5629748966,0.04573302921,
 GenAI_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of workers using genAI at work,2026-08-01,0.4583054438,0.039747985890000004,
+GenAI_Occ,Occupation,"Educational Instruction, and Library Occupations",Share of workers using genAI at work,2026-11-01,0.44575424570000005,0.03212330212,
 GenAI_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of workers using genAI at work,2024-08-01,0.46585236799999996,0.12234914570000001,
 GenAI_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of workers using genAI at work,2024-11-01,0.3178370916,0.1102078924,
 GenAI_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of workers using genAI at work,2025-02-01,0.2297118198,0.09488201605,
@@ -685,6 +765,7 @@ GenAI_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of worke
 GenAI_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of workers using genAI at work,2026-02-01,0.5311091791,0.1576395912,
 GenAI_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of workers using genAI at work,2026-05-01,0.3819595583,0.1314556247,
 GenAI_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of workers using genAI at work,2026-08-01,0.5227896727,0.1391000676,
+GenAI_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Share of workers using genAI at work,2026-11-01,0.216654725,0.09873241111,
 GenAI_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of workers using genAI at work,2024-08-01,0.054222827880000005,0.029597903840000002,
 GenAI_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of workers using genAI at work,2024-11-01,0.1320183319,0.046368568049999996,
 GenAI_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of workers using genAI at work,2025-02-01,0.2103849541,0.060744248550000005,
@@ -694,6 +775,7 @@ GenAI_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of w
 GenAI_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of workers using genAI at work,2026-02-01,0.20660941359999999,0.04607013266,
 GenAI_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of workers using genAI at work,2026-05-01,0.2914079254,0.056572171909999996,
 GenAI_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of workers using genAI at work,2026-08-01,0.2659750211,0.04827508045,
+GenAI_Occ,Occupation,Food Preparation and Serving Related Occupations,Share of workers using genAI at work,2026-11-01,0.22925505959999998,0.04710648878,
 GenAI_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of workers using genAI at work,2024-08-01,0.3447405131,0.05479067389,
 GenAI_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of workers using genAI at work,2024-11-01,0.3831848463,0.04951823824,
 GenAI_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of workers using genAI at work,2025-02-01,0.3004071253,0.04996635447,
@@ -703,6 +785,7 @@ GenAI_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of
 GenAI_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of workers using genAI at work,2026-02-01,0.39990345670000005,0.05207125678,
 GenAI_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of workers using genAI at work,2026-05-01,0.44688026319999996,0.05008320431,
 GenAI_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of workers using genAI at work,2026-08-01,0.3457894049,0.03987766785,
+GenAI_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Share of workers using genAI at work,2026-11-01,0.2913626685,0.0377081985,
 GenAI_Occ,Occupation,Healthcare Support Occupations,Share of workers using genAI at work,2024-08-01,0.1993037854,0.052107251300000004,
 GenAI_Occ,Occupation,Healthcare Support Occupations,Share of workers using genAI at work,2024-11-01,0.1614369031,0.047290763250000006,
 GenAI_Occ,Occupation,Healthcare Support Occupations,Share of workers using genAI at work,2025-02-01,0.3163038468,0.06609872958,
@@ -712,6 +795,7 @@ GenAI_Occ,Occupation,Healthcare Support Occupations,Share of workers using genAI
 GenAI_Occ,Occupation,Healthcare Support Occupations,Share of workers using genAI at work,2026-02-01,0.2094526759,0.04632067448,
 GenAI_Occ,Occupation,Healthcare Support Occupations,Share of workers using genAI at work,2026-05-01,0.2451643751,0.04985071475,
 GenAI_Occ,Occupation,Healthcare Support Occupations,Share of workers using genAI at work,2026-08-01,0.3081141677,0.05557531391000001,
+GenAI_Occ,Occupation,Healthcare Support Occupations,Share of workers using genAI at work,2026-11-01,0.1585968831,0.03261022772,
 GenAI_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of workers using genAI at work,2024-08-01,0.2906855141,0.07889470947999999,
 GenAI_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of workers using genAI at work,2024-11-01,0.3285762038,0.06698865267000001,
 GenAI_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of workers using genAI at work,2025-02-01,0.2011731833,0.05637342877,
@@ -721,6 +805,7 @@ GenAI_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share o
 GenAI_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of workers using genAI at work,2026-02-01,0.4498074627,0.08391982337,
 GenAI_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of workers using genAI at work,2026-05-01,0.3167363408,0.07520174781,
 GenAI_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of workers using genAI at work,2026-08-01,0.2300575806,0.05861713977,
+GenAI_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Share of workers using genAI at work,2026-11-01,0.2848944108,0.06612494996,
 GenAI_Occ,Occupation,Legal Occupations,Share of workers using genAI at work,2024-08-01,0.173623908,0.12018613589999999,
 GenAI_Occ,Occupation,Legal Occupations,Share of workers using genAI at work,2024-11-01,0.1974003109,0.07891847968,
 GenAI_Occ,Occupation,Legal Occupations,Share of workers using genAI at work,2025-02-01,0.4769980707,0.1039786265,
@@ -730,6 +815,7 @@ GenAI_Occ,Occupation,Legal Occupations,Share of workers using genAI at work,2025
 GenAI_Occ,Occupation,Legal Occupations,Share of workers using genAI at work,2026-02-01,0.6563930159,0.1082955284,
 GenAI_Occ,Occupation,Legal Occupations,Share of workers using genAI at work,2026-05-01,0.5326906036,0.1093887967,
 GenAI_Occ,Occupation,Legal Occupations,Share of workers using genAI at work,2026-08-01,0.4023839763,0.09881927266,
+GenAI_Occ,Occupation,Legal Occupations,Share of workers using genAI at work,2026-11-01,0.519482286,0.09596150168999999,
 GenAI_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of workers using genAI at work,2024-08-01,0.3127100173,0.08735937032,
 GenAI_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of workers using genAI at work,2024-11-01,0.2791212637,0.07679418342,
 GenAI_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of workers using genAI at work,2025-02-01,0.3590933324,0.08958889024,
@@ -739,6 +825,7 @@ GenAI_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of w
 GenAI_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of workers using genAI at work,2026-02-01,0.5073231345,0.1038281369,
 GenAI_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of workers using genAI at work,2026-05-01,0.5435773108,0.10624794850000001,
 GenAI_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of workers using genAI at work,2026-08-01,0.42860313980000003,0.09566408335,
+GenAI_Occ,Occupation,"Life, Physical, and Social Science Occupations",Share of workers using genAI at work,2026-11-01,0.6113051935,0.07928539612,
 GenAI_Occ,Occupation,Management Occupations,Share of workers using genAI at work,2024-08-01,0.5593415046,0.02688309102,
 GenAI_Occ,Occupation,Management Occupations,Share of workers using genAI at work,2024-11-01,0.480548713,0.024482567610000002,
 GenAI_Occ,Occupation,Management Occupations,Share of workers using genAI at work,2025-02-01,0.518645154,0.02818784038,
@@ -748,6 +835,7 @@ GenAI_Occ,Occupation,Management Occupations,Share of workers using genAI at work
 GenAI_Occ,Occupation,Management Occupations,Share of workers using genAI at work,2026-02-01,0.6531168640999999,0.0240748843,
 GenAI_Occ,Occupation,Management Occupations,Share of workers using genAI at work,2026-05-01,0.7189020026999999,0.02302773476,
 GenAI_Occ,Occupation,Management Occupations,Share of workers using genAI at work,2026-08-01,0.633015836,0.02362713587,
+GenAI_Occ,Occupation,Management Occupations,Share of workers using genAI at work,2026-11-01,0.5598159942000001,0.02493164129,
 GenAI_Occ,Occupation,Office and Administrative Support Occupations,Share of workers using genAI at work,2024-08-01,0.2470434238,0.03472656112,
 GenAI_Occ,Occupation,Office and Administrative Support Occupations,Share of workers using genAI at work,2024-11-01,0.212687575,0.03143880661,
 GenAI_Occ,Occupation,Office and Administrative Support Occupations,Share of workers using genAI at work,2025-02-01,0.2247747394,0.031237003080000002,
@@ -757,6 +845,7 @@ GenAI_Occ,Occupation,Office and Administrative Support Occupations,Share of work
 GenAI_Occ,Occupation,Office and Administrative Support Occupations,Share of workers using genAI at work,2026-02-01,0.3563843345,0.03739345483,
 GenAI_Occ,Occupation,Office and Administrative Support Occupations,Share of workers using genAI at work,2026-05-01,0.3691004993,0.035984959500000004,
 GenAI_Occ,Occupation,Office and Administrative Support Occupations,Share of workers using genAI at work,2026-08-01,0.3677384775,0.033314921239999996,
+GenAI_Occ,Occupation,Office and Administrative Support Occupations,Share of workers using genAI at work,2026-11-01,0.3473284208,0.030064158339999997,
 GenAI_Occ,Occupation,Personal Care and Service Occupations,Share of workers using genAI at work,2024-08-01,0.1450117659,0.06393170054,
 GenAI_Occ,Occupation,Personal Care and Service Occupations,Share of workers using genAI at work,2024-11-01,0.1772235942,0.049944722510000004,
 GenAI_Occ,Occupation,Personal Care and Service Occupations,Share of workers using genAI at work,2025-02-01,0.4325372789,0.10569193739999999,
@@ -766,6 +855,7 @@ GenAI_Occ,Occupation,Personal Care and Service Occupations,Share of workers usin
 GenAI_Occ,Occupation,Personal Care and Service Occupations,Share of workers using genAI at work,2026-02-01,0.3798825531,0.08255246842,
 GenAI_Occ,Occupation,Personal Care and Service Occupations,Share of workers using genAI at work,2026-05-01,0.20764420220000002,0.05195841684,
 GenAI_Occ,Occupation,Personal Care and Service Occupations,Share of workers using genAI at work,2026-08-01,0.2247882627,0.050536696900000004,
+GenAI_Occ,Occupation,Personal Care and Service Occupations,Share of workers using genAI at work,2026-11-01,0.22832862899999998,0.05443923795,
 GenAI_Occ,Occupation,Production Occupations,Share of workers using genAI at work,2024-08-01,0.22963340370000002,0.05086745318,
 GenAI_Occ,Occupation,Production Occupations,Share of workers using genAI at work,2024-11-01,0.30224094279999997,0.049755327960000005,
 GenAI_Occ,Occupation,Production Occupations,Share of workers using genAI at work,2025-02-01,0.2384849041,0.04732851376,
@@ -775,6 +865,7 @@ GenAI_Occ,Occupation,Production Occupations,Share of workers using genAI at work
 GenAI_Occ,Occupation,Production Occupations,Share of workers using genAI at work,2026-02-01,0.3761681525,0.05825194749,
 GenAI_Occ,Occupation,Production Occupations,Share of workers using genAI at work,2026-05-01,0.37909288269999997,0.056443066140000005,
 GenAI_Occ,Occupation,Production Occupations,Share of workers using genAI at work,2026-08-01,0.28529544900000003,0.044831614039999995,
+GenAI_Occ,Occupation,Production Occupations,Share of workers using genAI at work,2026-11-01,0.2716101023,0.046430445279999996,
 GenAI_Occ,Occupation,Protective Service Occupations,Share of workers using genAI at work,2024-08-01,0.1583511519,0.08520991383,
 GenAI_Occ,Occupation,Protective Service Occupations,Share of workers using genAI at work,2024-11-01,0.1297249047,0.07791122909,
 GenAI_Occ,Occupation,Protective Service Occupations,Share of workers using genAI at work,2025-02-01,0.04541756290000001,0.03433982623,
@@ -784,6 +875,7 @@ GenAI_Occ,Occupation,Protective Service Occupations,Share of workers using genAI
 GenAI_Occ,Occupation,Protective Service Occupations,Share of workers using genAI at work,2026-02-01,0.1699229684,0.0720278776,
 GenAI_Occ,Occupation,Protective Service Occupations,Share of workers using genAI at work,2026-05-01,0.15571376239999998,0.06344692202,
 GenAI_Occ,Occupation,Protective Service Occupations,Share of workers using genAI at work,2026-08-01,0.2584593401,0.06632499877,
+GenAI_Occ,Occupation,Protective Service Occupations,Share of workers using genAI at work,2026-11-01,0.21216999139999998,0.07338582748,
 GenAI_Occ,Occupation,Sales and Related Occupations,Share of workers using genAI at work,2024-08-01,0.2817451977,0.03840506408,
 GenAI_Occ,Occupation,Sales and Related Occupations,Share of workers using genAI at work,2024-11-01,0.23483470969999998,0.03739515602,
 GenAI_Occ,Occupation,Sales and Related Occupations,Share of workers using genAI at work,2025-02-01,0.3384312613,0.0485166957,
@@ -793,6 +885,7 @@ GenAI_Occ,Occupation,Sales and Related Occupations,Share of workers using genAI 
 GenAI_Occ,Occupation,Sales and Related Occupations,Share of workers using genAI at work,2026-02-01,0.389940055,0.04456054486,
 GenAI_Occ,Occupation,Sales and Related Occupations,Share of workers using genAI at work,2026-05-01,0.4567531307,0.03968840177,
 GenAI_Occ,Occupation,Sales and Related Occupations,Share of workers using genAI at work,2026-08-01,0.3490919435,0.037051079859999995,
+GenAI_Occ,Occupation,Sales and Related Occupations,Share of workers using genAI at work,2026-11-01,0.3836330781,0.03941666994,
 GenAI_Occ,Occupation,Transportation and Material Moving Occupations,Share of workers using genAI at work,2024-08-01,0.1984663717,0.05165878169,
 GenAI_Occ,Occupation,Transportation and Material Moving Occupations,Share of workers using genAI at work,2024-11-01,0.1401364929,0.033711132149999996,
 GenAI_Occ,Occupation,Transportation and Material Moving Occupations,Share of workers using genAI at work,2025-02-01,0.2189646582,0.05164493071,
@@ -802,6 +895,7 @@ GenAI_Occ,Occupation,Transportation and Material Moving Occupations,Share of wor
 GenAI_Occ,Occupation,Transportation and Material Moving Occupations,Share of workers using genAI at work,2026-02-01,0.2263364063,0.046387336,
 GenAI_Occ,Occupation,Transportation and Material Moving Occupations,Share of workers using genAI at work,2026-05-01,0.2897543837,0.04928502371000001,
 GenAI_Occ,Occupation,Transportation and Material Moving Occupations,Share of workers using genAI at work,2026-08-01,0.23735280549999999,0.04038639998,
+GenAI_Occ,Occupation,Transportation and Material Moving Occupations,Share of workers using genAI at work,2026-11-01,0.2461729077,0.04088450987,
 GenAI_TimeSav_All,National,Employed,Time saved by genAI (% of work hours),2024-11-01,0.014125163080000001,0.000786969599,
 GenAI_TimeSav_All,National,Employed,Time saved by genAI (% of work hours),2025-02-01,0.01621068203,0.0009480358503999999,
 GenAI_TimeSav_All,National,Employed,Time saved by genAI (% of work hours),2025-05-01,0.01815978391,0.001067736212,
@@ -810,6 +904,7 @@ GenAI_TimeSav_All,National,Employed,Time saved by genAI (% of work hours),2025-1
 GenAI_TimeSav_All,National,Employed,Time saved by genAI (% of work hours),2026-02-01,0.020666054420000003,0.0008304609503,
 GenAI_TimeSav_All,National,Employed,Time saved by genAI (% of work hours),2026-05-01,0.02172573582,0.0009311357431,
 GenAI_TimeSav_All,National,Employed,Time saved by genAI (% of work hours),2026-08-01,0.02084485382,0.0027664594419999997,
+GenAI_TimeSav_All,National,Employed,Time saved by genAI (% of work hours),2026-11-01,0.015370646100000001,0.0006714999525,
 GenAI_TimeSav_Ind,Industry,Accommodation and Food Services,Time saved by genAI (% of work hours),2024-11-01,0.006238806318,0.0024911616750000003,72
 GenAI_TimeSav_Ind,Industry,Accommodation and Food Services,Time saved by genAI (% of work hours),2025-02-01,0.0106022411,0.006372604773,72
 GenAI_TimeSav_Ind,Industry,Accommodation and Food Services,Time saved by genAI (% of work hours),2025-05-01,0.008177189474999999,0.0021993163,72
@@ -818,6 +913,7 @@ GenAI_TimeSav_Ind,Industry,Accommodation and Food Services,Time saved by genAI (
 GenAI_TimeSav_Ind,Industry,Accommodation and Food Services,Time saved by genAI (% of work hours),2026-02-01,0.012991184309999999,0.003264417599,72
 GenAI_TimeSav_Ind,Industry,Accommodation and Food Services,Time saved by genAI (% of work hours),2026-05-01,0.01570118484,0.003403950497,72
 GenAI_TimeSav_Ind,Industry,Accommodation and Food Services,Time saved by genAI (% of work hours),2026-08-01,0.01221385567,0.003436782345,72
+GenAI_TimeSav_Ind,Industry,Accommodation and Food Services,Time saved by genAI (% of work hours),2026-11-01,0.008966024355,0.002188297358,72
 GenAI_TimeSav_Ind,Industry,Administrative and support and waste management services,Time saved by genAI (% of work hours),2024-11-01,0.007422211953,0.0026886041,56
 GenAI_TimeSav_Ind,Industry,Administrative and support and waste management services,Time saved by genAI (% of work hours),2025-02-01,0.01009209459,0.004120249069,56
 GenAI_TimeSav_Ind,Industry,Administrative and support and waste management services,Time saved by genAI (% of work hours),2025-05-01,0.012764736450000001,0.003585748058,56
@@ -826,6 +922,7 @@ GenAI_TimeSav_Ind,Industry,Administrative and support and waste management servi
 GenAI_TimeSav_Ind,Industry,Administrative and support and waste management services,Time saved by genAI (% of work hours),2026-02-01,0.01226180466,0.003484889073,56
 GenAI_TimeSav_Ind,Industry,Administrative and support and waste management services,Time saved by genAI (% of work hours),2026-05-01,0.03489938682,0.01626000885,56
 GenAI_TimeSav_Ind,Industry,Administrative and support and waste management services,Time saved by genAI (% of work hours),2026-08-01,0.019973654389999998,0.005785161311,56
+GenAI_TimeSav_Ind,Industry,Administrative and support and waste management services,Time saved by genAI (% of work hours),2026-11-01,0.01907543144,0.004185742846,56
 GenAI_TimeSav_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Time saved by genAI (% of work hours),2024-11-01,0.01209213564,0.002669187744,11
 GenAI_TimeSav_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Time saved by genAI (% of work hours),2025-02-01,0.008693780482,0.0039415591770000005,11
 GenAI_TimeSav_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Time saved by genAI (% of work hours),2025-05-01,0.01991696538,0.005910168061,11
@@ -834,6 +931,7 @@ GenAI_TimeSav_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Time sa
 GenAI_TimeSav_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Time saved by genAI (% of work hours),2026-02-01,0.01176713868,0.004562749561,11
 GenAI_TimeSav_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Time saved by genAI (% of work hours),2026-05-01,0.014838052150000001,0.006373970736,11
 GenAI_TimeSav_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Time saved by genAI (% of work hours),2026-08-01,0.01059259314,0.003520467473,11
+GenAI_TimeSav_Ind,Industry,"Agriculture, Forestry, Fishing, and Hunting",Time saved by genAI (% of work hours),2026-11-01,0.006985159944,0.002811188161,11
 GenAI_TimeSav_Ind,Industry,"Arts, Entertainment, and Recreation",Time saved by genAI (% of work hours),2024-11-01,0.012035884109999999,0.005928257203000001,71
 GenAI_TimeSav_Ind,Industry,"Arts, Entertainment, and Recreation",Time saved by genAI (% of work hours),2025-02-01,0.014858830270000001,0.005651792031,71
 GenAI_TimeSav_Ind,Industry,"Arts, Entertainment, and Recreation",Time saved by genAI (% of work hours),2025-05-01,0.021556499429999997,0.009590442773,71
@@ -842,6 +940,7 @@ GenAI_TimeSav_Ind,Industry,"Arts, Entertainment, and Recreation",Time saved by g
 GenAI_TimeSav_Ind,Industry,"Arts, Entertainment, and Recreation",Time saved by genAI (% of work hours),2026-02-01,0.01902366525,0.005478875706,71
 GenAI_TimeSav_Ind,Industry,"Arts, Entertainment, and Recreation",Time saved by genAI (% of work hours),2026-05-01,0.01279505817,0.003088018905,71
 GenAI_TimeSav_Ind,Industry,"Arts, Entertainment, and Recreation",Time saved by genAI (% of work hours),2026-08-01,0.02156812806,0.008819429081,71
+GenAI_TimeSav_Ind,Industry,"Arts, Entertainment, and Recreation",Time saved by genAI (% of work hours),2026-11-01,0.0125762112,0.0031251274179999997,71
 GenAI_TimeSav_Ind,Industry,Construction,Time saved by genAI (% of work hours),2024-11-01,0.015929496350000003,0.002496484358,23
 GenAI_TimeSav_Ind,Industry,Construction,Time saved by genAI (% of work hours),2025-02-01,0.01660517278,0.00287330609,23
 GenAI_TimeSav_Ind,Industry,Construction,Time saved by genAI (% of work hours),2025-05-01,0.021203896969999997,0.0041156073840000005,23
@@ -850,6 +949,7 @@ GenAI_TimeSav_Ind,Industry,Construction,Time saved by genAI (% of work hours),20
 GenAI_TimeSav_Ind,Industry,Construction,Time saved by genAI (% of work hours),2026-02-01,0.020659280369999998,0.002595482645,23
 GenAI_TimeSav_Ind,Industry,Construction,Time saved by genAI (% of work hours),2026-05-01,0.01698032475,0.002064873125,23
 GenAI_TimeSav_Ind,Industry,Construction,Time saved by genAI (% of work hours),2026-08-01,0.01856753954,0.004480064188,23
+GenAI_TimeSav_Ind,Industry,Construction,Time saved by genAI (% of work hours),2026-11-01,0.011602832649999999,0.001765696794,23
 GenAI_TimeSav_Ind,Industry,Educational Services,Time saved by genAI (% of work hours),2024-11-01,0.01329849544,0.00274364828,61
 GenAI_TimeSav_Ind,Industry,Educational Services,Time saved by genAI (% of work hours),2025-02-01,0.01850581946,0.003369225188,61
 GenAI_TimeSav_Ind,Industry,Educational Services,Time saved by genAI (% of work hours),2025-05-01,0.01581379846,0.0034259049190000002,61
@@ -858,6 +958,7 @@ GenAI_TimeSav_Ind,Industry,Educational Services,Time saved by genAI (% of work h
 GenAI_TimeSav_Ind,Industry,Educational Services,Time saved by genAI (% of work hours),2026-02-01,0.02385208533,0.00307534329,61
 GenAI_TimeSav_Ind,Industry,Educational Services,Time saved by genAI (% of work hours),2026-05-01,0.01734240628,0.0027560138420000004,61
 GenAI_TimeSav_Ind,Industry,Educational Services,Time saved by genAI (% of work hours),2026-08-01,0.019930159910000002,0.003958663897,61
+GenAI_TimeSav_Ind,Industry,Educational Services,Time saved by genAI (% of work hours),2026-11-01,0.0135412256,0.001494675335,61
 GenAI_TimeSav_Ind,Industry,Finance and Insurance,Time saved by genAI (% of work hours),2024-11-01,0.02319071429,0.003160746787,52
 GenAI_TimeSav_Ind,Industry,Finance and Insurance,Time saved by genAI (% of work hours),2025-02-01,0.015615757139999999,0.002078125906,52
 GenAI_TimeSav_Ind,Industry,Finance and Insurance,Time saved by genAI (% of work hours),2025-05-01,0.02278429655,0.003246632301,52
@@ -866,6 +967,7 @@ GenAI_TimeSav_Ind,Industry,Finance and Insurance,Time saved by genAI (% of work 
 GenAI_TimeSav_Ind,Industry,Finance and Insurance,Time saved by genAI (% of work hours),2026-02-01,0.0354863217,0.00342406643,52
 GenAI_TimeSav_Ind,Industry,Finance and Insurance,Time saved by genAI (% of work hours),2026-05-01,0.03289746259,0.0031386712420000003,52
 GenAI_TimeSav_Ind,Industry,Finance and Insurance,Time saved by genAI (% of work hours),2026-08-01,0.03343209409,0.003489845678,52
+GenAI_TimeSav_Ind,Industry,Finance and Insurance,Time saved by genAI (% of work hours),2026-11-01,0.0235688288,0.002685359454,52
 GenAI_TimeSav_Ind,Industry,Health Care and Social Assistance,Time saved by genAI (% of work hours),2024-11-01,0.01002332964,0.001644811247,62
 GenAI_TimeSav_Ind,Industry,Health Care and Social Assistance,Time saved by genAI (% of work hours),2025-02-01,0.014238732890000001,0.002685957203,62
 GenAI_TimeSav_Ind,Industry,Health Care and Social Assistance,Time saved by genAI (% of work hours),2025-05-01,0.01353133406,0.002897125753,62
@@ -874,6 +976,7 @@ GenAI_TimeSav_Ind,Industry,Health Care and Social Assistance,Time saved by genAI
 GenAI_TimeSav_Ind,Industry,Health Care and Social Assistance,Time saved by genAI (% of work hours),2026-02-01,0.01815436875,0.002737116324,62
 GenAI_TimeSav_Ind,Industry,Health Care and Social Assistance,Time saved by genAI (% of work hours),2026-05-01,0.01486930176,0.001945499051,62
 GenAI_TimeSav_Ind,Industry,Health Care and Social Assistance,Time saved by genAI (% of work hours),2026-08-01,0.01352538518,0.001606705787,62
+GenAI_TimeSav_Ind,Industry,Health Care and Social Assistance,Time saved by genAI (% of work hours),2026-11-01,0.008730503571,0.001188494907,62
 GenAI_TimeSav_Ind,Industry,Information,Time saved by genAI (% of work hours),2024-11-01,0.02728119708,0.002803865879,51
 GenAI_TimeSav_Ind,Industry,Information,Time saved by genAI (% of work hours),2025-02-01,0.04009619002,0.007455930575,51
 GenAI_TimeSav_Ind,Industry,Information,Time saved by genAI (% of work hours),2025-05-01,0.02867023317,0.0025887277869999998,51
@@ -882,6 +985,7 @@ GenAI_TimeSav_Ind,Industry,Information,Time saved by genAI (% of work hours),202
 GenAI_TimeSav_Ind,Industry,Information,Time saved by genAI (% of work hours),2026-02-01,0.039865306829999995,0.003412066555,51
 GenAI_TimeSav_Ind,Industry,Information,Time saved by genAI (% of work hours),2026-05-01,0.04886849729,0.0030108713949999998,51
 GenAI_TimeSav_Ind,Industry,Information,Time saved by genAI (% of work hours),2026-08-01,0.04421644123,0.0038133446050000004,51
+GenAI_TimeSav_Ind,Industry,Information,Time saved by genAI (% of work hours),2026-11-01,0.0394111263,0.0061729050370000005,51
 GenAI_TimeSav_Ind,Industry,Management of companies and enterprises,Time saved by genAI (% of work hours),2024-11-01,0.04266028197,0.01725819549,55
 GenAI_TimeSav_Ind,Industry,Management of companies and enterprises,Time saved by genAI (% of work hours),2025-02-01,0.03171222374,0.008342282707,55
 GenAI_TimeSav_Ind,Industry,Management of companies and enterprises,Time saved by genAI (% of work hours),2025-05-01,0.01997144104,0.004040635257,55
@@ -890,6 +994,7 @@ GenAI_TimeSav_Ind,Industry,Management of companies and enterprises,Time saved by
 GenAI_TimeSav_Ind,Industry,Management of companies and enterprises,Time saved by genAI (% of work hours),2026-02-01,0.03660411775,0.008041542623,55
 GenAI_TimeSav_Ind,Industry,Management of companies and enterprises,Time saved by genAI (% of work hours),2026-05-01,0.03915145616,0.0063878099330000005,55
 GenAI_TimeSav_Ind,Industry,Management of companies and enterprises,Time saved by genAI (% of work hours),2026-08-01,0.03267209992,0.0067077987640000005,55
+GenAI_TimeSav_Ind,Industry,Management of companies and enterprises,Time saved by genAI (% of work hours),2026-11-01,0.03721019575,0.008231987733,55
 GenAI_TimeSav_Ind,Industry,Manufacturing,Time saved by genAI (% of work hours),2024-11-01,0.01062833005,0.0020270751209999997,31
 GenAI_TimeSav_Ind,Industry,Manufacturing,Time saved by genAI (% of work hours),2025-02-01,0.01615109458,0.003843670234,31
 GenAI_TimeSav_Ind,Industry,Manufacturing,Time saved by genAI (% of work hours),2025-05-01,0.019099433960000002,0.002899071357,31
@@ -898,6 +1003,7 @@ GenAI_TimeSav_Ind,Industry,Manufacturing,Time saved by genAI (% of work hours),2
 GenAI_TimeSav_Ind,Industry,Manufacturing,Time saved by genAI (% of work hours),2026-02-01,0.022169141990000002,0.002743590508,31
 GenAI_TimeSav_Ind,Industry,Manufacturing,Time saved by genAI (% of work hours),2026-05-01,0.02826187629,0.003929425635,31
 GenAI_TimeSav_Ind,Industry,Manufacturing,Time saved by genAI (% of work hours),2026-08-01,0.0470611489,0.03169940802,31
+GenAI_TimeSav_Ind,Industry,Manufacturing,Time saved by genAI (% of work hours),2026-11-01,0.01510273655,0.002418008216,31
 GenAI_TimeSav_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Time saved by genAI (% of work hours),2024-11-01,0.02328019387,0.008731107339,21
 GenAI_TimeSav_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Time saved by genAI (% of work hours),2025-02-01,0.007132463554000001,0.004114792001,21
 GenAI_TimeSav_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Time saved by genAI (% of work hours),2025-05-01,0.01178364834,0.006271507281,21
@@ -906,6 +1012,7 @@ GenAI_TimeSav_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Time 
 GenAI_TimeSav_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Time saved by genAI (% of work hours),2026-02-01,0.01690863025,0.009324532548,21
 GenAI_TimeSav_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Time saved by genAI (% of work hours),2026-05-01,0.006776629227999999,0.0036967377089999996,21
 GenAI_TimeSav_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Time saved by genAI (% of work hours),2026-08-01,0.01441368183,0.0062842763280000005,21
+GenAI_TimeSav_Ind,Industry,"Mining, Quarrying, and Oil and Gas Extraction",Time saved by genAI (% of work hours),2026-11-01,0.018385549430000002,0.006458519098,21
 GenAI_TimeSav_Ind,Industry,"Other Services, Except Public Administration",Time saved by genAI (% of work hours),2024-11-01,0.007872370092,0.001460067879,81
 GenAI_TimeSav_Ind,Industry,"Other Services, Except Public Administration",Time saved by genAI (% of work hours),2025-02-01,0.01826512713,0.003678386486,81
 GenAI_TimeSav_Ind,Industry,"Other Services, Except Public Administration",Time saved by genAI (% of work hours),2025-05-01,0.01017456439,0.002260843385,81
@@ -914,6 +1021,7 @@ GenAI_TimeSav_Ind,Industry,"Other Services, Except Public Administration",Time s
 GenAI_TimeSav_Ind,Industry,"Other Services, Except Public Administration",Time saved by genAI (% of work hours),2026-02-01,0.014198890099999998,0.0031028508929999998,81
 GenAI_TimeSav_Ind,Industry,"Other Services, Except Public Administration",Time saved by genAI (% of work hours),2026-05-01,0.01275686096,0.0028582020930000003,81
 GenAI_TimeSav_Ind,Industry,"Other Services, Except Public Administration",Time saved by genAI (% of work hours),2026-08-01,0.01115575641,0.0019363124509999999,81
+GenAI_TimeSav_Ind,Industry,"Other Services, Except Public Administration",Time saved by genAI (% of work hours),2026-11-01,0.01160206122,0.002671854542,81
 GenAI_TimeSav_Ind,Industry,"Professional, Scientific, and Technical Services",Time saved by genAI (% of work hours),2024-11-01,0.01994703314,0.002614635486,54
 GenAI_TimeSav_Ind,Industry,"Professional, Scientific, and Technical Services",Time saved by genAI (% of work hours),2025-02-01,0.02553885079,0.003126933577,54
 GenAI_TimeSav_Ind,Industry,"Professional, Scientific, and Technical Services",Time saved by genAI (% of work hours),2025-05-01,0.033652144939999996,0.004334693972,54
@@ -922,6 +1030,7 @@ GenAI_TimeSav_Ind,Industry,"Professional, Scientific, and Technical Services",Ti
 GenAI_TimeSav_Ind,Industry,"Professional, Scientific, and Technical Services",Time saved by genAI (% of work hours),2026-02-01,0.0369605436,0.003428969457,54
 GenAI_TimeSav_Ind,Industry,"Professional, Scientific, and Technical Services",Time saved by genAI (% of work hours),2026-05-01,0.03938221912,0.0028365986189999998,54
 GenAI_TimeSav_Ind,Industry,"Professional, Scientific, and Technical Services",Time saved by genAI (% of work hours),2026-08-01,0.03268892029,0.003921563811,54
+GenAI_TimeSav_Ind,Industry,"Professional, Scientific, and Technical Services",Time saved by genAI (% of work hours),2026-11-01,0.02862609866,0.0034773268400000003,54
 GenAI_TimeSav_Ind,Industry,Public Administration,Time saved by genAI (% of work hours),2024-11-01,0.009342677367,0.0043531754960000005,92
 GenAI_TimeSav_Ind,Industry,Public Administration,Time saved by genAI (% of work hours),2025-02-01,0.004909754197,0.001967410551,92
 GenAI_TimeSav_Ind,Industry,Public Administration,Time saved by genAI (% of work hours),2025-05-01,0.0032073908509999997,0.001669892136,92
@@ -930,6 +1039,7 @@ GenAI_TimeSav_Ind,Industry,Public Administration,Time saved by genAI (% of work 
 GenAI_TimeSav_Ind,Industry,Public Administration,Time saved by genAI (% of work hours),2026-02-01,0.005305457277,0.001831811495,92
 GenAI_TimeSav_Ind,Industry,Public Administration,Time saved by genAI (% of work hours),2026-05-01,0.01264445597,0.006820553804,92
 GenAI_TimeSav_Ind,Industry,Public Administration,Time saved by genAI (% of work hours),2026-08-01,0.009120908121999999,0.0025644303140000004,92
+GenAI_TimeSav_Ind,Industry,Public Administration,Time saved by genAI (% of work hours),2026-11-01,0.01616295776,0.0042061326659999995,92
 GenAI_TimeSav_Ind,Industry,Real Estate and Rental and Leasing,Time saved by genAI (% of work hours),2024-11-01,0.012740126780000001,0.003687198781,53
 GenAI_TimeSav_Ind,Industry,Real Estate and Rental and Leasing,Time saved by genAI (% of work hours),2025-02-01,0.01237555269,0.0028514396460000003,53
 GenAI_TimeSav_Ind,Industry,Real Estate and Rental and Leasing,Time saved by genAI (% of work hours),2025-05-01,0.02439479041,0.006193497268,53
@@ -938,6 +1048,7 @@ GenAI_TimeSav_Ind,Industry,Real Estate and Rental and Leasing,Time saved by genA
 GenAI_TimeSav_Ind,Industry,Real Estate and Rental and Leasing,Time saved by genAI (% of work hours),2026-02-01,0.02821148361,0.00691392625,53
 GenAI_TimeSav_Ind,Industry,Real Estate and Rental and Leasing,Time saved by genAI (% of work hours),2026-05-01,0.025992013699999997,0.004855971099,53
 GenAI_TimeSav_Ind,Industry,Real Estate and Rental and Leasing,Time saved by genAI (% of work hours),2026-08-01,0.02433280569,0.006687946976,53
+GenAI_TimeSav_Ind,Industry,Real Estate and Rental and Leasing,Time saved by genAI (% of work hours),2026-11-01,0.03005669044,0.007835578606,53
 GenAI_TimeSav_Ind,Industry,Retail Trade,Time saved by genAI (% of work hours),2024-11-01,0.014899104000000002,0.002478804731,44
 GenAI_TimeSav_Ind,Industry,Retail Trade,Time saved by genAI (% of work hours),2025-02-01,0.01300756965,0.002370596699,44
 GenAI_TimeSav_Ind,Industry,Retail Trade,Time saved by genAI (% of work hours),2025-05-01,0.02022139528,0.006038125606,44
@@ -946,6 +1057,7 @@ GenAI_TimeSav_Ind,Industry,Retail Trade,Time saved by genAI (% of work hours),20
 GenAI_TimeSav_Ind,Industry,Retail Trade,Time saved by genAI (% of work hours),2026-02-01,0.01248173807,0.001935164554,44
 GenAI_TimeSav_Ind,Industry,Retail Trade,Time saved by genAI (% of work hours),2026-05-01,0.01587274702,0.002118636062,44
 GenAI_TimeSav_Ind,Industry,Retail Trade,Time saved by genAI (% of work hours),2026-08-01,0.013736577770000001,0.001797531802,44
+GenAI_TimeSav_Ind,Industry,Retail Trade,Time saved by genAI (% of work hours),2026-11-01,0.01799593649,0.002954228163,44
 GenAI_TimeSav_Ind,Industry,Transportation and Warehousing,Time saved by genAI (% of work hours),2024-11-01,0.009868165775,0.002327342343,48
 GenAI_TimeSav_Ind,Industry,Transportation and Warehousing,Time saved by genAI (% of work hours),2025-02-01,0.006488128164,0.002650477918,48
 GenAI_TimeSav_Ind,Industry,Transportation and Warehousing,Time saved by genAI (% of work hours),2025-05-01,0.01198293609,0.004707097609,48
@@ -954,6 +1066,7 @@ GenAI_TimeSav_Ind,Industry,Transportation and Warehousing,Time saved by genAI (%
 GenAI_TimeSav_Ind,Industry,Transportation and Warehousing,Time saved by genAI (% of work hours),2026-02-01,0.01060744824,0.002781005029,48
 GenAI_TimeSav_Ind,Industry,Transportation and Warehousing,Time saved by genAI (% of work hours),2026-05-01,0.01247354036,0.0033245401829999997,48
 GenAI_TimeSav_Ind,Industry,Transportation and Warehousing,Time saved by genAI (% of work hours),2026-08-01,0.009813440583,0.002350661422,48
+GenAI_TimeSav_Ind,Industry,Transportation and Warehousing,Time saved by genAI (% of work hours),2026-11-01,0.01175754425,0.002250331599,48
 GenAI_TimeSav_Ind,Industry,Utilities,Time saved by genAI (% of work hours),2024-11-01,0.01472380966,0.0047077575970000006,22
 GenAI_TimeSav_Ind,Industry,Utilities,Time saved by genAI (% of work hours),2025-02-01,0.01949286568,0.0054583454860000005,22
 GenAI_TimeSav_Ind,Industry,Utilities,Time saved by genAI (% of work hours),2025-05-01,0.027851868560000003,0.01087067182,22
@@ -962,6 +1075,7 @@ GenAI_TimeSav_Ind,Industry,Utilities,Time saved by genAI (% of work hours),2025-
 GenAI_TimeSav_Ind,Industry,Utilities,Time saved by genAI (% of work hours),2026-02-01,0.0181989585,0.004223042458,22
 GenAI_TimeSav_Ind,Industry,Utilities,Time saved by genAI (% of work hours),2026-05-01,0.024841153020000003,0.006384701275,22
 GenAI_TimeSav_Ind,Industry,Utilities,Time saved by genAI (% of work hours),2026-08-01,0.02028044934,0.004361689115,22
+GenAI_TimeSav_Ind,Industry,Utilities,Time saved by genAI (% of work hours),2026-11-01,0.012447905850000001,0.0032136513890000003,22
 GenAI_TimeSav_Ind,Industry,Wholesale Trade,Time saved by genAI (% of work hours),2024-11-01,0.03907808997,0.01989867946,42
 GenAI_TimeSav_Ind,Industry,Wholesale Trade,Time saved by genAI (% of work hours),2025-02-01,0.01289087656,0.004283981046,42
 GenAI_TimeSav_Ind,Industry,Wholesale Trade,Time saved by genAI (% of work hours),2025-05-01,0.01495480914,0.005183204845,42
@@ -970,6 +1084,7 @@ GenAI_TimeSav_Ind,Industry,Wholesale Trade,Time saved by genAI (% of work hours)
 GenAI_TimeSav_Ind,Industry,Wholesale Trade,Time saved by genAI (% of work hours),2026-02-01,0.012019095950000001,0.003841725778,42
 GenAI_TimeSav_Ind,Industry,Wholesale Trade,Time saved by genAI (% of work hours),2026-05-01,0.01914207433,0.005260505381,42
 GenAI_TimeSav_Ind,Industry,Wholesale Trade,Time saved by genAI (% of work hours),2026-08-01,0.02046419749,0.005267336718999999,42
+GenAI_TimeSav_Ind,Industry,Wholesale Trade,Time saved by genAI (% of work hours),2026-11-01,0.01437662594,0.004483392274,42
 GenAI_TimeSav_Occ,Occupation,Architecture and Engineering Occupations,Time saved by genAI (% of work hours),2024-11-01,0.0153139194,0.005042187397,
 GenAI_TimeSav_Occ,Occupation,Architecture and Engineering Occupations,Time saved by genAI (% of work hours),2025-02-01,0.01815670109,0.0064862866230000005,
 GenAI_TimeSav_Occ,Occupation,Architecture and Engineering Occupations,Time saved by genAI (% of work hours),2025-05-01,0.032456118049999996,0.01477731129,
@@ -978,6 +1093,7 @@ GenAI_TimeSav_Occ,Occupation,Architecture and Engineering Occupations,Time saved
 GenAI_TimeSav_Occ,Occupation,Architecture and Engineering Occupations,Time saved by genAI (% of work hours),2026-02-01,0.032733416380000005,0.008180069677000001,
 GenAI_TimeSav_Occ,Occupation,Architecture and Engineering Occupations,Time saved by genAI (% of work hours),2026-05-01,0.03157813371,0.006068706965,
 GenAI_TimeSav_Occ,Occupation,Architecture and Engineering Occupations,Time saved by genAI (% of work hours),2026-08-01,0.019876028509999998,0.00435645776,
+GenAI_TimeSav_Occ,Occupation,Architecture and Engineering Occupations,Time saved by genAI (% of work hours),2026-11-01,0.02248550366,0.004963763354,
 GenAI_TimeSav_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Time saved by genAI (% of work hours),2024-11-01,0.01311068713,0.00241830217,
 GenAI_TimeSav_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Time saved by genAI (% of work hours),2025-02-01,0.02998880524,0.0045776094820000005,
 GenAI_TimeSav_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Time saved by genAI (% of work hours),2025-05-01,0.03233374553,0.008153083210999999,
@@ -986,6 +1102,7 @@ GenAI_TimeSav_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occ
 GenAI_TimeSav_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Time saved by genAI (% of work hours),2026-02-01,0.02529742685,0.005505309133000001,
 GenAI_TimeSav_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Time saved by genAI (% of work hours),2026-05-01,0.026774436760000003,0.004197601668,
 GenAI_TimeSav_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Time saved by genAI (% of work hours),2026-08-01,0.02959977601,0.012522234489999999,
+GenAI_TimeSav_Occ,Occupation,"Arts, Design, Entertainment, Sports, and Media Occupations",Time saved by genAI (% of work hours),2026-11-01,0.024745306199999997,0.004624928138,
 GenAI_TimeSav_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Time saved by genAI (% of work hours),2024-11-01,0.01036441982,0.004375054068,
 GenAI_TimeSav_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Time saved by genAI (% of work hours),2025-02-01,0.003922129315,0.0035477253549999997,
 GenAI_TimeSav_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Time saved by genAI (% of work hours),2025-05-01,0.003052834008,0.001959029239,
@@ -994,6 +1111,7 @@ GenAI_TimeSav_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occup
 GenAI_TimeSav_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Time saved by genAI (% of work hours),2026-02-01,0.0060403663799999995,0.002247828494,
 GenAI_TimeSav_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Time saved by genAI (% of work hours),2026-05-01,0.02015974144,0.01373882836,
 GenAI_TimeSav_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Time saved by genAI (% of work hours),2026-08-01,0.003542873835,0.002041234293,
+GenAI_TimeSav_Occ,Occupation,Building and Grounds Cleaning and Maintenance Occupations,Time saved by genAI (% of work hours),2026-11-01,0.00791823908,0.0038580307679999997,
 GenAI_TimeSav_Occ,Occupation,Business and Financial Operations Occupations,Time saved by genAI (% of work hours),2024-11-01,0.02017733137,0.004665799065,
 GenAI_TimeSav_Occ,Occupation,Business and Financial Operations Occupations,Time saved by genAI (% of work hours),2025-02-01,0.01532321998,0.002642772958,
 GenAI_TimeSav_Occ,Occupation,Business and Financial Operations Occupations,Time saved by genAI (% of work hours),2025-05-01,0.01782547738,0.0027077610629999997,
@@ -1002,6 +1120,7 @@ GenAI_TimeSav_Occ,Occupation,Business and Financial Operations Occupations,Time 
 GenAI_TimeSav_Occ,Occupation,Business and Financial Operations Occupations,Time saved by genAI (% of work hours),2026-02-01,0.03195501266,0.003015654606,
 GenAI_TimeSav_Occ,Occupation,Business and Financial Operations Occupations,Time saved by genAI (% of work hours),2026-05-01,0.02893579652,0.0034012708409999997,
 GenAI_TimeSav_Occ,Occupation,Business and Financial Operations Occupations,Time saved by genAI (% of work hours),2026-08-01,0.02738772074,0.002923824719,
+GenAI_TimeSav_Occ,Occupation,Business and Financial Operations Occupations,Time saved by genAI (% of work hours),2026-11-01,0.02131019568,0.0026210195469999996,
 GenAI_TimeSav_Occ,Occupation,Community and Social Service Occupations,Time saved by genAI (% of work hours),2024-11-01,0.012933972030000001,0.0036473057920000003,
 GenAI_TimeSav_Occ,Occupation,Community and Social Service Occupations,Time saved by genAI (% of work hours),2025-02-01,0.01472356939,0.00385925576,
 GenAI_TimeSav_Occ,Occupation,Community and Social Service Occupations,Time saved by genAI (% of work hours),2025-05-01,0.0167075573,0.007316095301,
@@ -1010,6 +1129,7 @@ GenAI_TimeSav_Occ,Occupation,Community and Social Service Occupations,Time saved
 GenAI_TimeSav_Occ,Occupation,Community and Social Service Occupations,Time saved by genAI (% of work hours),2026-02-01,0.02642537924,0.007475668707999999,
 GenAI_TimeSav_Occ,Occupation,Community and Social Service Occupations,Time saved by genAI (% of work hours),2026-05-01,0.022001360820000003,0.0055189663739999995,
 GenAI_TimeSav_Occ,Occupation,Community and Social Service Occupations,Time saved by genAI (% of work hours),2026-08-01,0.02694930655,0.007110399344,
+GenAI_TimeSav_Occ,Occupation,Community and Social Service Occupations,Time saved by genAI (% of work hours),2026-11-01,0.01514891892,0.0031091577910000003,
 GenAI_TimeSav_Occ,Occupation,Computer and mathematical occupations,Time saved by genAI (% of work hours),2024-11-01,0.02642801001,0.002477157777,
 GenAI_TimeSav_Occ,Occupation,Computer and mathematical occupations,Time saved by genAI (% of work hours),2025-02-01,0.03467830459,0.005258392171,
 GenAI_TimeSav_Occ,Occupation,Computer and mathematical occupations,Time saved by genAI (% of work hours),2025-05-01,0.03796574623,0.003299839882,
@@ -1018,6 +1138,7 @@ GenAI_TimeSav_Occ,Occupation,Computer and mathematical occupations,Time saved by
 GenAI_TimeSav_Occ,Occupation,Computer and mathematical occupations,Time saved by genAI (% of work hours),2026-02-01,0.03809296811,0.0028644657299999998,
 GenAI_TimeSav_Occ,Occupation,Computer and mathematical occupations,Time saved by genAI (% of work hours),2026-05-01,0.048257671440000004,0.003114540071,
 GenAI_TimeSav_Occ,Occupation,Computer and mathematical occupations,Time saved by genAI (% of work hours),2026-08-01,0.036448202959999995,0.002858398244,
+GenAI_TimeSav_Occ,Occupation,Computer and mathematical occupations,Time saved by genAI (% of work hours),2026-11-01,0.03934126249,0.004535645191,
 GenAI_TimeSav_Occ,Occupation,Construction and Extraction Occupations,Time saved by genAI (% of work hours),2024-11-01,0.01276025605,0.003054584796,
 GenAI_TimeSav_Occ,Occupation,Construction and Extraction Occupations,Time saved by genAI (% of work hours),2025-02-01,0.01151979051,0.0033622122,
 GenAI_TimeSav_Occ,Occupation,Construction and Extraction Occupations,Time saved by genAI (% of work hours),2025-05-01,0.01221603831,0.0028976323389999998,
@@ -1026,6 +1147,7 @@ GenAI_TimeSav_Occ,Occupation,Construction and Extraction Occupations,Time saved 
 GenAI_TimeSav_Occ,Occupation,Construction and Extraction Occupations,Time saved by genAI (% of work hours),2026-02-01,0.01020072155,0.002500396278,
 GenAI_TimeSav_Occ,Occupation,Construction and Extraction Occupations,Time saved by genAI (% of work hours),2026-05-01,0.01265432463,0.0027788989939999996,
 GenAI_TimeSav_Occ,Occupation,Construction and Extraction Occupations,Time saved by genAI (% of work hours),2026-08-01,0.0193931822,0.007702653443000001,
+GenAI_TimeSav_Occ,Occupation,Construction and Extraction Occupations,Time saved by genAI (% of work hours),2026-11-01,0.008675991885,0.002210458483,
 GenAI_TimeSav_Occ,Occupation,"Educational Instruction, and Library Occupations",Time saved by genAI (% of work hours),2024-11-01,0.016495646500000002,0.005340625203,
 GenAI_TimeSav_Occ,Occupation,"Educational Instruction, and Library Occupations",Time saved by genAI (% of work hours),2025-02-01,0.022387147110000002,0.004767445506,
 GenAI_TimeSav_Occ,Occupation,"Educational Instruction, and Library Occupations",Time saved by genAI (% of work hours),2025-05-01,0.019820031789999998,0.004542476645,
@@ -1034,6 +1156,7 @@ GenAI_TimeSav_Occ,Occupation,"Educational Instruction, and Library Occupations",
 GenAI_TimeSav_Occ,Occupation,"Educational Instruction, and Library Occupations",Time saved by genAI (% of work hours),2026-02-01,0.026551893519999998,0.003313431719,
 GenAI_TimeSav_Occ,Occupation,"Educational Instruction, and Library Occupations",Time saved by genAI (% of work hours),2026-05-01,0.02220673353,0.003335939084,
 GenAI_TimeSav_Occ,Occupation,"Educational Instruction, and Library Occupations",Time saved by genAI (% of work hours),2026-08-01,0.021967397110000002,0.004883051066,
+GenAI_TimeSav_Occ,Occupation,"Educational Instruction, and Library Occupations",Time saved by genAI (% of work hours),2026-11-01,0.016797606700000002,0.002076358708,
 GenAI_TimeSav_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Time saved by genAI (% of work hours),2024-11-01,0.01525223773,0.005927920959000001,
 GenAI_TimeSav_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Time saved by genAI (% of work hours),2025-02-01,0.006057162662,0.0034530264980000003,
 GenAI_TimeSav_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Time saved by genAI (% of work hours),2025-05-01,0.02940819335,0.009903734433,
@@ -1042,6 +1165,7 @@ GenAI_TimeSav_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Time s
 GenAI_TimeSav_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Time saved by genAI (% of work hours),2026-02-01,0.01170346335,0.005649022145,
 GenAI_TimeSav_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Time saved by genAI (% of work hours),2026-05-01,0.01296611605,0.006693375150000001,
 GenAI_TimeSav_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Time saved by genAI (% of work hours),2026-08-01,0.009478958497,0.003930900416,
+GenAI_TimeSav_Occ,Occupation,"Farming, Fishing, and Forestry Occupations",Time saved by genAI (% of work hours),2026-11-01,0.01555162129,0.008846139874999999,
 GenAI_TimeSav_Occ,Occupation,Food Preparation and Serving Related Occupations,Time saved by genAI (% of work hours),2024-11-01,0.006634868461999999,0.0038017064299999998,
 GenAI_TimeSav_Occ,Occupation,Food Preparation and Serving Related Occupations,Time saved by genAI (% of work hours),2025-02-01,0.01369860397,0.007839044125,
 GenAI_TimeSav_Occ,Occupation,Food Preparation and Serving Related Occupations,Time saved by genAI (% of work hours),2025-05-01,0.008722573055,0.002310572873,
@@ -1050,6 +1174,7 @@ GenAI_TimeSav_Occ,Occupation,Food Preparation and Serving Related Occupations,Ti
 GenAI_TimeSav_Occ,Occupation,Food Preparation and Serving Related Occupations,Time saved by genAI (% of work hours),2026-02-01,0.0068608367709999995,0.0020070847589999997,
 GenAI_TimeSav_Occ,Occupation,Food Preparation and Serving Related Occupations,Time saved by genAI (% of work hours),2026-05-01,0.01187073044,0.003498555583,
 GenAI_TimeSav_Occ,Occupation,Food Preparation and Serving Related Occupations,Time saved by genAI (% of work hours),2026-08-01,0.007121521143,0.002126330591,
+GenAI_TimeSav_Occ,Occupation,Food Preparation and Serving Related Occupations,Time saved by genAI (% of work hours),2026-11-01,0.007325536524,0.001788265,
 GenAI_TimeSav_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Time saved by genAI (% of work hours),2024-11-01,0.015396755980000001,0.0028702088339999997,
 GenAI_TimeSav_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Time saved by genAI (% of work hours),2025-02-01,0.01325644703,0.00373090341,
 GenAI_TimeSav_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Time saved by genAI (% of work hours),2025-05-01,0.01667683999,0.0046144833159999996,
@@ -1058,6 +1183,7 @@ GenAI_TimeSav_Occ,Occupation,Healthcare Practitioners and Technical Occupations,
 GenAI_TimeSav_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Time saved by genAI (% of work hours),2026-02-01,0.01735196672,0.003126429253,
 GenAI_TimeSav_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Time saved by genAI (% of work hours),2026-05-01,0.01751597371,0.003402247853,
 GenAI_TimeSav_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Time saved by genAI (% of work hours),2026-08-01,0.011382406329999999,0.0019102503139999999,
+GenAI_TimeSav_Occ,Occupation,Healthcare Practitioners and Technical Occupations,Time saved by genAI (% of work hours),2026-11-01,0.007107085583,0.001849981794,
 GenAI_TimeSav_Occ,Occupation,Healthcare Support Occupations,Time saved by genAI (% of work hours),2024-11-01,0.002844783341,0.001273133374,
 GenAI_TimeSav_Occ,Occupation,Healthcare Support Occupations,Time saved by genAI (% of work hours),2025-02-01,0.010895430729999999,0.003180858564,
 GenAI_TimeSav_Occ,Occupation,Healthcare Support Occupations,Time saved by genAI (% of work hours),2025-05-01,0.014503922229999999,0.004624178034,
@@ -1066,6 +1192,7 @@ GenAI_TimeSav_Occ,Occupation,Healthcare Support Occupations,Time saved by genAI 
 GenAI_TimeSav_Occ,Occupation,Healthcare Support Occupations,Time saved by genAI (% of work hours),2026-02-01,0.01671753375,0.005920764521,
 GenAI_TimeSav_Occ,Occupation,Healthcare Support Occupations,Time saved by genAI (% of work hours),2026-05-01,0.01029037289,0.0031580486289999998,
 GenAI_TimeSav_Occ,Occupation,Healthcare Support Occupations,Time saved by genAI (% of work hours),2026-08-01,0.011461490590000002,0.003636996524,
+GenAI_TimeSav_Occ,Occupation,Healthcare Support Occupations,Time saved by genAI (% of work hours),2026-11-01,0.004345240407,0.001445230619,
 GenAI_TimeSav_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Time saved by genAI (% of work hours),2024-11-01,0.020413309119999997,0.006531299270999999,
 GenAI_TimeSav_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Time saved by genAI (% of work hours),2025-02-01,0.011705922200000001,0.0038885041520000004,
 GenAI_TimeSav_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Time saved by genAI (% of work hours),2025-05-01,0.01789725181,0.007621587710999999,
@@ -1074,6 +1201,7 @@ GenAI_TimeSav_Occ,Occupation,"Installation, Maintenance, and Repair Occupations"
 GenAI_TimeSav_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Time saved by genAI (% of work hours),2026-02-01,0.01619024803,0.0039793763,
 GenAI_TimeSav_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Time saved by genAI (% of work hours),2026-05-01,0.01497607586,0.004722570618,
 GenAI_TimeSav_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Time saved by genAI (% of work hours),2026-08-01,0.006972064195999999,0.002223175577,
+GenAI_TimeSav_Occ,Occupation,"Installation, Maintenance, and Repair Occupations",Time saved by genAI (% of work hours),2026-11-01,0.007081230619,0.0024032824990000002,
 GenAI_TimeSav_Occ,Occupation,Legal Occupations,Time saved by genAI (% of work hours),2024-11-01,0.003958049446,0.002006260048,
 GenAI_TimeSav_Occ,Occupation,Legal Occupations,Time saved by genAI (% of work hours),2025-02-01,0.02345072419,0.007588544187000001,
 GenAI_TimeSav_Occ,Occupation,Legal Occupations,Time saved by genAI (% of work hours),2025-05-01,0.03183719844,0.01081218913,
@@ -1082,6 +1210,7 @@ GenAI_TimeSav_Occ,Occupation,Legal Occupations,Time saved by genAI (% of work ho
 GenAI_TimeSav_Occ,Occupation,Legal Occupations,Time saved by genAI (% of work hours),2026-02-01,0.02566995244,0.008205437432,
 GenAI_TimeSav_Occ,Occupation,Legal Occupations,Time saved by genAI (% of work hours),2026-05-01,0.03518954339,0.01279318841,
 GenAI_TimeSav_Occ,Occupation,Legal Occupations,Time saved by genAI (% of work hours),2026-08-01,0.02606714664,0.01212544024,
+GenAI_TimeSav_Occ,Occupation,Legal Occupations,Time saved by genAI (% of work hours),2026-11-01,0.01239024818,0.005204292471,
 GenAI_TimeSav_Occ,Occupation,"Life, Physical, and Social Science Occupations",Time saved by genAI (% of work hours),2024-11-01,0.010330005259999999,0.003785205954,
 GenAI_TimeSav_Occ,Occupation,"Life, Physical, and Social Science Occupations",Time saved by genAI (% of work hours),2025-02-01,0.01073984788,0.003750075069,
 GenAI_TimeSav_Occ,Occupation,"Life, Physical, and Social Science Occupations",Time saved by genAI (% of work hours),2025-05-01,0.027683272579999998,0.008043821651,
@@ -1090,6 +1219,7 @@ GenAI_TimeSav_Occ,Occupation,"Life, Physical, and Social Science Occupations",Ti
 GenAI_TimeSav_Occ,Occupation,"Life, Physical, and Social Science Occupations",Time saved by genAI (% of work hours),2026-02-01,0.02433642662,0.0070264290620000005,
 GenAI_TimeSav_Occ,Occupation,"Life, Physical, and Social Science Occupations",Time saved by genAI (% of work hours),2026-05-01,0.02477115716,0.007745787587,
 GenAI_TimeSav_Occ,Occupation,"Life, Physical, and Social Science Occupations",Time saved by genAI (% of work hours),2026-08-01,0.02700997669,0.010008552850000001,
+GenAI_TimeSav_Occ,Occupation,"Life, Physical, and Social Science Occupations",Time saved by genAI (% of work hours),2026-11-01,0.031526124520000004,0.01104079624,
 GenAI_TimeSav_Occ,Occupation,Management Occupations,Time saved by genAI (% of work hours),2024-11-01,0.024551054909999998,0.001923588386,
 GenAI_TimeSav_Occ,Occupation,Management Occupations,Time saved by genAI (% of work hours),2025-02-01,0.02554584436,0.0020281675830000003,
 GenAI_TimeSav_Occ,Occupation,Management Occupations,Time saved by genAI (% of work hours),2025-05-01,0.02605942608,0.001980906282,
@@ -1098,6 +1228,7 @@ GenAI_TimeSav_Occ,Occupation,Management Occupations,Time saved by genAI (% of wo
 GenAI_TimeSav_Occ,Occupation,Management Occupations,Time saved by genAI (% of work hours),2026-02-01,0.03523923787,0.002027917655,
 GenAI_TimeSav_Occ,Occupation,Management Occupations,Time saved by genAI (% of work hours),2026-05-01,0.03725759683,0.0019007731050000001,
 GenAI_TimeSav_Occ,Occupation,Management Occupations,Time saved by genAI (% of work hours),2026-08-01,0.05223766671,0.01987642773,
+GenAI_TimeSav_Occ,Occupation,Management Occupations,Time saved by genAI (% of work hours),2026-11-01,0.02301452899,0.001664870417,
 GenAI_TimeSav_Occ,Occupation,Office and Administrative Support Occupations,Time saved by genAI (% of work hours),2024-11-01,0.006749014358999999,0.001312570233,
 GenAI_TimeSav_Occ,Occupation,Office and Administrative Support Occupations,Time saved by genAI (% of work hours),2025-02-01,0.008099760971999999,0.001515396316,
 GenAI_TimeSav_Occ,Occupation,Office and Administrative Support Occupations,Time saved by genAI (% of work hours),2025-05-01,0.01277440243,0.0018590645119999998,
@@ -1106,6 +1237,7 @@ GenAI_TimeSav_Occ,Occupation,Office and Administrative Support Occupations,Time 
 GenAI_TimeSav_Occ,Occupation,Office and Administrative Support Occupations,Time saved by genAI (% of work hours),2026-02-01,0.01648238567,0.00313406963,
 GenAI_TimeSav_Occ,Occupation,Office and Administrative Support Occupations,Time saved by genAI (% of work hours),2026-05-01,0.01970169415,0.002837367254,
 GenAI_TimeSav_Occ,Occupation,Office and Administrative Support Occupations,Time saved by genAI (% of work hours),2026-08-01,0.01538852443,0.002197104253,
+GenAI_TimeSav_Occ,Occupation,Office and Administrative Support Occupations,Time saved by genAI (% of work hours),2026-11-01,0.01275892769,0.001942185663,
 GenAI_TimeSav_Occ,Occupation,Personal Care and Service Occupations,Time saved by genAI (% of work hours),2024-11-01,0.00877865387,0.0034940911619999997,
 GenAI_TimeSav_Occ,Occupation,Personal Care and Service Occupations,Time saved by genAI (% of work hours),2025-02-01,0.021267525869999998,0.00949271568,
 GenAI_TimeSav_Occ,Occupation,Personal Care and Service Occupations,Time saved by genAI (% of work hours),2025-05-01,0.0028259205840000003,0.001998156131,
@@ -1114,6 +1246,7 @@ GenAI_TimeSav_Occ,Occupation,Personal Care and Service Occupations,Time saved by
 GenAI_TimeSav_Occ,Occupation,Personal Care and Service Occupations,Time saved by genAI (% of work hours),2026-02-01,0.01638158757,0.004942240487,
 GenAI_TimeSav_Occ,Occupation,Personal Care and Service Occupations,Time saved by genAI (% of work hours),2026-05-01,0.009376055452,0.0034308067260000004,
 GenAI_TimeSav_Occ,Occupation,Personal Care and Service Occupations,Time saved by genAI (% of work hours),2026-08-01,0.00723209589,0.002551155237,
+GenAI_TimeSav_Occ,Occupation,Personal Care and Service Occupations,Time saved by genAI (% of work hours),2026-11-01,0.007091732812,0.002443967476,
 GenAI_TimeSav_Occ,Occupation,Production Occupations,Time saved by genAI (% of work hours),2024-11-01,0.014181867050000001,0.003232973206,
 GenAI_TimeSav_Occ,Occupation,Production Occupations,Time saved by genAI (% of work hours),2025-02-01,0.01730406295,0.005705596122,
 GenAI_TimeSav_Occ,Occupation,Production Occupations,Time saved by genAI (% of work hours),2025-05-01,0.02009788257,0.00506924532,
@@ -1122,6 +1255,7 @@ GenAI_TimeSav_Occ,Occupation,Production Occupations,Time saved by genAI (% of wo
 GenAI_TimeSav_Occ,Occupation,Production Occupations,Time saved by genAI (% of work hours),2026-02-01,0.01856093123,0.004214412077,
 GenAI_TimeSav_Occ,Occupation,Production Occupations,Time saved by genAI (% of work hours),2026-05-01,0.01566757936,0.003400967853,
 GenAI_TimeSav_Occ,Occupation,Production Occupations,Time saved by genAI (% of work hours),2026-08-01,0.01758769833,0.005034423164000001,
+GenAI_TimeSav_Occ,Occupation,Production Occupations,Time saved by genAI (% of work hours),2026-11-01,0.01101517745,0.003131786181,
 GenAI_TimeSav_Occ,Occupation,Protective Service Occupations,Time saved by genAI (% of work hours),2024-11-01,0.001551305909,0.001454606058,
 GenAI_TimeSav_Occ,Occupation,Protective Service Occupations,Time saved by genAI (% of work hours),2025-02-01,0.00037847661769999997,0.00038067974550000004,
 GenAI_TimeSav_Occ,Occupation,Protective Service Occupations,Time saved by genAI (% of work hours),2025-05-01,0.0004587238307,0.000466938955,
@@ -1130,6 +1264,7 @@ GenAI_TimeSav_Occ,Occupation,Protective Service Occupations,Time saved by genAI 
 GenAI_TimeSav_Occ,Occupation,Protective Service Occupations,Time saved by genAI (% of work hours),2026-02-01,0.004702072131000001,0.00291911525,
 GenAI_TimeSav_Occ,Occupation,Protective Service Occupations,Time saved by genAI (% of work hours),2026-05-01,0.006328465394,0.003882608437,
 GenAI_TimeSav_Occ,Occupation,Protective Service Occupations,Time saved by genAI (% of work hours),2026-08-01,0.0042456857,0.0019745360070000002,
+GenAI_TimeSav_Occ,Occupation,Protective Service Occupations,Time saved by genAI (% of work hours),2026-11-01,0.00346997422,0.002512434379,
 GenAI_TimeSav_Occ,Occupation,Sales and Related Occupations,Time saved by genAI (% of work hours),2024-11-01,0.01337467069,0.0029650465240000003,
 GenAI_TimeSav_Occ,Occupation,Sales and Related Occupations,Time saved by genAI (% of work hours),2025-02-01,0.01700582509,0.003633606857,
 GenAI_TimeSav_Occ,Occupation,Sales and Related Occupations,Time saved by genAI (% of work hours),2025-05-01,0.02283762457,0.006913915396,
@@ -1138,6 +1273,7 @@ GenAI_TimeSav_Occ,Occupation,Sales and Related Occupations,Time saved by genAI (
 GenAI_TimeSav_Occ,Occupation,Sales and Related Occupations,Time saved by genAI (% of work hours),2026-02-01,0.01741376272,0.003060889484,
 GenAI_TimeSav_Occ,Occupation,Sales and Related Occupations,Time saved by genAI (% of work hours),2026-05-01,0.01791829518,0.0023967115250000002,
 GenAI_TimeSav_Occ,Occupation,Sales and Related Occupations,Time saved by genAI (% of work hours),2026-08-01,0.01514331246,0.0024131755930000003,
+GenAI_TimeSav_Occ,Occupation,Sales and Related Occupations,Time saved by genAI (% of work hours),2026-11-01,0.018196714739999998,0.0029264119760000003,
 GenAI_TimeSav_Occ,Occupation,Transportation and Material Moving Occupations,Time saved by genAI (% of work hours),2024-11-01,0.007180105306,0.002232628698,
 GenAI_TimeSav_Occ,Occupation,Transportation and Material Moving Occupations,Time saved by genAI (% of work hours),2025-02-01,0.007358749971,0.002425148523,
 GenAI_TimeSav_Occ,Occupation,Transportation and Material Moving Occupations,Time saved by genAI (% of work hours),2025-05-01,0.009965718124,0.003858401796,
@@ -1146,3 +1282,4 @@ GenAI_TimeSav_Occ,Occupation,Transportation and Material Moving Occupations,Time
 GenAI_TimeSav_Occ,Occupation,Transportation and Material Moving Occupations,Time saved by genAI (% of work hours),2026-02-01,0.008798249705999999,0.002384073689,
 GenAI_TimeSav_Occ,Occupation,Transportation and Material Moving Occupations,Time saved by genAI (% of work hours),2026-05-01,0.0123604484,0.0036603643359999997,
 GenAI_TimeSav_Occ,Occupation,Transportation and Material Moving Occupations,Time saved by genAI (% of work hours),2026-08-01,0.006942377174,0.0017626220040000001,
+GenAI_TimeSav_Occ,Occupation,Transportation and Material Moving Occupations,Time saved by genAI (% of work hours),2026-11-01,0.0111415036,0.003257525813,

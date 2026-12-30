@@ -89,3 +89,35 @@ as_of,panel,rank,label,harness,vendor,value,unit
 2026-12-03,time,8,GPT 6 Luna,Claude Code,OpenAI,11.0,minutes
 2026-12-03,time,9,Beam-501B-A23B,Claude Code,Reflection AI,13.5,minutes
 2026-12-03,time,10,GLM 5.4,Claude Code,Zhipu,17.9,minutes
+2026-12-19,cost,1,Muse Ember 1.0,Claude Code,Meta,0.038,usd
+2026-12-19,cost,2,GPT 6 Luna,Claude Code,OpenAI,0.053,usd
+2026-12-19,cost,3,GPT 6.1 Terra,Claude Code,OpenAI,0.12,usd
+2026-12-19,cost,4,GPT 6.2 Sol,Claude Code,OpenAI,0.132,usd
+2026-12-19,cost,5,Claude Haiku 5.5,Claude Code,Anthropic,0.158,usd
+2026-12-19,cost,6,GLM 5.3 Flash,Claude Code,Zhipu,0.178,usd
+2026-12-19,cost,7,DeepSeek V4.1 Flash 1214,Codex,DeepSeek,0.343,usd
+2026-12-19,cost,8,Beam-501B-A23B,Claude Code,Reflection AI,0.419,usd
+2026-12-19,cost,9,Muse Spark Open,Claude Code,Meta,0.424,usd
+2026-12-19,cost,10,Gemini Helium,Claude Code,Google,0.51,usd
+2026-12-19,quality,1,Claude Fable 5.1,Claude Code,Anthropic,96.0,percent
+2026-12-19,quality,2,DeepSeek V4.1 Flash 1214,Codex,DeepSeek,94.9,percent
+2026-12-19,quality,3,Gemini 4 Hydrogen,Antigravity,Google,94.3,percent
+2026-12-19,quality,4,Muse Wonder,Codex,Meta,94.3,percent
+2026-12-19,quality,5,Ergo,Codex,Amazon,93.7,percent
+2026-12-19,quality,6,Gemini Helium,Claude Code,Google,93.1,percent
+2026-12-19,quality,7,GPT 6.3 Astra,Claude Code,OpenAI,93.1,percent
+2026-12-19,quality,8,Claude Opus 5.6,Claude Code,Anthropic,92.6,percent
+2026-12-19,quality,9,GLM 5.4,Claude Code,Zhipu,92.6,percent
+2026-12-19,quality,10,Claude Fable 5.2,Claude Code,Anthropic,92.0,percent
+2026-12-19,quality,11,Kimi K3.1 Pro,Claude Code,Moonshot,92.0,percent
+2026-12-19,quality,12,Muse Ember 1.0,Claude Code,Meta,92.0,percent
+2026-12-19,time,1,GPT 6.2 Astra,Codex,OpenAI,2.9,minutes
+2026-12-19,time,2,GPT 6.2 Sol,Claude Code,OpenAI,4.3,minutes
+2026-12-19,time,3,Claude Opus 5.5,Codex,Anthropic,4.8,minutes
+2026-12-19,time,4,Muse Wonder,Codex,Meta,5.2,minutes
+2026-12-19,time,5,GPT 6.1 Terra,Claude Code,OpenAI,5.3,minutes
+2026-12-19,time,6,Claude Haiku 5.5,Claude Code,Anthropic,10.8,minutes
+2026-12-19,time,7,GPT 6 Luna,Claude Code,OpenAI,11.0,minutes
+2026-12-19,time,8,Beam-501B-A23B,Claude Code,Reflection AI,13.5,minutes
+2026-12-19,time,9,GLM 5.4,Claude Code,Zhipu,17.9,minutes
+2026-12-19,time,10,Grok 4.7,Codex,SpaceXSI,19.5,minutes
