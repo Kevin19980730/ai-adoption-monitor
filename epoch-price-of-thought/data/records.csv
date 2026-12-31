@@ -44,7 +44,7 @@ gpqa,0.75,2026-07-09,0.000412,gpt-5.6-luna,low,epoch
 mystery,0.25,2026-07-09,0.194566,gpt-5.6-sol,none,epoch
 mystery,0.25,2026-08-13,0.13545611,gemini-3.7-flash,high,estimated
 mystery,0.25,2026-08-14,0.051295741905,glm-5.3,max,estimated
-mystery,0.25,2026-09-09,0.0108134214,deepseek-v4.1-flash,max,estimated
+mystery,0.25,2026-09-09,0.0108504312,deepseek-v4.1-flash,max,estimated
 mystery,0.25,2026-10-17,0.010454119005,deepseek-v4.1-flash-1017,max,estimated
 mystery,0.25,2026-12-08,0.007980680799999999,muse-ember-1.1,max,estimated
 mystery,0.75,2026-09-03,2.2176783,gpt-6-astra,max,estimated
